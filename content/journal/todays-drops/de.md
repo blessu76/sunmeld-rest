@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Heutige Abfolge, Solo-Stapeln, Bestpunktzahl, Journal
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Tippe auf dem Startbildschirm der Sunmeld-Testversion auf „Heute“, um die Solorunde „Heutige Abfolge“ zu öffnen. Das Datum deines Geräts bestimmt die Reihenfolge der Steine. Das Spiel ist weiterhin für iOS und Android in Entwicklung.
 

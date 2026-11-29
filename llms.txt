@@ -29,6 +29,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (English)
 
+- [Same sequence, another try at Today’s drops](https://sunmeld.ipe.rest/journal/todays-drops/) — 2026-11-29 — In Sunmeld’s daily solo round, keep the order of the stones and change where you place them.
 - [When the scores are tied](https://sunmeld.ipe.rest/journal/when-scores-tie/) — 2026-11-28 — Here’s what settles a tied Sunmeld duel when it ends on points.
 - [The dashed circle before a drop](https://sunmeld.ipe.rest/journal/first-contact-guide/) — 2026-11-26 — Read Sunmeld’s aiming guide to see where a stone is likely to touch down first.
 - [A "new record" mark after a practice match](https://sunmeld.ipe.rest/journal/new-record/) — 2026-11-25 — When the result screen shows a new record, which records count, and how the mark appears.
@@ -59,6 +60,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (한국어)
 
+- [같은 돌 순서로 다시 두는 오늘의 낙하열](https://sunmeld.ipe.rest/ko/journal/todays-drops/) — 2026-11-29 — 혼자 쌓기의 「오늘의 낙하열」에서 돌 순서는 그대로 두고 놓는 자리를 바꿔 보세요.
 - [대결 점수가 같으면 누가 이길까요](https://sunmeld.ipe.rest/ko/journal/when-scores-tie/) — 2026-11-28 — 썬멜드에서 점수로 끝난 대결이 동점일 때 어떤 합치기가 승부를 가르는지 이야기해요.
 - [돌이 처음 닿을 곳을 알려 주는 점선](https://sunmeld.ipe.rest/ko/journal/first-contact-guide/) — 2026-11-26 — 조준할 때 보이는 점선 원을 읽고, 빈틈과 돌이 맞닿는 자리를 가늠하는 법을 소개해요.
 - [연습 대결 뒤에 뜨는 「새 기록」 표시](https://sunmeld.ipe.rest/ko/journal/new-record/) — 2026-11-25 — 결과 화면에 새 기록이 뜨는 때, 어떤 기록이 세어지는지, 그리고 표시가 어떻게 나타나는지 이야기해요.

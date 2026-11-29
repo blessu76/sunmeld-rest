@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, Urutan hari ini, susun solo, skor terbaik, jurnal
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Ketuk «Hari ini» di layar utama versi uji Sunmeld untuk membuka «Urutan hari ini», ronde menyusun batu sendiri. Tanggal di perangkat menentukan urutan batunya. Game ini masih dalam pengembangan untuk iOS dan Android.
 

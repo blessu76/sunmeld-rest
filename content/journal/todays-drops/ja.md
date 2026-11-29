@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: Sunmeld, 今日の落下列, ひとり積み, ベストスコア, ジャーナル
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Sunmeldのテスト版のホーム画面で「今日」を押すと、ひとりで石を積む「今日の落下列」が始まります。石が出る順番は端末の日付で決まります。現在、iOSとAndroid向けに開発中です。
 

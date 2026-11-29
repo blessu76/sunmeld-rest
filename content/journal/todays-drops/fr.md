@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, Chute du jour, empilement solo, meilleur score, journal
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Touchez « Du jour » depuis l’accueil de la version de test de Sunmeld pour ouvrir « Chute du jour », une partie d’empilement en solo. La date de votre appareil fixe l’ordre des pierres. Le jeu est toujours en développement pour iOS et Android.
 

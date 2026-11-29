@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, Queda de hoje, empilhamento solo, melhor pontuação, diário
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Toque em “Hoje” na tela inicial da versão de teste do Sunmeld para abrir “Queda de hoje”, uma rodada de empilhamento solo. A data do seu aparelho define a ordem das pedras. O jogo continua em desenvolvimento para iOS e Android.
 

@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, Caída de hoy, apilar en solitario, mejor puntuación, diario
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Toca «Hoy» en la pantalla de inicio de la versión de prueba de Sunmeld para abrir «Caída de hoy», una partida en solitario. La fecha de tu dispositivo determina el orden de las piedras. El juego sigue en desarrollo para iOS y Android.
 

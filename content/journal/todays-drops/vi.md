@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, Chuỗi đá hôm nay, xếp đá một mình, điểm cao nhất, nhật ký
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Chạm vào “Hôm nay” trên màn hình chính của bản thử nghiệm Sunmeld để mở “Chuỗi đá hôm nay”, một lượt xếp đá một mình. Ngày trên thiết bị quyết định thứ tự đá xuất hiện. Trò chơi vẫn đang được phát triển cho iOS và Android.
 

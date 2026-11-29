@@ -5,6 +5,7 @@ slug: todays-drops
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 오늘의 낙하열, 혼자 쌓기, 최고 점수, 저널
+published: 2026-11-29T18:00+09:00
 ---
 썬멜드 테스트 빌드의 홈에서 「오늘」을 누르면 혼자 쌓기의 「오늘의 낙하열」을 시작해요. 어떤 돌이 어떤 순서로 나올지는 기기의 날짜가 정해요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

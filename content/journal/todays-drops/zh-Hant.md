@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 今日落石, 單人堆疊, 最高分, 日誌
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 在 Sunmeld 測試版首頁點一下「今日」，就能開啟「今日落石」的單人堆疊對局。石頭出現的順序由裝置上的日期決定。遊戲目前仍在為 iOS 與 Android 開發中。
 

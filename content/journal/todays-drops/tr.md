@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, Bugünün dizisi, tek kişilik oyun, en iyi puan, günlük
 translation_of: en
+published: 2026-11-29T18:00+09:00
 ---
 Sunmeld’in test sürümünde ana ekrandaki “Bugün” düğmesine dokunarak tek kişilik “Bugünün dizisi” turunu açabilirsin. Taşların sırasını cihazındaki tarih belirler. Oyun hâlâ iOS ve Android için geliştiriliyor.
 
