@@ -15,7 +15,7 @@ Selecciona «Rival punteado» y las piedras del rival tendrán un anillo discont
 
 ## Busca niveles iguales por el número
 
-Activa los números de nivel y aparecerá un número pequeño en la parte inferior de cada piedra del recipiente. Busca números iguales y fíjate en dónde podrían tocarse esas piedras.
+Activa los números de nivel y aparecerá un número pequeño en la parte inferior de cada piedra del recipiente. Busca números iguales y fíjate en dónde podrían tocarse esas piedras. También puedes usar esta opción al apilar en solitario.
 
 ## Preguntas frecuentes
 

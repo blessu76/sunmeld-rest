@@ -7,7 +7,7 @@ category: devlog
 keywords: Sunmeld, garis tepi batu, angka tingkat, aksesibilitas, jurnal
 translation_of: en
 ---
-Saat wadah mulai penuh, makin sulit melihat siapa pemilik batu atau batu mana yang bisa bergabung. Di pengaturan versi uji Sunmeld, kamu bisa mengubah garis tepi dan menyalakan angka tingkat agar keduanya mudah dibaca langsung pada batu. Game ini masih dalam pengembangan untuk iOS dan Android.
+Saat wadah mulai penuh, makin sulit melihat siapa pemilik batu atau batu mana yang bisa bergabung. Di pengaturan versi uji Sunmeld, kamu bisa mengubah garis tepi dan menyalakan angka tahap agar keduanya mudah dibaca langsung pada batu. Game ini masih dalam pengembangan untuk iOS dan Android.
 
 ## Lihat pemiliknya dari garis tepi
 
@@ -15,7 +15,7 @@ Pilih «Lawan putus-putus» agar batu lawan memakai garis tepi putus-putus. Gari
 
 ## Temukan batu setingkat lewat angka
 
-Nyalakan angka tingkat dan angka kecil akan muncul di bagian bawah setiap batu di dalam wadah. Cari angka yang sama lalu lihat di mana batu-batu itu bisa bersentuhan.
+Nyalakan angka tahap dan angka kecil akan muncul di bagian bawah setiap batu di dalam wadah. Cari angka yang sama lalu lihat di mana batu-batu itu bisa bersentuhan. Pengaturan ini juga bisa dipakai saat menyusun batu sendirian.
 
 ## Pertanyaan umum
 
@@ -27,6 +27,6 @@ Jika «Lawan putus-putus» dipilih, batu lawan di dalam wadah memakai garis putu
 
 Angka itu menunjukkan tingkatnya. Batu dengan angka yang sama ada di tingkat yang sama.
 
-### Apakah angka tingkat juga muncul saat menyusun batu sendirian?
+### Apakah angka tahap juga muncul saat menyusun batu sendirian?
 
-Ya. Kalau pengaturan itu dinyalakan, batu di dalam wadah juga menampilkan angka tingkat dalam mode solo.
+Ya. Kalau pengaturan itu dinyalakan, batu di dalam wadah juga menampilkan angka tahap dalam mode solo.

@@ -7,7 +7,7 @@ category: devlog
 keywords: Sunmeld, Steinumrisse, Stufenzahlen, Barrierefreiheit, Journal
 translation_of: en
 ---
-Je voller das Glas wird, desto schwerer lässt sich erkennen, wem ein Stein gehört und welche Steine zusammenpassen. In den Einstellungen der Sunmeld-Testversion kannst du die Umrisse anpassen und Stufenzahlen einschalten. Beides siehst du dann direkt an den Steinen. Das Spiel ist weiterhin für iOS und Android in Entwicklung.
+Je voller das Glas wird, desto schwerer lässt sich erkennen, wem ein Stein gehört und welche Steine zusammenpassen. In den Einstellungen der Sunmeld-Testversion kannst du die Umrisse anpassen und Stufenzahlen einschalten, damit beides direkt an den Steinen erkennbar ist. Das Spiel ist weiterhin für iOS und Android in Entwicklung.
 
 ## Die Ringe zeigen, wem ein Stein gehört
 
@@ -15,7 +15,7 @@ Wählst du „Gegner gestrichelt“, bekommen gegnerische Steine einen gestriche
 
 ## Gleiche Stufen an den Zahlen erkennen
 
-Schaltest du die Stufenzahlen ein, erscheint unten an jedem Stein im Glas eine kleine Zahl. Suche gleiche Zahlen und schau, wo sich die Steine berühren könnten.
+Schaltest du die Stufenzahlen ein, erscheint unten an jedem Stein im Glas eine kleine Zahl. Suche gleiche Zahlen und schau, wo sich die Steine berühren könnten. Diese Einstellung kannst du auch beim Solo-Stapeln nutzen.
 
 ## Häufige Fragen
 

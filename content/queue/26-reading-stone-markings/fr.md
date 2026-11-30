@@ -7,7 +7,7 @@ category: devlog
 keywords: Sunmeld, contours, numéros de niveau, accessibilité, journal
 translation_of: en
 ---
-Quand le bocal se remplit, il devient plus difficile de voir à qui appartient une pierre ou quelles pierres peuvent fusionner. Dans les réglages de la version de test de Sunmeld, vous pouvez modifier les contours et activer les numéros de niveau pour lire ces deux informations directement sur les pierres. Le jeu est toujours en développement pour iOS et Android.
+Quand le bocal se remplit, il devient plus difficile de voir à qui appartient une pierre ou quelles pierres peuvent fusionner. Dans les réglages de la version de test de Sunmeld, vous pouvez modifier les contours et activer les numéros de palier pour lire ces deux informations directement sur les pierres. Le jeu est toujours en développement pour iOS et Android.
 
 ## L’anneau indique à qui appartient la pierre
 
@@ -15,7 +15,7 @@ Choisissez « Rival pointillé » et les pierres adverses auront un anneau en po
 
 ## Retrouver les pierres du même niveau
 
-Activez les numéros de niveau et un petit chiffre s’affichera au bas de chaque pierre dans le bocal. Repérez les chiffres identiques et regardez où ces pierres pourraient se toucher.
+Activez les numéros de palier et un petit chiffre s’affichera au bas de chaque pierre dans le bocal. Repérez les chiffres identiques et regardez où ces pierres pourraient se toucher. Vous pouvez aussi utiliser ce réglage en mode solo.
 
 ## Questions fréquentes
 
@@ -27,6 +27,6 @@ Si « Rival pointillé » est sélectionné, les pierres adverses dans le bocal 
 
 Il indique son niveau. Deux pierres portant le même numéro sont de même niveau.
 
-### Les numéros de niveau s’affichent-ils en solo ?
+### Les numéros de palier s’affichent-ils en solo ?
 
-Oui. Quand l’option est activée, les pierres dans le bocal affichent aussi leur numéro de niveau en mode solo.
+Oui. Quand l’option est activée, les pierres dans le bocal affichent aussi leur numéro de palier en mode solo.

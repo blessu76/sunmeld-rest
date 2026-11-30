@@ -14,7 +14,7 @@ Set the outline to “Rival dashed” and rival stones get a dashed ring. Your s
 
 ## Find matching stages by number
 
-Turn on “Stage numbers” and a small number appears near the bottom of each stone in the jar. Look for matching numbers and see where those stones might touch.
+Turn on “Stage numbers” and a small number appears near the bottom of each stone in the jar. Look for matching numbers and see where those stones might touch. This setting works in solo stacking too.
 
 ## FAQ
 

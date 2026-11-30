@@ -15,7 +15,7 @@ Escolha “Rival tracejado” para colocar um anel tracejado nas pedras do adver
 
 ## Procure pedras do mesmo nível pelo número
 
-Ative os números de nível e um número pequeno aparece perto da parte de baixo de cada pedra no pote. Procure números iguais e veja onde essas pedras podem se tocar.
+Ative os números de nível e um número pequeno aparece perto da parte de baixo de cada pedra no pote. Procure números iguais e veja onde essas pedras podem se tocar. Você também pode usar essa opção no modo solo.
 
 ## Perguntas frequentes
 

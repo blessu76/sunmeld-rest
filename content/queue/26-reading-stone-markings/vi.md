@@ -7,7 +7,7 @@ category: devlog
 keywords: Sunmeld, đường viền đá, số cấp, trợ năng, nhật ký
 translation_of: en
 ---
-Khi lọ đầy dần, bạn có thể khó nhận ra viên đá thuộc về bên nào hoặc viên nào có thể hợp nhất với nhau. Trong phần cài đặt của bản thử nghiệm Sunmeld, bạn có thể đổi đường viền và bật số cấp để đọc cả hai thông tin ngay trên các viên đá. Trò chơi vẫn đang được phát triển cho iOS và Android.
+Khi lọ đầy dần, bạn có thể khó nhận ra viên đá thuộc về bên nào hoặc viên nào có thể hợp nhất với nhau. Trong phần cài đặt của bản thử nghiệm Sunmeld, bạn có thể đổi đường viền và bật số bậc để đọc cả hai thông tin ngay trên các viên đá. Trò chơi vẫn đang được phát triển cho iOS và Android.
 
 ## Nhìn đường viền để biết đá của bên nào
 
@@ -15,7 +15,7 @@ Chọn “Đối thủ nét đứt” và các viên đá của đối thủ s�
 
 ## Tìm các viên cùng cấp qua con số
 
-Bật số cấp và một con số nhỏ sẽ hiện gần mép dưới mỗi viên đá trong lọ. Hãy tìm các viên có cùng số và xem chúng có thể chạm nhau ở đâu.
+Bật số bậc và một con số nhỏ sẽ hiện gần mép dưới mỗi viên đá trong lọ. Hãy tìm các viên có cùng số và xem chúng có thể chạm nhau ở đâu. Bạn cũng có thể dùng tùy chọn này khi xếp đá một mình.
 
 ## Câu hỏi thường gặp
 
@@ -27,6 +27,6 @@ Khi chọn “Đối thủ nét đứt”, các viên đá của đối thủ tr
 
 Con số cho biết cấp của viên đá. Những viên mang cùng số thuộc cùng một cấp.
 
-### Số cấp có xuất hiện khi xếp đá một mình không?
+### Số bậc có xuất hiện khi xếp đá một mình không?
 
-Có. Khi bật tùy chọn này, các viên đá trong lọ cũng hiện số cấp ở chế độ chơi một mình.
+Có. Khi bật tùy chọn này, các viên đá trong lọ cũng hiện số bậc ở chế độ chơi một mình.

@@ -7,7 +7,7 @@ category: devlog
 keywords: Sunmeld, taş çizgileri, seviye sayıları, erişilebilirlik, günlük
 translation_of: en
 ---
-Kavanoz doldukça hangi taşın kime ait olduğunu ve hangilerinin birleşebileceğini görmek zorlaşabilir. Sunmeld’in test sürümündeki ayarlardan dış çizgileri değiştirip seviye sayılarını açabilir ve iki bilgiyi de taşların üzerinden okuyabilirsin. Oyun hâlâ iOS ve Android için geliştiriliyor.
+Kavanoz doldukça hangi taşın kime ait olduğunu ve hangilerinin birleşebileceğini görmek zorlaşabilir. Sunmeld’in test sürümündeki ayarlardan dış çizgileri değiştirip aşama sayılarını açabilir ve iki bilgiyi de taşların üzerinden okuyabilirsin. Oyun hâlâ iOS ve Android için geliştiriliyor.
 
 ## Çember taşın sahibini gösterir
 
@@ -15,7 +15,7 @@ Kavanoz doldukça hangi taşın kime ait olduğunu ve hangilerinin birleşebilec
 
 ## Seviyeleri sayıya göre eşleştir
 
-Seviye sayılarını açınca kavanozdaki her taşın altına yakın küçük bir sayı görünür. Aynı sayıyı taşıyan taşları bulup nerede temas edebileceklerine bak.
+Aşama sayılarını açınca kavanozdaki her taşın altına yakın küçük bir sayı görünür. Aynı sayıyı taşıyan taşları bulup nerede temas edebileceklerine bak. Bu ayarı tek kişilik oyunda da kullanabilirsin.
 
 ## Sık sorulan sorular
 
@@ -27,6 +27,6 @@ Seviye sayılarını açınca kavanozdaki her taşın altına yakın küçük bi
 
 Sayı, taşın seviyesini gösterir. Aynı sayıyı taşıyan taşlar aynı seviyededir.
 
-### Seviye sayıları tek kişilik oyunda da görünür mü?
+### Aşama sayıları tek kişilik oyunda da görünür mü?
 
-Evet. Ayar açıkken tek kişilik oyunda da kavanozdaki taşların seviyeleri sayıyla gösterilir.
+Evet. Ayar açıkken tek kişilik oyunda da kavanozdaki taşlarda aşama sayıları görünür.
