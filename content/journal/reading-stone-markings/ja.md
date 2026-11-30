@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: Sunmeld, 石の輪郭, 段階の数字, アクセシビリティ, ジャーナル
 translation_of: en
+published: 2026-11-30T16:00+09:00
 ---
 容器に石が増えると、どちらの石か、どれとどれが合体できるかが見分けにくくなります。Sunmeldのテスト版では、設定で輪郭を変えたり段階の数字を表示したりすると、石を見ながら両方を確かめられます。現在、iOSとAndroid向けに開発中です。
 

@@ -5,6 +5,7 @@ slug: reading-stone-markings
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 돌 윤곽, 단계 숫자, 접근성, 저널
+published: 2026-11-30T16:00+09:00
 ---
 통에 돌이 모이면 어느 쪽 돌인지와 어떤 돌끼리 합칠 수 있는지를 한눈에 보기가 어려워요. 썬멜드 테스트 빌드 설정에서 윤곽과 단계 숫자를 골라 두면 두 정보를 돌 위에서 바로 읽을 수 있어요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

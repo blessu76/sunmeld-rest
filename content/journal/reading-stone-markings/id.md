@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, garis tepi batu, angka tingkat, aksesibilitas, jurnal
 translation_of: en
+published: 2026-11-30T16:00+09:00
 ---
 Saat wadah mulai penuh, makin sulit melihat siapa pemilik batu atau batu mana yang bisa bergabung. Di pengaturan versi uji Sunmeld, kamu bisa mengubah garis tepi dan menyalakan angka tahap agar keduanya mudah dibaca langsung pada batu. Game ini masih dalam pengembangan untuk iOS dan Android.
 

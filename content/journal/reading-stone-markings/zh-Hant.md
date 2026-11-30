@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 石頭外框, 階級數字, 無障礙, 日誌
 translation_of: en
+published: 2026-11-30T16:00+09:00
 ---
 罐子裡的石頭一多，就更難看出石頭是哪一方的，或哪些石頭能合併。你可以在 Sunmeld 測試版的設定裡調整外框樣式、開啟階段數字，直接從石頭上讀出這兩種資訊。遊戲目前仍在為 iOS 與 Android 開發中。
 

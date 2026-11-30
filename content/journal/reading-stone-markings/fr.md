@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, contours, numéros de niveau, accessibilité, journal
 translation_of: en
+published: 2026-11-30T16:00+09:00
 ---
 Quand le bocal se remplit, il devient plus difficile de voir à qui appartient une pierre ou quelles pierres peuvent fusionner. Dans les réglages de la version de test de Sunmeld, vous pouvez modifier les contours et activer les numéros de palier pour lire ces deux informations directement sur les pierres. Le jeu est toujours en développement pour iOS et Android.
 

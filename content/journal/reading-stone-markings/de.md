@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Steinumrisse, Stufenzahlen, Barrierefreiheit, Journal
 translation_of: en
+published: 2026-11-30T16:00+09:00
 ---
 Je voller das Glas wird, desto schwerer lässt sich erkennen, wem ein Stein gehört und welche Steine zusammenpassen. In den Einstellungen der Sunmeld-Testversion kannst du die Umrisse anpassen und Stufenzahlen einschalten, damit beides direkt an den Steinen erkennbar ist. Das Spiel ist weiterhin für iOS und Android in Entwicklung.
 

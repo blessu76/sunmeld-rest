@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, đường viền đá, số cấp, trợ năng, nhật ký
 translation_of: en
+published: 2026-11-30T16:00+09:00
 ---
 Khi lọ đầy dần, bạn có thể khó nhận ra viên đá thuộc về bên nào hoặc viên nào có thể hợp nhất với nhau. Trong phần cài đặt của bản thử nghiệm Sunmeld, bạn có thể đổi đường viền và bật số bậc để đọc cả hai thông tin ngay trên các viên đá. Trò chơi vẫn đang được phát triển cho iOS và Android.
 

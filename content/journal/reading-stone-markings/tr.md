@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, taş çizgileri, seviye sayıları, erişilebilirlik, günlük
 translation_of: en
+published: 2026-11-30T16:00+09:00
 ---
 Kavanoz doldukça hangi taşın kime ait olduğunu ve hangilerinin birleşebileceğini görmek zorlaşabilir. Sunmeld’in test sürümündeki ayarlardan dış çizgileri değiştirip aşama sayılarını açabilir ve iki bilgiyi de taşların üzerinden okuyabilirsin. Oyun hâlâ iOS ve Android için geliştiriliyor.
 
