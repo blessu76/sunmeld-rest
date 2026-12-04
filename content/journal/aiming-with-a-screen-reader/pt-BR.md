@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, leitor de tela, mira, queda de pedras, acessibilidade
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 Na versão de teste de Sunmeld, você pode usar o leitor de tela para escolher onde uma pedra vai cair em um duelo ou no modo Empilhar sozinho. O jogo ainda está em desenvolvimento para iOS e Android.
 

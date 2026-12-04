@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 螢幕閱讀器, 瞄準, 落石, 無障礙
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 在 Sunmeld 測試版的對戰與單人堆疊中，可以用螢幕閱讀器選擇石頭要落下的位置。遊戲仍在為 iOS 和 Android 開發中。
 

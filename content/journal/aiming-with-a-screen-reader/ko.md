@@ -5,6 +5,7 @@ slug: aiming-with-a-screen-reader
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 스크린리더, 조준, 돌 놓기, 접근성
+published: 2026-12-04T14:20+09:00
 ---
 썬멜드 테스트 빌드에서는 대결과 혼자 쌓기에서 스크린리더로 돌이 떨어질 자리를 고를 수 있어요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, ekran okuyucu, nişan alma, taş bırakma, erişilebilirlik
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 Sunmeld’in test sürümünde düello oynarken veya tek başına taş dizerken, taşın düşeceği yeri ekran okuyucuyla seçebilirsin. Oyun iOS ve Android için geliştirilmeye devam ediyor.
 

@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, lector de pantalla, apuntar, caída de piedras, accesibilidad
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 En la versión de prueba de Sunmeld, puedes elegir con el lector de pantalla dónde cae una piedra, tanto en un duelo como en Apilar en solitario. El juego sigue en desarrollo para iOS y Android.
 

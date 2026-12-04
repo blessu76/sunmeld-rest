@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, pembaca layar, bidikan, menjatuhkan batu, aksesibilitas
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 Di versi uji Sunmeld, kamu bisa memilih tempat jatuhnya batu dengan pembaca layar saat bermain duel atau Susun Sendiri. Game ini masih dikembangkan untuk iOS dan Android.
 

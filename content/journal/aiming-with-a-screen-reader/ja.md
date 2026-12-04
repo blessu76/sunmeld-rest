@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, スクリーンリーダー, 照準, アクセシビリティ
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 サンメルドのテスト版では、対戦や「ひとりで積む」でスクリーンリーダーを使って石を落とす位置を選べます。ゲームは iOS と Android 向けに開発中です。
 

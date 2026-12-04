@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, lecteur d’écran, visée, lâcher une pierre, accessibilité
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 Dans la version de test de Sunmeld, le lecteur d’écran permet de choisir où lâcher une pierre en duel ou dans le mode Empiler en solo. Le jeu est toujours en développement pour iOS et Android.
 

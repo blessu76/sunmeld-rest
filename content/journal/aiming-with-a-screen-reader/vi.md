@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, trình đọc màn hình, ngắm, thả đá, trợ năng
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 Trong bản thử nghiệm của Sunmeld, bạn có thể dùng trình đọc màn hình để chọn vị trí thả đá khi đấu hoặc xếp một mình. Trò chơi vẫn đang được phát triển cho iOS và Android.
 

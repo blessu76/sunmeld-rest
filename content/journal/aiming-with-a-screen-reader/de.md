@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Screenreader, Zielen, Steine fallen lassen, Barrierefreiheit
 translation_of: en
+published: 2026-12-04T14:20+09:00
 ---
 In der Testversion von Sunmeld kannst du mit einem Screenreader wählen, wo ein Stein im Duell oder beim Solo-Stapeln fällt. Das Spiel ist noch für iOS und Android in Entwicklung.
 

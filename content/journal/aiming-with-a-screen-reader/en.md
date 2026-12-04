@@ -5,6 +5,7 @@ slug: aiming-with-a-screen-reader
 lang: en
 category: devlog
 keywords: Sunmeld, screen reader, aiming, stone drop, accessibility
+published: 2026-12-04T14:20+09:00
 ---
 In the Sunmeld test build, you can use a screen reader to choose where a stone falls in a duel or Solo Stack. The game is still in development for iOS and Android.
 
