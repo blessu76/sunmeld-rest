@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, tayangan ulang, adegan terakhir, duel, Susun Sendiri
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 Di versi uji Sunmeld 1.0.0(32), «Ke akhir» membawamu ke adegan terakhir tayangan ulang duel atau Susun Sendiri. Game ini masih dikembangkan untuk iOS dan Android.
 

@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 重播, 最後一幕, 對戰, 單人堆疊
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 在 Sunmeld 測試版 1.0.0(32) 中，對戰與單人堆疊的重播都可以用「跳到結局」前往最後一幕。遊戲仍在為 iOS 和 Android 開發中。
 

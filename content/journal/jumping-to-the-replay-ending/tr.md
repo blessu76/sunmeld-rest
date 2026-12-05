@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, tekrar, son sahne, düello, tek başına
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 Sunmeld’in 1.0.0(32) test sürümünde «Sona git» düello tekrarının veya tek başına oynadığın turun tekrarının son sahnesine götürür. Oyun iOS ve Android için geliştirilmeye devam ediyor.
 

@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Wiederholung, letzte Szene, Duell, Solo-Stapeln
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 In der Sunmeld-Testversion 1.0.0(32) bringt dich „Zum Ende“ zur letzten Szene der Wiederholung eines Duells oder einer Solo-Runde. Das Spiel ist noch für iOS und Android in Entwicklung.
 

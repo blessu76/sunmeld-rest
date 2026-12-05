@@ -5,6 +5,7 @@ slug: jumping-to-the-replay-ending
 lang: en
 category: devlog
 keywords: Sunmeld, replay, last scene, duel, Solo Stack
+published: 2026-12-05T16:39+09:00
 ---
 In Sunmeld test build 1.0.0(32), “To end” takes you to the last scene of a duel or Solo Stack replay. The game is still in development for iOS and Android.
 

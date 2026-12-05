@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, xem lại, cảnh cuối, đấu, xếp một mình
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 Trong bản thử nghiệm 1.0.0(32) của Sunmeld, nút «Tới cuối» đưa bạn đến cảnh cuối khi xem lại ván đấu hoặc ván xếp một mình. Trò chơi vẫn đang được phát triển cho iOS và Android.
 

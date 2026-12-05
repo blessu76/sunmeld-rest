@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, リプレイ, 最後の場面, 対戦, ひとりで積む
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 サンメルドのテストビルド 1.0.0(32) では、対戦や「ひとりで積む」のリプレイで「結末へ」を押すと、最後の場面に移れます。ゲームは iOS と Android 向けに開発中です。
 

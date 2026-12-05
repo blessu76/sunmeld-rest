@@ -5,6 +5,7 @@ slug: jumping-to-the-replay-ending
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 다시 보기, 결말, 대결, 혼자 쌓기
+published: 2026-12-05T16:39+09:00
 ---
 썬멜드 테스트 빌드 1.0.0(32)에서는 대결과 혼자 쌓기의 다시 보기에서 「결말로」를 눌러 마지막 장면으로 갈 수 있어요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

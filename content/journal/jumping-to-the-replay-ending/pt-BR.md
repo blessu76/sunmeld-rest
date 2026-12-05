@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, reprise, última cena, duelo, empilhar sozinho
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 Na versão de teste 1.0.0(32) de Sunmeld, «Ir ao fim» leva à última cena da reprise de um duelo ou do modo Empilhar sozinho. O jogo ainda está em desenvolvimento para iOS e Android.
 

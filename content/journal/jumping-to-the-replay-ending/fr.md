@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, rediffusion, dernière scène, duel, empiler en solo
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 Dans la version de test 1.0.0(32) de Sunmeld, « À la fin » permet d’accéder à la dernière scène d’un duel ou d’une partie en mode Empiler en solo. Le jeu est toujours en développement pour iOS et Android.
 

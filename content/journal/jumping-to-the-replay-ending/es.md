@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, repetición, última escena, duelo, apilar en solitario
 translation_of: en
+published: 2026-12-05T16:39+09:00
 ---
 En la versión de prueba 1.0.0(32) de Sunmeld, «Al final» te lleva a la última escena de la repetición de un duelo o de Apilar en solitario. El juego sigue en desarrollo para iOS y Android.
 
