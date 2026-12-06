@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, 一時停止, キーボード, フォーカス, アクセシビリティ
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 サンメルドのテスト版では、対戦や「ひとりで積む」の一時停止メニューをキーボードで操作して、同じプレイを再開できます。ゲームは iOS と Android 向けに開発中です。
 

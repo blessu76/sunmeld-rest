@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, menu tạm dừng, bàn phím, tiêu điểm, trợ năng
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 Trong bản thử nghiệm của Sunmeld, bạn có thể dùng bàn phím để di chuyển trong menu tạm dừng và tiếp tục ván đang chơi, dù là đấu hay xếp một mình. Trò chơi vẫn đang được phát triển cho iOS và Android.
 

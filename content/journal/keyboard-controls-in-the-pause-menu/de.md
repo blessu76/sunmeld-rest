@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Pausenmenü, Tastatur, Fokus, Barrierefreiheit
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 In der Testversion von Sunmeld kannst du das Pausenmenü im Duell oder beim Solo-Stapeln per Tastatur bedienen und dieselbe Runde fortsetzen. Das Spiel ist noch für iOS und Android in Entwicklung.
 

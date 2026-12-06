@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, duraklatma menüsü, klavye, odak, erişilebilirlik
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 Sunmeld’in test sürümünde düelloda veya tek başına oynarken duraklatma menüsünde klavyeyle gezinebilir ve aynı tura devam edebilirsin. Oyun iOS ve Android için geliştirilmeye devam ediyor.
 

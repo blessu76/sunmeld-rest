@@ -29,6 +29,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (English)
 
+- [Using the pause menu with a keyboard](https://sunmeld.ipe.rest/journal/keyboard-controls-in-the-pause-menu/) — 2026-12-06 — Use Tab and Enter or Space to navigate the Sunmeld pause menu and return to the same round.
 - [Go straight to the end of a replay](https://sunmeld.ipe.rest/journal/jumping-to-the-replay-ending/) — 2026-12-05 — From the result screen, open a Sunmeld replay and see the last scene of a duel or Solo Stack round.
 - [Aiming a stone with a screen reader](https://sunmeld.ipe.rest/journal/aiming-with-a-screen-reader/) — 2026-12-04 — Choose where a stone will fall in a Sunmeld duel or solo round, then drop it from that spot.
 - [Reading the rings and numbers on stones](https://sunmeld.ipe.rest/journal/reading-stone-markings/) — 2026-11-30 — Use outlines and stage numbers to read the stones in a crowded Sunmeld jar.
@@ -63,6 +64,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (한국어)
 
+- [키보드로 일시정지 메뉴 쓰기](https://sunmeld.ipe.rest/ko/journal/keyboard-controls-in-the-pause-menu/) — 2026-12-06 — 썬멜드 일시정지 메뉴에서 Tab과 Enter 또는 스페이스바로 버튼을 골라 같은 판으로 돌아와요.
 - [다시 보기에서 마지막 장면으로 가기](https://sunmeld.ipe.rest/ko/journal/jumping-to-the-replay-ending/) — 2026-12-05 — 썬멜드 결과 화면에서 다시 보기를 열고 대결이나 혼자 쌓기의 마지막 장면을 확인해요.
 - [스크린리더로 돌을 놓을 자리 고르기](https://sunmeld.ipe.rest/ko/journal/aiming-with-a-screen-reader/) — 2026-12-04 — 썬멜드 대결과 혼자 쌓기에서 스크린리더로 낙하 위치를 한 칸씩 옮겨 돌을 놓아요.
 - [돌의 주인과 단계를 읽는 두 가지 표시](https://sunmeld.ipe.rest/ko/journal/reading-stone-markings/) — 2026-11-30 — 썬멜드에서 돌의 윤곽과 단계 숫자를 켜면, 통이 차도 어떤 돌을 보고 있는지 가늠하기 쉬워요.

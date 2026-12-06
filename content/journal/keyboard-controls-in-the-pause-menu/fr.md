@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, menu de pause, clavier, focus, accessibilité
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 Dans la version de test de Sunmeld, vous pouvez parcourir le menu de pause au clavier et reprendre la même partie en duel ou dans le mode Empiler en solo. Le jeu est toujours en développement pour iOS et Android.
 

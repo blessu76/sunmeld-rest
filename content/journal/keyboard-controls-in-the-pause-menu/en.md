@@ -5,6 +5,7 @@ slug: keyboard-controls-in-the-pause-menu
 lang: en
 category: devlog
 keywords: Sunmeld, pause menu, keyboard, focus, accessibility
+published: 2026-12-06T18:07+09:00
 ---
 In the Sunmeld test build, you can use a keyboard to navigate the pause menu in a duel or Solo Stack and resume the same round. The game is still in development for iOS and Android.
 

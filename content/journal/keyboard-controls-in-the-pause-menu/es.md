@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, menú de pausa, teclado, foco, accesibilidad
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 En la versión de prueba de Sunmeld, puedes usar el teclado para recorrer el menú de pausa y continuar la misma partida en un duelo o en Apilar en solitario. El juego sigue en desarrollo para iOS y Android.
 

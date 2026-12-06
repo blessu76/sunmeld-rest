@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 暫停選單, 鍵盤, 焦點, 無障礙
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 在 Sunmeld 測試版的對戰與單人堆疊中，可以用鍵盤操作暫停選單，接著繼續同一局。遊戲仍在為 iOS 和 Android 開發中。
 

@@ -5,6 +5,7 @@ slug: keyboard-controls-in-the-pause-menu
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 일시정지, 키보드, 초점, 접근성
+published: 2026-12-06T18:07+09:00
 ---
 썬멜드 테스트 빌드에서는 대결과 혼자 쌓기의 일시정지 메뉴를 키보드로 조작하고 같은 판을 이어서 할 수 있어요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

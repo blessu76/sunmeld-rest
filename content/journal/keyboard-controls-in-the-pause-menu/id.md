@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, menu jeda, keyboard, fokus, aksesibilitas
 translation_of: en
+published: 2026-12-06T18:07+09:00
 ---
 Di versi uji Sunmeld, kamu bisa memakai keyboard untuk membuka pilihan di menu jeda dan melanjutkan permainan yang sama saat bermain duel atau Susun Sendiri. Game ini masih dikembangkan untuk iOS dan Android.
 
