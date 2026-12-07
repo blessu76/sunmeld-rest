@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 iOSとAndroid向けに開発中のSunmeldでは、合体すると得点が入り、共有の容器の形も変わります。
 

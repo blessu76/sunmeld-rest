@@ -5,6 +5,7 @@ slug: look-beyond-the-next-merge
 lang: en
 category: devlog
 keywords: Sunmeld, merge, board, strategy
+published: 2026-12-07T12:42+09:00
 ---
 In Sunmeld, which is in development for iOS and Android, a merge adds points and changes the shared tub.
 

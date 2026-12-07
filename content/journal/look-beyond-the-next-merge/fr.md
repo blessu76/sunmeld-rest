@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 Dans Sunmeld, en développement pour iOS et Android, une fusion rapporte des points et modifie aussi la cuve partagée.
 

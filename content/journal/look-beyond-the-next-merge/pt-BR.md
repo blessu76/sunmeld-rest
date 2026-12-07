@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 Em Sunmeld, em desenvolvimento para iOS e Android, uma fusão soma pontos e também muda o recipiente compartilhado.
 

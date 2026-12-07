@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 In Sunmeld, das für iOS und Android entwickelt wird, bringt eine Verschmelzung Punkte und verändert zugleich den gemeinsamen Behälter.
 

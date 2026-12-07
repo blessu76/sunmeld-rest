@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 Sunmeld 目前正在為 iOS 和 Android 開發；在遊戲中，合併會增加分數，也會改變共用容器的樣子。
 

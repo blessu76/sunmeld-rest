@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 iOS ve Android için geliştirilmekte olan Sunmeld’de birleşme puan kazandırır ve ortak kabı da değiştirir.
 

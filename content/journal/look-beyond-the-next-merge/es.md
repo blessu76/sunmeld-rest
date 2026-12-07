@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 En Sunmeld, en desarrollo para iOS y Android, una fusión suma puntos y también cambia la cubeta compartida.
 

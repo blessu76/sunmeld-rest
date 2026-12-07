@@ -6,6 +6,7 @@ lang: th
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 Sunmeld กำลังอยู่ระหว่างการพัฒนาสำหรับ iOS และ Android การรวมจะเพิ่มคะแนนและเปลี่ยนรูปทรงของภาชนะที่ใช้ร่วมกันด้วย
 

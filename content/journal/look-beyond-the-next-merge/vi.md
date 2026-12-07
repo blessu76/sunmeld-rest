@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, merge, board, strategy
 translation_of: en
+published: 2026-12-07T12:42+09:00
 ---
 Sunmeld đang được phát triển cho iOS và Android; trong game, một lần hợp nhất vừa tăng điểm vừa làm thay đổi chiếc thùng chung.
 

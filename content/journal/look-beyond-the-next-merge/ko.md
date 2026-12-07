@@ -5,6 +5,7 @@ slug: look-beyond-the-next-merge
 lang: ko
 category: devlog
 keywords: Sunmeld, merge, board, strategy
+published: 2026-12-07T12:42+09:00
 ---
 iOS와 Android용으로 개발 중인 썬멜드에서는 합치기가 점수를 더하고 함께 쓰는 통의 모양도 바꿔요.
 
