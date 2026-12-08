@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-08T14:16+09:00
 ---
 Sunmeld 目前正在為 iOS 和 Android 開發；每顆石頭都會改變共用容器。簡單的計畫能幫助你留意盤面接下來提供的選擇。
 

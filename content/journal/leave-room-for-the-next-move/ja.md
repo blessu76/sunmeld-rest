@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-08T14:16+09:00
 ---
 iOSとAndroid向けに開発中のSunmeldでは、石を置くたびに共有の容器の形が変わります。小さな計画があると、次にできることに気づきやすくなります。
 
