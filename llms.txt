@@ -29,6 +29,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (English)
 
+- [Read the board across both turns](https://sunmeld.ipe.rest/journal/read-the-board-across-turns/) — 2026-12-09 — Read the board across both turns: a practical Sunmeld note about remember that the shared tub changes on your turn and the opponent’s.
 - [Keep room for the next move](https://sunmeld.ipe.rest/journal/leave-room-for-the-next-move/) — 2026-12-08 — Keep room for the next move: a practical Sunmeld note about leave open space after placing a stone.
 - [Look past the next merge](https://sunmeld.ipe.rest/journal/look-beyond-the-next-merge/) — 2026-12-07 — In Sunmeld, a merge adds points, but it also changes the shared tub. A useful move can leave a better board for what comes next.
 - [Using the pause menu with a keyboard](https://sunmeld.ipe.rest/journal/keyboard-controls-in-the-pause-menu/) — 2026-12-06 — Use Tab and Enter or Space to navigate the Sunmeld pause menu and return to the same round.
@@ -66,6 +67,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (한국어)
 
+- [두 차례의 판을 함께 살펴봐요](https://sunmeld.ipe.rest/ko/journal/read-the-board-across-turns/) — 2026-12-09 — 썬멜드에서 내 차례와 상대 차례에 함께 쓰는 통이 바뀐다는 점에 관한 짧은 플레이 팁이에요.
 - [다음 수를 둘 공간을 남겨요](https://sunmeld.ipe.rest/ko/journal/leave-room-for-the-next-move/) — 2026-12-08 — 썬멜드에서 돌을 놓은 뒤에도 열린 자리를 남기는 것에 관한 짧은 플레이 팁이에요.
 - [다음 합치기까지 살펴봐요](https://sunmeld.ipe.rest/ko/journal/look-beyond-the-next-merge/) — 2026-12-07 — 썬멜드에서 합치기는 점수를 더하지만 함께 쓰는 통의 모양도 바꿔요. 좋은 수는 다음에 놓을 자리를 더 나은 상태로 남길 수 있어요.
 - [키보드로 일시정지 메뉴 쓰기](https://sunmeld.ipe.rest/ko/journal/keyboard-controls-in-the-pause-menu/) — 2026-12-06 — 썬멜드 일시정지 메뉴에서 Tab과 Enter 또는 스페이스바로 버튼을 골라 같은 판으로 돌아와요.

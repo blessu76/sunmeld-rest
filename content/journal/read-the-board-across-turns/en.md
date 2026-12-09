@@ -5,6 +5,7 @@ slug: read-the-board-across-turns
 lang: en
 category: devlog
 keywords: Sunmeld, strategy, board, stones
+published: 2026-12-09T12:06+09:00
 ---
 In Sunmeld, in development for iOS and Android, each stone changes the shared tub. A small plan can help you notice what the board offers next.
 

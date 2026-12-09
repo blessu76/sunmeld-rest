@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-09T12:06+09:00
 ---
 Sunmeld đang được phát triển cho iOS và Android; mỗi viên đá làm thay đổi chiếc thùng chung. Một kế hoạch nhỏ giúp bạn nhận ra những lựa chọn tiếp theo trên bàn chơi.
 

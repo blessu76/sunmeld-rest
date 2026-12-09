@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-09T12:06+09:00
 ---
 Di Sunmeld, yang sedang dikembangkan untuk iOS dan Android, setiap batu mengubah wadah bersama. Rencana kecil dapat membantu melihat pilihan yang tersedia di papan.
 

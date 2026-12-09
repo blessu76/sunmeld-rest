@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-09T12:06+09:00
 ---
 Dans Sunmeld, en développement pour iOS et Android, chaque pierre modifie la cuve partagée. Un petit plan aide à remarquer les possibilités offertes par le plateau.
 

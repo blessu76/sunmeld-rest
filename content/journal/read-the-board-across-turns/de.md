@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-09T12:06+09:00
 ---
 In Sunmeld, das für iOS und Android entwickelt wird, verändert jeder Stein den gemeinsamen Behälter. Ein kleiner Plan hilft dabei, die nächsten Möglichkeiten auf dem Spielfeld zu erkennen.
 
