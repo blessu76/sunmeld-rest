@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-10T13:11+09:00
 ---
 iOS ve Android için geliştirilmekte olan Sunmeld’de her taş ortak kabı değiştirir. Küçük bir plan, tahtanın sırada sunduğu seçenekleri fark etmeye yardımcı olabilir.
 

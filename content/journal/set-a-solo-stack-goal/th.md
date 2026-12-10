@@ -6,6 +6,7 @@ lang: th
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-10T13:11+09:00
 ---
 Sunmeld กำลังอยู่ระหว่างการพัฒนาสำหรับ iOS และ Android หินแต่ละก้อนทำให้ภาชนะร่วมเปลี่ยนไป การวางแผนเล็ก ๆ ช่วยให้สังเกตทางเลือกถัดไปบนกระดานได้
 
