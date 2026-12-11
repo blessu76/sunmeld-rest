@@ -5,6 +5,7 @@ slug: review-one-choice-after-a-round
 lang: ko
 category: devlog
 keywords: Sunmeld, strategy, board, stones
+published: 2026-12-11T17:05+09:00
 ---
 iOS와 Android용으로 개발 중인 썬멜드에서는 돌을 놓을 때마다 함께 쓰는 통의 모양이 바뀌어요. 작은 계획을 세우면 다음에 보이는 자리를 살펴보기 좋아요.
 

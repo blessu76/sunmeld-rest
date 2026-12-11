@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, strategy, board, stones
 translation_of: en
+published: 2026-12-11T17:05+09:00
 ---
 En Sunmeld, en desarrollo para iOS y Android, cada piedra cambia la cubeta compartida. Un plan sencillo puede ayudarte a notar qué opciones ofrece el tablero.
 

@@ -5,6 +5,7 @@ slug: review-one-choice-after-a-round
 lang: en
 category: devlog
 keywords: Sunmeld, strategy, board, stones
+published: 2026-12-11T17:05+09:00
 ---
 In Sunmeld, in development for iOS and Android, each stone changes the shared tub. A small plan can help you notice what the board offers next.
 
