@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, tạm dừng, cài đặt, âm thanh
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 Trong bản thử nghiệm Sunmeld, bạn có thể chỉnh âm thanh từ menu tạm dừng khi đang đấu hoặc chơi một mình. Trò chơi đang được phát triển cho iOS và Android.
 

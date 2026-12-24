@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Sunmeld, pause, settings, sound
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 In the Sunmeld test build, you can change the sound from the pause menu in a duel or Solo Stack. The game is in development for iOS and Android.
 

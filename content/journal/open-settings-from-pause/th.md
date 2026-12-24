@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, หยุดชั่วคราว, ตั้งค่า, เสียง
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 ใน Sunmeld เวอร์ชันทดสอบ คุณปรับเสียงจากเมนูหยุดชั่วคราวได้ทั้งในโหมดดวลและโหมดเรียงเดี่ยว เกมกำลังพัฒนาสำหรับ iOS และ Android
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, pause, réglages, son
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 Dans la version de test de Sunmeld, vous pouvez régler le son depuis le menu de pause d’un duel ou d’une partie en solo. Le jeu est en développement pour iOS et Android.
 

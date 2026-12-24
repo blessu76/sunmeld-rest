@@ -29,6 +29,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (English)
 
+- [Change the sound while a round is paused](https://sunmeld.ipe.rest/journal/open-settings-from-pause/) — 2026-12-24 — Open Settings from the Sunmeld pause menu, change the sound and return to the same round.
 - [Review one choice after the round](https://sunmeld.ipe.rest/journal/review-one-choice-after-a-round/) — 2026-12-11 — Review one choice after the round: a practical Sunmeld note about look back at a placement and what followed.
 - [Set a small goal for a Solo Stack round](https://sunmeld.ipe.rest/journal/set-a-solo-stack-goal/) — 2026-12-10 — Set a small goal for a Solo Stack round: a practical Sunmeld note about choose one thing to notice as the stones settle.
 - [Read the board across both turns](https://sunmeld.ipe.rest/journal/read-the-board-across-turns/) — 2026-12-09 — Read the board across both turns: a practical Sunmeld note about remember that the shared tub changes on your turn and the opponent’s.
@@ -69,6 +70,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (한국어)
 
+- [판을 멈춘 채 소리 설정 바꾸기](https://sunmeld.ipe.rest/ko/journal/open-settings-from-pause/) — 2026-12-24 — 썬멜드 일시정지 메뉴에서 소리를 바꾸고 같은 판을 이어서 해요.
 - [한 판이 끝난 뒤 한 수를 돌아봐요](https://sunmeld.ipe.rest/ko/journal/review-one-choice-after-a-round/) — 2026-12-11 — 썬멜드에서 돌을 놓은 자리와 그다음에 이어진 일을 살펴보는 것에 관한 짧은 플레이 팁이에요.
 - [혼자 쌓기에서 작은 목표를 정해요](https://sunmeld.ipe.rest/ko/journal/set-a-solo-stack-goal/) — 2026-12-10 — 썬멜드에서 돌이 자리 잡을 때 한 가지를 살펴보는 것에 관한 짧은 플레이 팁이에요.
 - [두 차례의 판을 함께 살펴봐요](https://sunmeld.ipe.rest/ko/journal/read-the-board-across-turns/) — 2026-12-09 — 썬멜드에서 내 차례와 상대 차례에 함께 쓰는 통이 바뀐다는 점에 관한 짧은 플레이 팁이에요.

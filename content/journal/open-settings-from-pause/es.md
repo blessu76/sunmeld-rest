@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, pausa, ajustes, sonido
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 En la versión de prueba de Sunmeld puedes cambiar el sonido desde el menú de pausa, tanto en un duelo como en una partida en solitario. El juego está en desarrollo para iOS y Android.
 

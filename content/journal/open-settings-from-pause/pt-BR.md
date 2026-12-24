@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, pausa, ajustes, som
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 Na versão de teste de Sunmeld, dá para mudar o som pelo menu de pausa tanto no duelo quanto no modo solo. O jogo está em desenvolvimento para iOS e Android.
 

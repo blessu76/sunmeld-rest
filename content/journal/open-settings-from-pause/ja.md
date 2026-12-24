@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, サンメルド, 一時停止, 設定, サウンド
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 サンメルドのテスト版では、対戦や「ひとりで積む」の途中で一時停止してサウンドを変えられます。ゲームはiOSとAndroid向けに開発中です。
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Pause, Einstellungen, Ton
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 In der Testversion von Sunmeld kannst du den Ton über das Pausenmenü ändern, sowohl im Duell als auch im Solomodus. Das Spiel wird für iOS und Android entwickelt.
 

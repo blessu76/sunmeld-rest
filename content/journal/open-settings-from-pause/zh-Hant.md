@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, 暫停, 設定, 音效
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 在 Sunmeld 測試版中，不論是對決還是單人堆疊，都可以暫停後調整音效。遊戲目前正在為 iOS 和 Android 開發。
 

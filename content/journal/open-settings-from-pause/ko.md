@@ -6,6 +6,7 @@ lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 일시정지, 설정, 소리
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 썬멜드 테스트 빌드에서는 대결이나 혼자 쌓기 도중 판을 멈추고 소리 설정을 바꿀 수 있어요. 게임은 iOS와 Android용으로 개발 중이에요.
 

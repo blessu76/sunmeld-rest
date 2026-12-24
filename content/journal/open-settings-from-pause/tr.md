@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, duraklatma, ayarlar, ses
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 Sunmeld’in test sürümünde hem düello hem de tek kişilik oyun sırasında sesi duraklatma menüsünden değiştirebilirsin. Oyun iOS ve Android için geliştiriliyor.
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, jeda, setelan, suara
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-24T12:23+09:00
 ---
 Dalam versi uji coba Sunmeld, kamu bisa mengubah suara lewat menu jeda di duel maupun mode solo. Gim ini sedang dikembangkan untuk iOS dan Android.
 
