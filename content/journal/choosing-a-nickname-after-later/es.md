@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Apodo, Ajustes, Luego
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 En la versión de prueba de Sunmeld, puedes tocar «Luego» cuando el juego te pida un apodo al terminar el tutorial. Cuando se te ocurra uno, podrás escribirlo en los ajustes. Sunmeld está en desarrollo para iOS y Android.
 

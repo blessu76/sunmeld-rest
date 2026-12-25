@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, 暱稱, 設定, 稍後
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 在 Sunmeld 測試版中，教學結束後如果還沒想好暱稱，可以先點「稍後」。等想到喜歡的名字，再到設定裡輸入就好。團隊目前正在開發 iOS 和 Android 版本。
 

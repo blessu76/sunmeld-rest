@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Takma ad, Ayarlar, Sonra
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 Sunmeld’in test sürümünde, öğretici bittiğinde oyun senden bir takma ad isterse “Sonra”yı seçebilirsin. Aklına bir ad geldiğinde ayarlardan girebilirsin. Sunmeld, iOS ve Android için geliştiriliyor.
 

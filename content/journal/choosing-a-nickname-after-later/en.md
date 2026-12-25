@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Sunmeld, Nickname, Settings, Later
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 In the Sunmeld test build, you can tap “Later” when the game asks for a nickname after the tutorial. You can pick one in settings whenever you’re ready. Sunmeld is in development for iOS and Android.
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Biệt danh, Cài đặt, Để sau
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 Trong bản thử nghiệm của Sunmeld, bạn có thể nhấn “Để sau” khi trò chơi hỏi biệt danh lúc kết thúc phần hướng dẫn. Khi nghĩ ra tên ưng ý, bạn có thể vào phần cài đặt để nhập tên. Sunmeld đang được phát triển cho iOS và Android.
 

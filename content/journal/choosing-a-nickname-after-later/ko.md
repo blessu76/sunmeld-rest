@@ -6,6 +6,7 @@ lang: ko
 category: devlog
 keywords: Sunmeld, 썬멜드, 별명, 설정, 나중에
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 썬멜드 테스트 빌드에서는 튜토리얼이 끝나고 별명을 물을 때 「나중에」를 눌러도 돼요. 마음에 드는 이름이 떠오르면 설정에서 정할 수 있어요. 썬멜드는 iOS와 Android용으로 개발 중이에요.
 

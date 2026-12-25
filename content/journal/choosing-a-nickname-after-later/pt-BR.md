@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Apelido, Ajustes, Depois
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 Na versão de teste do Sunmeld, você pode tocar em “Depois” quando o jogo pedir um apelido ao fim do tutorial. Quando tiver uma ideia, é só abrir os ajustes. O Sunmeld está em desenvolvimento para iOS e Android.
 

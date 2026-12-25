@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, サンメルド, ニックネーム, 設定, あとで
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 サンメルドのテスト版では、チュートリアルのあとにニックネームを聞かれたら「あとで」を選べます。名前が思いついたときに設定から入力できます。サンメルドはiOSとAndroid向けに開発中です。
 

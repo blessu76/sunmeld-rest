@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Nama panggilan, Setelan, Nanti
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 Di versi uji coba Sunmeld, kamu bisa mengetuk “Nanti” saat diminta memilih nama panggilan seusai tutorial. Kalau sudah punya ide, kamu bisa memasukkannya lewat setelan. Sunmeld sedang dikembangkan untuk iOS dan Android.
 
