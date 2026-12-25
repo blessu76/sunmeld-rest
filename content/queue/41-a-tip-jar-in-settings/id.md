@@ -1,5 +1,5 @@
 ---
-title: Toples tip di Pengaturan
+title: Toples tip di Setelan
 description: Tip dukungan Sunmeld ada empat ukuran dan tidak mengubah apa pun di dalam game; itu cara mengucapkan terima kasih.
 slug: a-tip-jar-in-settings
 lang: id
@@ -7,7 +7,7 @@ category: devlog
 keywords: Sunmeld, tip, dukungan, pengaturan, pembelian
 translation_of: en
 ---
-Versi uji Sunmeld punya toples tip, dan letaknya di Pengaturan. Game ini masih dalam pengembangan untuk iOS dan Android.
+Versi uji Sunmeld punya toples tip, dan letaknya di Setelan. Game ini masih dalam pengembangan untuk iOS dan Android.
 
 ## Empat ukuran, satu terima kasih
 
@@ -23,7 +23,7 @@ Tip tidak meninggalkan apa pun. Tidak ada status untuk disimpan, tidak ada lenca
 
 ## Di mana menemukannya
 
-Toples tip ada di Pengaturan, jadi tidak menghalangi saat satu ronde berjalan. Kamu tidak akan menemukan tombol tip di papan, layar hasil, liga, atau layar utama — hanya di Pengaturan. Kalau kamu tidak pernah membukanya, tidak ada yang berubah di game.
+Toples tip ada di Setelan, jadi tidak menghalangi saat satu ronde berjalan. Kamu tidak akan menemukan tombol tip di papan, layar hasil, liga, atau layar utama — hanya di Setelan. Kalau kamu tidak pernah membukanya, tidak ada yang berubah di game.
 
 ## Pertanyaan umum
 
@@ -41,4 +41,4 @@ Tidak. Toples tip bersifat opsional. Game tetap lengkap tanpanya.
 
 ### Di mana opsi tip berada?
 
-Hanya di Pengaturan. Kamu tidak akan melihatnya di papan, layar hasil, liga, atau layar utama.
+Hanya di Setelan. Kamu tidak akan melihatnya di papan, layar hasil, liga, atau layar utama.
