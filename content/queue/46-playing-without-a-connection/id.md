@@ -19,7 +19,7 @@ Nyalakan mode pesawat dan satu babak tetap bisa dimainkan. Papan tergambar, lawa
 
 ## Yang tetap bisa butuh jaringan
 
-Beberapa hal di sekitar permainan bukan babaknya sendiri. Kalau kamu ingin tahu bagaimana satu hari berjalan, atau mencari halaman toko, itu urusan lain; bagian itu bukan babaknya dan sengaja dipisahkan darinya. Intinya, permainan yang kamu duduki untuk dimainkan tidak bergantung padanya.
+Beberapa hal di sekitar permainan bukan babaknya sendiri. Kalau kamu ingin membawa kemajuanmu ke perangkat lain, atau mencari halaman toko, itu urusan lain; bagian itu bukan babaknya dan sengaja dipisahkan darinya. Intinya, permainan yang kamu duduki untuk dimainkan tidak bergantung padanya.
 
 ## Masih dibangun
 

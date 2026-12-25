@@ -19,7 +19,7 @@ Uçak modunu aç, bir el yine oynanır. Tahta çizilir, yapay zekâ rakip hamlel
 
 ## Yine de ağ isteyebilecek şeyler
 
-Oyunun çevresindeki bazı şeyler elin kendisi değildir. Bir günün nasıl geçtiğini merak etmek ya da bir mağaza sayfası aramak başka bir konudur; o parçalar el değildir ve bilerek elden ayrı tutulur. Önemli olan, oturup oynamak istediğin oyunun onlara bağlı olmamasıdır.
+Oyunun çevresindeki bazı şeyler elin kendisi değildir. İlerlemeni başka bir cihaza taşımak ya da bir mağaza sayfası aramak başka bir konudur; o parçalar el değildir ve bilerek elden ayrı tutulur. Önemli olan, oturup oynamak istediğin oyunun onlara bağlı olmamasıdır.
 
 ## Hâlâ yapılıyor
 

@@ -19,7 +19,7 @@ Bật chế độ máy bay và một ván vẫn chơi được. Bàn chơi đư�
 
 ## Những thứ vẫn có thể cần mạng
 
-Vài thứ quanh trò chơi không phải là chính ván đấu. Muốn biết một ngày đã diễn ra thế nào, hay tìm trang cửa hàng, là chuyện khác; những phần đó không phải là ván đấu và được tách khỏi nó một cách có chủ ý. Điểm mấu chốt là trò chơi bạn ngồi vào để chơi không phụ thuộc vào chúng.
+Vài thứ quanh trò chơi không phải là chính ván đấu. Muốn mang tiến trình sang thiết bị khác, hay tìm trang cửa hàng, là chuyện khác; những phần đó không phải là ván đấu và được tách khỏi nó một cách có chủ ý. Điểm mấu chốt là trò chơi bạn ngồi vào để chơi không phụ thuộc vào chúng.
 
 ## Vẫn đang được làm
 

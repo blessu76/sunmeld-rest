@@ -19,7 +19,7 @@ Activez le mode avion et une partie se joue quand même. Le plateau se dessine, 
 
 ## Ce qui peut encore vouloir du réseau
 
-Certaines choses autour du jeu ne sont pas la partie elle-même. Si vous voulez savoir comment s'est passée une journée, ou chercher une page de boutique, c'est autre chose; ces parties ne sont pas la partie et en sont tenues à l'écart exprès. Le point est que le jeu devant lequel vous vous êtes assis ne dépend pas d'elles.
+Certaines choses autour du jeu ne sont pas la partie elle-même. Si vous voulez emporter votre progression sur un autre appareil, ou chercher une page de boutique, c'est autre chose; ces parties ne sont pas la partie et en sont tenues à l'écart exprès. Le point est que le jeu devant lequel vous vous êtes assis ne dépend pas d'elles.
 
 ## Encore en construction
 

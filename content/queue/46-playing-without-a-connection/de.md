@@ -19,7 +19,7 @@ Schalte den Flugmodus ein, und eine Runde lässt sich trotzdem spielen. Das Feld
 
 ## Was trotzdem ein Netz wollen kann
 
-Manches rund um das Spiel ist nicht die Runde selbst. Wenn du wissen willst, wie ein Tag gelaufen ist, oder eine Store-Seite suchst, ist das etwas anderes; diese Teile sind nicht die Runde und bleiben mit Absicht von ihr getrennt. Der Punkt ist, dass das Spiel, zu dem du dich hingesetzt hast, nicht von ihnen abhängt.
+Manches rund um das Spiel ist nicht die Runde selbst. Wenn du deinen Fortschritt auf ein anderes Gerät mitnehmen willst, oder eine Store-Seite suchst, ist das etwas anderes; diese Teile sind nicht die Runde und bleiben mit Absicht von ihr getrennt. Der Punkt ist, dass das Spiel, zu dem du dich hingesetzt hast, nicht von ihnen abhängt.
 
 ## Noch im Bau
 

@@ -19,7 +19,7 @@ Turn on airplane mode and a round still plays. The board draws, the AI opponent 
 
 ## What can still want a network
 
-Some things around the game are not the round itself. If you want to know how a day went, or you go looking for a store page, that is a different matter; those parts are not the round, and they are kept apart from it on purpose. The point is that the game you sat down to play does not depend on them.
+Some things around the game are not the round itself. If you want to carry your progress to another device, or you go looking for a store page, that is a different matter; those parts are not the round, and they are kept apart from it on purpose. The point is that the game you sat down to play does not depend on them.
 
 ## Still being built
 

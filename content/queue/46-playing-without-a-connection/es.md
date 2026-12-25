@@ -19,7 +19,7 @@ Activa el modo avión y una partida se sigue jugando. El tablero se dibuja, el r
 
 ## Lo que aún puede querer red
 
-Algunas cosas alrededor del juego no son la partida en sí. Si quieres saber cómo fue un día, o buscas una página de tienda, eso es otra cosa; esas partes no son la partida y se mantienen apartadas de ella a propósito. La cuestión es que el juego al que te sentaste a jugar no depende de ellas.
+Algunas cosas alrededor del juego no son la partida en sí. Si quieres llevar tu progreso a otro dispositivo, o buscas una página de tienda, eso es otra cosa; esas partes no son la partida y se mantienen apartadas de ella a propósito. La cuestión es que el juego al que te sentaste a jugar no depende de ellas.
 
 ## Todavía en construcción
 
