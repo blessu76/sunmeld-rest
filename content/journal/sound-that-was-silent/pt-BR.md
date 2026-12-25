@@ -4,7 +4,7 @@ description: Por que a configuração de som do Sunmeld ficou muda por um tempo,
 slug: sound-that-was-silent
 lang: pt-BR
 category: devlog
-keywords: Sunmeld, som, áudio, configurações, modo silencioso, diário
+keywords: Sunmeld, som, áudio, ajustes, modo silencioso, diário
 translation_of: en
 published: 2026-11-19T17:45+09:00
 ---
@@ -12,7 +12,7 @@ O Sunmeld ainda está em desenvolvimento para iOS e Android. Esta nota trata de 
 
 ## A chave estava lá, o som não
 
-A tela de configurações tinha uma chave de som, e ela salvava bem a sua escolha. O jogo a consultava toda vez que uma pedra caía ou se fundia. Mas a parte que deveria tocar o som era um espaço vazio. Deixamos assim de propósito, porque os arquivos de som e a licença ainda não estavam decididos. A chave em si nunca esteve quebrada. O que faltava era o som.
+A tela de Ajustes tinha uma chave de som, e ela salvava bem a sua escolha. O jogo a consultava toda vez que uma pedra caía ou se fundia. Mas a parte que deveria tocar o som era um espaço vazio. Deixamos assim de propósito, porque os arquivos de som e a licença ainda não estavam decididos. A chave em si nunca esteve quebrada. O que faltava era o som.
 
 ## Fizemos os sons nós mesmos
 
@@ -38,4 +38,4 @@ A saída de som era um espaço silencioso. Os arquivos de som e a parte de áudi
 
 ### Posso desligar o som?
 
-Sim. A chave de som nas configurações controla os efeitos. Quando está desligada, o jogo não toca nada.
+Sim. A chave de som nos Ajustes controla os efeitos. Quando está desligada, o jogo não toca nada.
