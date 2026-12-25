@@ -11,7 +11,7 @@ Die Testversion von Sunmeld hat zwei Schalter in den Einstellungen: einen für d
 
 ## Was jeder Schalter macht
 
-Der Tonschalter steuert die Klänge, die erklingen, wenn ein Stein fällt, wenn Steine verschmelzen und wenn der Krug meldet, dass er sich füllt. Der Vibrationsschalter steuert dieselben Momente, aber als kleines Brummen in der Hand. Sie sind getrennt, du kannst also das Brummen behalten und den Ton abschalten – oder umgekehrt.
+Der Tonschalter steuert die Klänge, die erklingen, wenn ein Stein fällt, wenn Steine verschmelzen und wenn das Glas meldet, dass es sich füllt. Der Vibrationsschalter steuert dieselben Momente, aber als kleines Brummen in der Hand. Sie sind getrennt, du kannst also das Brummen behalten und den Ton abschalten – oder umgekehrt.
 
 ## Nicht jeder Moment ist gleich stark
 

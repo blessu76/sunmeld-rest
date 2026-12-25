@@ -11,7 +11,7 @@ Sunmeld est encore en développement pour iOS et Android. Cette note porte sur u
 
 ## La partie tourne sur l'appareil
 
-Une partie de Sunmeld se décide sur votre propre téléphone. Les pierres tombent, fusionnent, le score est compté et le pot se remplit ou non: tout cela se passe sur l'appareil, donc la partie elle-même n'a pas besoin de connexion pour commencer ni pour finir.
+Une partie de Sunmeld se décide sur votre propre téléphone. Les pierres tombent, fusionnent, le score est compté et le bocal se remplit ou non: tout cela se passe sur l'appareil, donc la partie elle-même n'a pas besoin de connexion pour commencer ni pour finir.
 
 ## Ce que cela veut dire en vol
 

@@ -11,7 +11,7 @@ Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal satu ba
 
 ## Babak berjalan di perangkat
 
-Satu babak Sunmeld diputuskan di ponselmu sendiri. Batu jatuh, menyatu, skor dihitung, dan wadah terisi atau tidak — semua itu terjadi di perangkat, jadi babaknya sendiri tidak butuh koneksi untuk mulai atau selesai.
+Satu babak Sunmeld diputuskan di ponselmu sendiri. Batu jatuh, menyatu, skor dihitung, dan toples terisi atau tidak — semua itu terjadi di perangkat, jadi babaknya sendiri tidak butuh koneksi untuk mulai atau selesai.
 
 ## Artinya di dalam penerbangan
 

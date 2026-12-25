@@ -11,7 +11,7 @@ Sunmeld ist noch für iOS und Android in Entwicklung. Diese Notiz handelt von ei
 
 ## Die Runde läuft auf dem Gerät
 
-Eine Runde Sunmeld entscheidet sich auf deinem eigenen Telefon. Die Steine fallen, sie verschmelzen, die Punktzahl wird gezählt, und der Topf füllt sich oder nicht – all das geschieht auf dem Gerät, die Runde selbst braucht also keine Verbindung, um zu beginnen oder zu enden.
+Eine Runde Sunmeld entscheidet sich auf deinem eigenen Telefon. Die Steine fallen, sie verschmelzen, die Punktzahl wird gezählt, und das Glas füllt sich oder nicht – all das geschieht auf dem Gerät, die Runde selbst braucht also keine Verbindung, um zu beginnen oder zu enden.
 
 ## Was das im Flugzeug heißt
 

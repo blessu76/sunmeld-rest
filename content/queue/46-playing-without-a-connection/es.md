@@ -11,7 +11,7 @@ Sunmeld sigue en desarrollo para iOS y Android. Esta nota trata de una parte del
 
 ## La partida corre en el dispositivo
 
-Una partida de Sunmeld se decide en tu propio teléfono. Las piedras caen, se fusionan, se cuenta la puntuación y el recipiente se llena o no: todo eso ocurre en el dispositivo, así que la partida en sí no necesita conexión para empezar ni para terminar.
+Una partida de Sunmeld se decide en tu propio teléfono. Las piedras caen, se fusionan, se cuenta la puntuación y el tarro se llena o no: todo eso ocurre en el dispositivo, así que la partida en sí no necesita conexión para empezar ni para terminar.
 
 ## Qué significa en un vuelo
 

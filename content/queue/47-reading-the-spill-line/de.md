@@ -7,11 +7,11 @@ category: devlog
 keywords: Sunmeld, Überlauflinie, Überlauf, Warnung, Entwicklung, Journal
 translation_of: en
 ---
-Sunmeld ist noch für iOS und Android in Entwicklung. Diese Notiz handelt von der Linie nahe dem oberen Rand des Topfs und davon, wie man die Warnung liest, die mit ihr kommt.
+Sunmeld ist noch für iOS und Android in Entwicklung. Diese Notiz handelt von der Linie nahe dem oberen Rand des Glases und davon, wie man die Warnung liest, die mit ihr kommt.
 
 ## Die Linie nahe dem oberen Rand
 
-Jede Runde hat eine Linie quer über den Topf, ein Stück unter dem Rand. Steine können darunter liegen und die Runde geht weiter. Was die Linie markiert, ist die Stelle, an der der Topf zu voll ist: der Punkt, ab dem sich die Runde durch einen Überlauf entscheidet und nicht dadurch, wer besser verschmolzen hat.
+Jede Runde hat eine Linie quer über das Glas, ein Stück unter dem Rand. Steine können darunter liegen und die Runde geht weiter. Was die Linie markiert, ist die Stelle, an der das Glas zu voll ist: der Punkt, ab dem sich die Runde durch einen Überlauf entscheidet und nicht dadurch, wer besser verschmolzen hat.
 
 ## Die Warnung, wenn ein Stein darübergeht
 
@@ -19,7 +19,7 @@ Die Warnung kommt an, wenn ein Stein über der Linie ist, nicht vorher. Die Lini
 
 ## Für wen die Warnung ist
 
-Beide Seiten sehen dieselbe Linie und dieselbe Warnung, aber sie lastet nicht auf beiden gleich. Läuft der Topf über, verliert der Spieler, der zuletzt gelegt hat. Wer den Stapel hoch stehen lässt, sagt der anderen Seite, dass die nächste Ablage zählt.
+Beide Seiten sehen dieselbe Linie und dieselbe Warnung, aber sie lastet nicht auf beiden gleich. Läuft das Glas über, verliert der Spieler, der zuletzt gelegt hat. Wer den Stapel hoch stehen lässt, sagt der anderen Seite, dass die nächste Ablage zählt.
 
 ## Noch im Bau
 
@@ -29,7 +29,7 @@ Das gehört zur laufenden Arbeit für iOS und Android. Wie die Warnung sich lies
 
 ### Was ist die Überlauflinie?
 
-Die Linie nahe dem oberen Rand des Topfs, die markiert, wo er zu voll ist.
+Die Linie nahe dem oberen Rand des Glases, die markiert, wo es zu voll ist.
 
 ### Sagt die Warnung mir, ich soll mich beeilen?
 
@@ -37,7 +37,7 @@ Nein. Sie bedeutet, dass ein Stein über der Linie ist und die Zeit läuft. Die 
 
 ### Wem gehört die Warnung?
 
-Beide sehen sie, aber wer zuletzt gelegt hat, verliert, wenn der Topf überläuft.
+Beide sehen sie, aber wer zuletzt gelegt hat, verliert, wenn das Glas überläuft.
 
 ### Ist das endgültig?
 

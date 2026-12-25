@@ -11,7 +11,7 @@ Sunmeld hâlâ iOS ve Android için geliştiriliyor. Bu not, oyunun ağ olmadan 
 
 ## El cihazda çalışır
 
-Bir Sunmeld eli kendi telefonunda belirlenir. Taşlar düşer, birleşir, puan sayılır ve kap dolar ya da dolmaz — bunların hepsi cihazda olur, yani elin kendisi başlamak ya da bitmek için bağlantıya ihtiyaç duymaz.
+Bir Sunmeld eli kendi telefonunda belirlenir. Taşlar düşer, birleşir, puan sayılır ve kavanoz dolar ya da dolmaz — bunların hepsi cihazda olur, yani elin kendisi başlamak ya da bitmek için bağlantıya ihtiyaç duymaz.
 
 ## Uçakta bunun anlamı
 

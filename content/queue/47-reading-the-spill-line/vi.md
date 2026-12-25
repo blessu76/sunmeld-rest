@@ -7,11 +7,11 @@ category: devlog
 keywords: Sunmeld, vạch tràn, tràn, cảnh báo, phát triển, nhật ký
 translation_of: en
 ---
-Sunmeld vẫn đang được phát triển cho iOS và Android. Bài này nói về vạch gần phía trên của cái lọ, và cách đọc lời cảnh báo đi kèm nó.
+Sunmeld vẫn đang được phát triển cho iOS và Android. Bài này nói về vạch gần phía trên của cái hũ, và cách đọc lời cảnh báo đi kèm nó.
 
 ## Vạch gần phía trên
 
-Mỗi ván đều có một vạch ngang qua cái lọ, hơi thấp dưới miệng lọ. Đá có thể nằm dưới vạch đó và ván tiếp diễn. Điều vạch này đánh dấu là chỗ cái lọ quá đầy: điểm mà vượt qua đó, ván được định đoạt bằng một lần tràn chứ không phải bằng việc ai hợp nhất giỏi hơn.
+Mỗi ván đều có một vạch ngang qua cái hũ, hơi thấp dưới miệng hũ. Đá có thể nằm dưới vạch đó và ván tiếp diễn. Điều vạch này đánh dấu là chỗ cái hũ quá đầy: điểm mà vượt qua đó, ván được định đoạt bằng một lần tràn chứ không phải bằng việc ai hợp nhất giỏi hơn.
 
 ## Lời cảnh báo khi một viên đá vượt vạch
 
@@ -19,7 +19,7 @@ Lời cảnh báo bật lên khi một viên đá ở trên vạch, chứ không
 
 ## Lời cảnh báo thuộc về ai
 
-Cả hai bên cùng thấy một vạch và một lời cảnh báo, nhưng sức nặng không giống nhau. Nếu cái lọ tràn, người thả viên đá cuối cùng sẽ thua. Người để chồng đá cao là đang nói với bên kia rằng nước đi tiếp theo quan trọng.
+Cả hai bên cùng thấy một vạch và một lời cảnh báo, nhưng sức nặng không giống nhau. Nếu cái hũ tràn, người thả viên đá cuối cùng sẽ thua. Người để chồng đá cao là đang nói với bên kia rằng nước đi tiếp theo quan trọng.
 
 ## Vẫn đang được làm
 
@@ -29,7 +29,7 @@ Cả hai bên cùng thấy một vạch và một lời cảnh báo, nhưng sứ
 
 ### Vạch tràn là gì?
 
-Vạch gần phía trên của cái lọ, đánh dấu chỗ cái lọ quá đầy.
+Vạch gần phía trên của cái hũ, đánh dấu chỗ cái hũ quá đầy.
 
 ### Lời cảnh báo bảo tôi vội lên à?
 
@@ -37,7 +37,7 @@ Không. Nó nghĩa là có một viên đá ở trên vạch và thời gian đa
 
 ### Lời cảnh báo thuộc về ai?
 
-Cả hai bên đều thấy, nhưng người thả viên cuối cùng sẽ thua nếu cái lọ tràn.
+Cả hai bên đều thấy, nhưng người thả viên cuối cùng sẽ thua nếu cái hũ tràn.
 
 ### Đây đã là chốt chưa?
 

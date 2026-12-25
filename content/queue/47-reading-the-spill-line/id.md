@@ -7,11 +7,11 @@ category: devlog
 keywords: Sunmeld, garis luap, luapan, peringatan, pengembangan, jurnal
 translation_of: en
 ---
-Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal garis di dekat bagian atas wadah, dan cara membaca peringatan yang menyertainya.
+Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal garis di dekat bagian atas toples, dan cara membaca peringatan yang menyertainya.
 
 ## Garis di dekat bagian atas
 
-Setiap babak punya garis yang melintang di wadah sedikit di bawah bibirnya. Batu bisa duduk di bawahnya dan babak berlanjut. Yang ditandai garis ini adalah tempat wadah terlalu penuh: titik yang setelahnya babak ditentukan oleh luapan, bukan oleh siapa yang menyatu lebih baik.
+Setiap babak punya garis yang melintang di toples sedikit di bawah bibirnya. Batu bisa duduk di bawahnya dan babak berlanjut. Yang ditandai garis ini adalah tempat toples terlalu penuh: titik yang setelahnya babak ditentukan oleh luapan, bukan oleh siapa yang menyatu lebih baik.
 
 ## Peringatan saat batu melewati garis
 
@@ -19,7 +19,7 @@ Peringatan menyala saat batu berada di atas garis, bukan sebelumnya. Garis berub
 
 ## Untuk siapa peringatan ini
 
-Kedua sisi melihat garis dan peringatan yang sama, tapi bebannya tidak sama. Kalau wadah meluap, pemain yang terakhir menjatuhkan batu yang kalah. Siapa pun yang meninggalkan tumpukan tinggi sedang memberi tahu sisi lain bahwa penempatan berikutnya penting.
+Kedua sisi melihat garis dan peringatan yang sama, tapi bebannya tidak sama. Kalau toples meluap, pemain yang terakhir menjatuhkan batu yang kalah. Siapa pun yang meninggalkan tumpukan tinggi sedang memberi tahu sisi lain bahwa penempatan berikutnya penting.
 
 ## Masih dibangun
 
@@ -29,7 +29,7 @@ Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Bagaimana 
 
 ### Apa itu garis luap?
 
-Garis di dekat bagian atas wadah yang menandai tempat wadah terlalu penuh.
+Garis di dekat bagian atas toples yang menandai tempat toples terlalu penuh.
 
 ### Apakah peringatan menyuruhku bergegas?
 
@@ -37,7 +37,7 @@ Tidak. Itu berarti ada batu di atas garis dan waktu sedang berjalan. Jamnya berh
 
 ### Peringatan ini milik siapa?
 
-Kedua sisi melihatnya, tapi yang terakhir menjatuhkan batu kalah kalau wadah meluap.
+Kedua sisi melihatnya, tapi yang terakhir menjatuhkan batu kalah kalau toples meluap.
 
 ### Apakah ini sudah final?
 

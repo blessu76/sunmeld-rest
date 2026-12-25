@@ -11,7 +11,7 @@ La versión de prueba de Sunmeld tiene dos interruptores en Ajustes: uno para el
 
 ## Qué hace cada interruptor
 
-El interruptor de sonido cubre los efectos que suenan cuando cae una piedra, cuando las piedras se fusionan y cuando la jarra te avisa de que se está llenando. El interruptor de vibración controla esos mismos momentos, pero como un pequeño zumbido en la mano. Son independientes, así que puedes dejar el zumbido y quitar el sonido, o al contrario.
+El interruptor de sonido cubre los efectos que suenan cuando cae una piedra, cuando las piedras se fusionan y cuando el tarro te avisa de que se está llenando. El interruptor de vibración controla esos mismos momentos, pero como un pequeño zumbido en la mano. Son independientes, así que puedes dejar el zumbido y quitar el sonido, o al contrario.
 
 ## No todos los momentos suenan igual
 
