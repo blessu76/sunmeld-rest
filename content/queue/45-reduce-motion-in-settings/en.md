@@ -19,7 +19,7 @@ The stones still fall and merge the way they always do, and the score still move
 
 ## Reading a board without the glow
 
-The board is built to be read without the extra movement. Stones are told apart by shape and by the mark on them rather than by colour, and the spill line keeps its place and its label. Turning the motion down does not make a round harder to follow; it removes the flourish and keeps the information.
+The board is built to be read without the extra movement. Stones are told apart by shape, and by number too when step numbers are turned on, and the spill line keeps its place and its label. Turning the motion down does not make a round harder to follow; it removes the flourish and keeps the information.
 
 ## Still being built
 

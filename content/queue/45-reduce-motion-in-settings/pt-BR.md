@@ -19,7 +19,7 @@ As pedras continuam caindo e se fundindo como sempre, e a pontuação continua m
 
 ## Ler o tabuleiro sem o brilho
 
-O tabuleiro foi feito para ser lido sem o movimento extra. As pedras se distinguem pela forma e pela marca que carregam, não pela cor; se você ligar os números de estágio, elas também se distinguem pelo número. A linha de transbordo mantém seu lugar e seu nome. Reduzir o movimento não torna uma partida mais difícil de acompanhar; ele tira o enfeite e mantém a informação.
+O tabuleiro foi feito para ser lido sem o movimento extra. As pedras se distinguem pela forma; se você ligar os números de estágio, também pelo número. A linha de transbordo mantém seu lugar e seu nome. Reduzir o movimento não torna uma partida mais difícil de acompanhar; ele tira o enfeite e mantém a informação.
 
 ## Ainda em construção
 

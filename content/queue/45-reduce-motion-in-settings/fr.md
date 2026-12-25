@@ -19,7 +19,7 @@ Les pierres tombent et fusionnent toujours de la même façon, et le score bouge
 
 ## Lire le plateau sans la lueur
 
-Le plateau est conçu pour se lire sans le mouvement supplémentaire. Les pierres se distinguent par leur forme et par la marque qu'elles portent, non par la couleur; si vous activez les numéros de palier, elles se distinguent aussi par le numéro. La ligne de débordement garde sa place et son nom. Atténuer le mouvement ne rend pas une partie plus difficile à suivre: cela retire l'ornement et garde l'information.
+Le plateau est conçu pour se lire sans le mouvement supplémentaire. Les pierres se distinguent par leur forme; si vous activez les numéros de palier, aussi par le numéro. La ligne de débordement garde sa place et son nom. Atténuer le mouvement ne rend pas une partie plus difficile à suivre: cela retire l'ornement et garde l'information.
 
 ## Encore en construction
 

@@ -19,7 +19,7 @@ Taşlar her zamanki gibi düşüp birleşiyor, puan da değişmeye devam ediyor.
 
 ## Işık olmadan tahtayı okumak
 
-Tahta, fazladan hareket olmadan okunacak şekilde yapılmış. Taşlar renkle değil, biçimleriyle ve üzerlerine işlenmiş işaretle ayırt ediliyor; basamak numaralarını açarsan numarasıyla da ayırt ediliyor. Taşma çizgisi yerini ve adını koruyor. Hareketi azaltmak bir eli izlemeyi zorlaştırmıyor; süsü alıp bilgiyi bırakıyor.
+Tahta, fazladan hareket olmadan okunacak şekilde yapılmış. Taşlar biçimleriyle ayırt ediliyor; basamak numaralarını açarsan numarasıyla da ayırt ediliyor. Taşma çizgisi yerini ve adını koruyor. Hareketi azaltmak bir eli izlemeyi zorlaştırmıyor; süsü alıp bilgiyi bırakıyor.
 
 ## Hâlâ yapılıyor
 

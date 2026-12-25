@@ -19,7 +19,7 @@ Las piedras siguen cayendo y fusionándose como siempre, y la puntuación sigue 
 
 ## Leer el tablero sin el brillo
 
-El tablero está pensado para leerse sin el movimiento extra. Las piedras se distinguen por su forma y por la marca que llevan, no por el color; si activas los números de etapa, también se distinguen por el número. La línea de derrame conserva su sitio y su nombre. Bajar el movimiento no hace que una partida sea más difícil de seguir; quita el adorno y mantiene la información.
+El tablero está pensado para leerse sin el movimiento extra. Las piedras se distinguen por su forma; si activas los números de etapa, también por el número. La línea de derrame conserva su sitio y su nombre. Bajar el movimiento no hace que una partida sea más difícil de seguir; quita el adorno y mantiene la información.
 
 ## Todavía en construcción
 

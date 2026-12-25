@@ -19,7 +19,7 @@ Die Steine fallen und verschmelzen weiter wie immer, und die Punktzahl bewegt si
 
 ## Ein Feld ohne Leuchten lesen
 
-Das Feld ist darauf ausgelegt, ohne das zusätzliche Bewegen lesbar zu sein. Steine werden an Form und Markierung erkannt, nicht an der Farbe; schaltet man die Stufenzahlen ein, erkennt man sie auch an der Zahl. Die Überlauflinie behält Platz und Namen. Die Bewegung zurückzudrehen macht eine Runde nicht schwerer zu verfolgen; es nimmt den Zierrat weg und behält die Information.
+Das Feld ist darauf ausgelegt, ohne das zusätzliche Bewegen lesbar zu sein. Steine werden an ihrer Form erkannt; schaltet man die Stufenzahlen ein, auch an der Zahl. Die Überlauflinie behält Platz und Namen. Die Bewegung zurückzudrehen macht eine Runde nicht schwerer zu verfolgen; es nimmt den Zierrat weg und behält die Information.
 
 ## Noch im Bau
 

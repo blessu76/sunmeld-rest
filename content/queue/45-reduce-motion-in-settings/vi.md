@@ -19,7 +19,7 @@ Cài đặt của Sunmeld có một mục giúp giảm chuyển động trên m�
 
 ## Đọc bàn chơi mà không cần vệt sáng
 
-Bàn chơi được làm để đọc được mà không cần chuyển động thêm. Đá được phân biệt bằng hình dạng và ký hiệu khắc trên đó, chứ không bằng màu; bật số bậc lên thì còn phân biệt được bằng số. Vạch tràn giữ nguyên vị trí cùng tên gọi. Giảm chuyển động không làm một ván khó theo dõi hơn; nó bỏ phần màu mè và giữ lại thông tin.
+Bàn chơi được làm để đọc được mà không cần chuyển động thêm. Đá được phân biệt bằng hình dạng; bật số bậc lên thì còn phân biệt được bằng số. Vạch tràn giữ nguyên vị trí cùng tên gọi. Giảm chuyển động không làm một ván khó theo dõi hơn; nó bỏ phần màu mè và giữ lại thông tin.
 
 ## Vẫn đang được làm
 

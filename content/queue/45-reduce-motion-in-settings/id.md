@@ -19,7 +19,7 @@ Batu tetap jatuh dan menyatu seperti biasa, dan skor tetap bergerak. Yang dipang
 
 ## Membaca papan tanpa cahaya
 
-Papan dirancang agar bisa dibaca tanpa gerakan tambahan. Batu dibedakan dari bentuk dan tanda yang terukir padanya, bukan dari warna; kalau kamu menyalakan nomor tahap, batu juga dibedakan dari nomornya. Garis luap menjaga tempat serta namanya. Menurunkan gerakan tidak membuat satu babak jadi lebih sulit diikuti; ia menghapus hiasannya dan menyisakan informasinya.
+Papan dirancang agar bisa dibaca tanpa gerakan tambahan. Batu dibedakan dari bentuknya; kalau kamu menyalakan nomor tahap, juga dari nomornya. Garis luap menjaga tempat serta namanya. Menurunkan gerakan tidak membuat satu babak jadi lebih sulit diikuti; ia menghapus hiasannya dan menyisakan informasinya.
 
 ## Masih dibangun
 
