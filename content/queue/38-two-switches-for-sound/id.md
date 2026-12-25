@@ -1,13 +1,13 @@
 ---
 title: Dua tombol untuk suara dan getaran
-description: Sunmeld menaruh suara dan getaran di Pengaturan, dan tiap tombol tetap di perangkat tempat kamu mengaturnya.
+description: Sunmeld menaruh suara dan getaran di Setelan, dan tiap tombol tetap di perangkat tempat kamu mengaturnya.
 slug: two-switches-for-sound
 lang: id
 category: devlog
 keywords: Sunmeld, suara, getaran, pengaturan, jurnal
 translation_of: en
 ---
-Versi uji Sunmeld punya dua tombol di Pengaturan: satu untuk suara, satu untuk getaran. Keduanya tetap di perangkat tempat kamu mengaturnya. Game ini masih dalam pengembangan untuk iOS dan Android.
+Versi uji Sunmeld punya dua tombol di Setelan: satu untuk suara, satu untuk getaran. Keduanya tetap di perangkat tempat kamu mengaturnya. Game ini masih dalam pengembangan untuk iOS dan Android.
 
 ## Apa yang dilakukan tiap tombol
 
@@ -15,7 +15,7 @@ Tombol suara mengatur efek yang berbunyi saat batu jatuh, saat batu menyatu, dan
 
 ## Tidak setiap momen sama kuatnya
 
-Getaran bukan satu getar yang rata. Jatuhan biasa paling ringan, penyatuan menguat seiring naiknya tahap batu, dan rangkaian penyatuan lebih kuat lagi. Peringatan bahwa tabung mendekati atas punya getar kuat tersendiri. Kami ingin putaran ini juga berbicara lewat sentuhan, bukan hanya lewat gambar.
+Getaran bukan satu getar yang rata. Jatuhan biasa paling ringan, penyatuan menguat seiring naiknya tahap batu, dan rangkaian penyatuan lebih kuat lagi. Peringatan bahwa ada batu melewati garis punya getar kuat tersendiri. Kami ingin putaran ini juga berbicara lewat sentuhan, bukan hanya lewat gambar.
 
 ## Dua ini tetap di perangkat ini
 
@@ -37,4 +37,4 @@ Tidak. Suara dan getaran tetap di perangkat tempat kamu mengaturnya dan tidak di
 
 ### Di mana tombolnya?
 
-Buka panel Pengaturan dari menu jeda, atau dari layar utama, lalu cari baris suara dan getaran.
+Buka panel Setelan dari menu jeda, atau dari layar utama, lalu cari baris suara dan getaran.

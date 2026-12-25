@@ -15,7 +15,7 @@ Le réglage du son couvre les effets qui se jouent quand une pierre tombe, quand
 
 ## Chaque instant n'a pas la même force
 
-La vibration n'est pas une secousse uniforme. Une simple chute est la plus légère, une fusion grandit avec le palier des pierres et une chaîne de fusions est plus forte encore. L'avertissement que le bocal approche du bord a sa propre secousse, intense. Nous voulions que la manche se raconte aussi au toucher, pas seulement à l'image.
+La vibration n'est pas une secousse uniforme. Une simple chute est la plus légère, une fusion grandit avec le palier des pierres et une chaîne de fusions est plus forte encore. L'avertissement qu'une pierre dépasse la ligne a sa propre secousse, intense. Nous voulions que la manche se raconte aussi au toucher, pas seulement à l'image.
 
 ## Ces deux-là restent sur cet appareil
 

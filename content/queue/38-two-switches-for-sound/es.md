@@ -15,7 +15,7 @@ El interruptor de sonido cubre los efectos que suenan cuando cae una piedra, cua
 
 ## No todos los momentos suenan igual
 
-La vibración no es un zumbido plano. Una caída sencilla es lo más suave, una fusión crece con la etapa de las piedras y una cadena de fusiones es aún más fuerte. El aviso de que la jarra está cerca del borde tiene su propio zumbido intenso. Queríamos que la partida dijera algo con el tacto, no solo con la imagen.
+La vibración no es un zumbido plano. Una caída sencilla es lo más suave, una fusión crece con la etapa de las piedras y una cadena de fusiones es aún más fuerte. El aviso de que una piedra pasa la línea tiene su propio zumbido intenso. Queríamos que la partida dijera algo con el tacto, no solo con la imagen.
 
 ## Estos dos se quedan en este dispositivo
 

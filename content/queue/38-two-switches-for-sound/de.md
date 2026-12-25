@@ -15,7 +15,7 @@ Der Tonschalter steuert die Klänge, die erklingen, wenn ein Stein fällt, wenn 
 
 ## Nicht jeder Moment ist gleich stark
 
-Die Vibration ist kein gleichmäßiges Brummen. Ein einfacher Fall ist am leichtesten, eine Verschmelzung wächst mit der Stufe der Steine, und eine Kette von Verschmelzungen ist noch stärker. Die Warnung, dass der Krug fast voll ist, hat ihr eigenes, kräftiges Brummen. Wir wollten, dass die Runde auch über das Gefühl etwas sagt, nicht nur über das Bild.
+Die Vibration ist kein gleichmäßiges Brummen. Ein einfacher Fall ist am leichtesten, eine Verschmelzung wächst mit der Stufe der Steine, und eine Kette von Verschmelzungen ist noch stärker. Die Warnung, dass ein Stein über der Linie ist, hat ihr eigenes, kräftiges Brummen. Wir wollten, dass die Runde auch über das Gefühl etwas sagt, nicht nur über das Bild.
 
 ## Diese zwei bleiben auf diesem Gerät
 

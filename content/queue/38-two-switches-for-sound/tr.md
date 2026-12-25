@@ -15,7 +15,7 @@ Ses anahtarı taş düştüğünde, taşlar birleştiğinde ve kavanoz dolmakta 
 
 ## Her an aynı güçte değil
 
-Titreşim tek düze bir sarsıntı değildir. Basit bir bırakış en hafiftir, birleşme taşların basamağı yükseldikçe artar, birleşme zinciri ise daha da güçlüdür. Kavanozun ağzına yaklaştığı uyarısının kendine özgü güçlü bir titremesi vardır. Turun hissinin yalnızca görüntüyle değil, dokunuşla da bir şey söylemesini istedik.
+Titreşim tek düze bir sarsıntı değildir. Basit bir bırakış en hafiftir, birleşme taşların basamağı yükseldikçe artar, birleşme zinciri ise daha da güçlüdür. Bir taşın çizgiyi geçtiği uyarısının kendine özgü güçlü bir titremesi vardır. Turun hissinin yalnızca görüntüyle değil, dokunuşla da bir şey söylemesini istedik.
 
 ## Bu ikisi bu cihazda kalır
 

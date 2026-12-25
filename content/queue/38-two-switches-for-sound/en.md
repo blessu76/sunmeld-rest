@@ -14,7 +14,7 @@ The sound switch covers the effects that play when a stone lands, when stones me
 
 ## Not every moment is the same strength
 
-Vibration is not one flat buzz. A simple drop is the lightest, a merge grows with the stage of the stones, and a chain of merges is stronger still. The warning that the tub is near the top is its own strong buzz. We wanted the feel of the round to say something, not just the picture.
+Vibration is not one flat buzz. A simple drop is the lightest, a merge grows with the stage of the stones, and a chain of merges is stronger still. The warning that a stone is over the line is its own strong buzz. We wanted the feel of the round to say something, not just the picture.
 
 ## These two stay on this device
 

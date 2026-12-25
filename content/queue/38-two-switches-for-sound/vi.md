@@ -15,7 +15,7 @@ Công tắc âm thanh phụ trách những âm vang lên khi đá rơi, khi đá
 
 ## Không phải khoảnh khắc nào cũng mạnh như nhau
 
-Rung không phải một nhịp đều nhau. Cú thả đơn giản là nhẹ nhất, một lần hợp nhất mạnh dần theo bậc của đá, và một chuỗi hợp nhất còn mạnh hơn. Lời cảnh báo hũ gần đầy có độ rung mạnh riêng. Chúng tôi muốn ván chơi cũng nói được điều gì đó qua xúc giác, không chỉ qua hình ảnh.
+Rung không phải một nhịp đều nhau. Cú thả đơn giản là nhẹ nhất, một lần hợp nhất mạnh dần theo bậc của đá, và một chuỗi hợp nhất còn mạnh hơn. Lời cảnh báo có viên đá vượt qua vạch có độ rung mạnh riêng. Chúng tôi muốn ván chơi cũng nói được điều gì đó qua xúc giác, không chỉ qua hình ảnh.
 
 ## Hai cái này chỉ ở trên thiết bị này
 

@@ -15,7 +15,7 @@ O botão de som cobre os efeitos que tocam quando uma pedra cai, quando as pedra
 
 ## Nem todo momento é igual
 
-A vibração não é um único tremor. Uma queda simples é a mais suave, uma fusão cresce com o estágio das pedras e uma corrente de fusões é mais forte ainda. O aviso de que o pote está perto do topo tem o próprio tremor intenso. Queríamos que a rodada dissesse algo com o tato, não só com a imagem.
+A vibração não é um único tremor. Uma queda simples é a mais suave, uma fusão cresce com o estágio das pedras e uma corrente de fusões é mais forte ainda. O aviso de que uma pedra passa a linha tem o próprio tremor intenso. Queríamos que a rodada dissesse algo com o tato, não só com a imagem.
 
 ## Estes dois ficam neste aparelho
 
