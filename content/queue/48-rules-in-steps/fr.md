@@ -1,7 +1,7 @@
 ---
 title: Des règles par étapes, à partir des bases
 description: Comment Sunmeld présente ses règles par étapes : les bases d'abord, les pierres spéciales ensuite.
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: fr
 category: devlog
 keywords: Sunmeld, règles, apprentissage, développement, journal
@@ -11,7 +11,7 @@ Sunmeld est encore en développement pour iOS et Android. Comment Sunmeld prése
 
 ## Apprendre un jeu, pas un manuel
 
-Un jeu peut perdre un joueur en expliquant tout dès le premier écran. Sunmeld fait l'inverse : les bases d'abord, et le reste une fois la ligue suivante atteinte. Un court tutoriel déroule les bases une étape à la fois.
+Un jeu peut perdre un joueur en expliquant tout dès le premier écran. Sunmeld fait l'inverse : les bases d'abord, et le reste une fois la ligue suivante ouverte. Un court tutoriel déroule les bases une étape à la fois.
 
 ## Les bases d'abord
 

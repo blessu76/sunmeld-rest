@@ -1,7 +1,7 @@
 ---
 title: Luật theo từng bước, từ cái cơ bản
 description: Cách Sunmeld giới thiệu luật của mình theo từng bước: cái cơ bản trước, đá đặc biệt sau.
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: vi
 category: devlog
 keywords: Sunmeld, luật, học, phát triển, nhật ký
@@ -11,7 +11,7 @@ Sunmeld vẫn đang được phát triển cho iOS và Android. Cách Sunmeld gi
 
 ## Học một trò chơi, không phải một cuốn cẩm nang
 
-Một trò chơi có thể mất người chơi vì giảng giải mọi thứ ngay màn hình đầu. Sunmeld đi ngược lại: cái cơ bản trước, phần còn lại khi bạn lên tới giải kế tiếp. Một bài hướng dẫn ngắn dẫn bạn qua những điều cơ bản từng bước một.
+Một trò chơi có thể mất người chơi vì giảng giải mọi thứ ngay màn hình đầu. Sunmeld đi ngược lại: cái cơ bản trước, phần còn lại khi giải kế tiếp mở ra. Một bài hướng dẫn ngắn dẫn bạn qua những điều cơ bản từng bước một.
 
 ## Cái cơ bản trước
 

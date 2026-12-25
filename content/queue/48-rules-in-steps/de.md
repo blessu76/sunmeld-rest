@@ -1,7 +1,7 @@
 ---
 title: Regeln in Schritten, von den Grundlagen an
 description: Wie Sunmeld seine Regeln in Schritten einführt: die Grundlagen zuerst, besondere Steine später.
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: de
 category: devlog
 keywords: Sunmeld, Regeln, Lernen, Entwicklung, Journal
@@ -11,7 +11,7 @@ Sunmeld ist noch für iOS und Android in Entwicklung. So führt Sunmeld seine Re
 
 ## Ein Spiel lernen, kein Handbuch
 
-Ein Spiel kann einen Spieler verlieren, indem es alles auf dem ersten Bildschirm erklärt. Sunmeld geht den anderen Weg: die Grundlagen zuerst, und der Rest, sobald du die nächste Liga erreichst. Ein kurzes Tutorial führt dich Schritt für Schritt durch die Grundlagen.
+Ein Spiel kann einen Spieler verlieren, indem es alles auf dem ersten Bildschirm erklärt. Sunmeld geht den anderen Weg: die Grundlagen zuerst, und der Rest, sobald die nächste Liga geöffnet ist. Ein kurzes Tutorial führt dich Schritt für Schritt durch die Grundlagen.
 
 ## Die Grundlagen zuerst
 

@@ -1,7 +1,7 @@
 ---
 title: Aturan bertahap, mulai dari dasar
 description: Bagaimana Sunmeld memperkenalkan aturannya bertahap: dasar dulu, batu khusus belakangan.
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: id
 category: devlog
 keywords: Sunmeld, aturan, belajar, pengembangan, jurnal
@@ -11,7 +11,7 @@ Sunmeld masih dalam pengembangan untuk iOS dan Android. Bagaimana Sunmeld memper
 
 ## Belajar permainan, bukan buku panduan
 
-Permainan bisa kehilangan pemain karena menjelaskan semuanya di layar pertama. Sunmeld mengambil arah sebaliknya: dasar dulu, dan sisanya begitu kamu mencapai liga berikutnya. Tutorial singkat menuntunmu melewati dasar-dasarnya selangkah demi selangkah.
+Permainan bisa kehilangan pemain karena menjelaskan semuanya di layar pertama. Sunmeld mengambil arah sebaliknya: dasar dulu, dan sisanya begitu liga berikutnya terbuka. Tutorial singkat menuntunmu melewati dasar-dasarnya selangkah demi selangkah.
 
 ## Dasar dulu
 

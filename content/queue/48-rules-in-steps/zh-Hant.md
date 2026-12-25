@@ -1,7 +1,7 @@
 ---
 title: 規則一步一步來，從基本開始
 description: Sunmeld 如何一步一步帶出規則：基本先來，特殊石頭之後。
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 規則, 學習, 開發, 日誌
@@ -11,7 +11,7 @@ Sunmeld 仍在 iOS 與 Android 開發中。Sunmeld 如何一步一步帶出規�
 
 ## 學的是遊戲，不是說明書
 
-遊戲若在第一個畫面就把所有東西講完，可能反而失去玩家。Sunmeld 走的是反方向：基本先來，其餘的等你到了下一個聯賽再說。一段簡短的教學會一步一步帶你走過基本。
+遊戲若在第一個畫面就把所有東西講完，可能反而失去玩家。Sunmeld 走的是反方向：基本先來，其餘的等下一場聯賽開放再說。一段簡短的教學會一步一步帶你走過基本。
 
 ## 基本先來
 

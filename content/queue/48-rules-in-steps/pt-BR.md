@@ -1,7 +1,7 @@
 ---
 title: Regras por etapas, desde o básico
 description: Como o Sunmeld apresenta suas regras por etapas: o básico primeiro, as pedras especiais depois.
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: pt-BR
 category: devlog
 keywords: Sunmeld, regras, aprendizado, desenvolvimento, diário
@@ -11,7 +11,7 @@ O Sunmeld ainda está em desenvolvimento para iOS e Android. Como o Sunmeld apre
 
 ## Aprender um jogo, não um manual
 
-Um jogo pode perder um jogador por explicar tudo na primeira tela. O Sunmeld faz o contrário: o básico primeiro, e o resto quando você chega à próxima liga. Um tutorial curto percorre o básico um passo de cada vez.
+Um jogo pode perder um jogador por explicar tudo na primeira tela. O Sunmeld faz o contrário: o básico primeiro, e o resto quando a próxima liga abrir. Um tutorial curto percorre o básico um passo de cada vez.
 
 ## O básico primeiro
 

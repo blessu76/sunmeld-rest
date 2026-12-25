@@ -1,7 +1,7 @@
 ---
 title: Adım adım kurallar, temelden başlayarak
 description: Sunmeld kurallarını adım adım nasıl tanıtıyor: önce temeller, özel taşlar sonra.
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: tr
 category: devlog
 keywords: Sunmeld, kurallar, öğrenme, geliştirme, günlük
@@ -11,7 +11,7 @@ Sunmeld hâlâ iOS ve Android için geliştiriliyor. Sunmeld kurallarını adım
 
 ## Bir el kitabı değil, bir oyun öğrenmek
 
-Bir oyun her şeyi ilk ekranda anlatarak oyuncuyu kaybedebilir. Sunmeld ters yöne gider: önce temeller, gerisi ise bir sonraki lige ulaştığında. Kısa bir eğitim temelleri adım adım gösterir.
+Bir oyun her şeyi ilk ekranda anlatarak oyuncuyu kaybedebilir. Sunmeld ters yöne gider: önce temeller, gerisi ise bir sonraki lig açıldığında. Kısa bir eğitim temelleri adım adım gösterir.
 
 ## Önce temeller
 

@@ -1,7 +1,7 @@
 ---
 title: Rules in steps, from the basics on
 description: How Sunmeld introduces its rules in steps: the basics first, special stones later.
-slug: one-new-rule-at-a-time
+slug: rules-in-steps
 lang: en
 category: devlog
 keywords: Sunmeld, rules, learning, development, journal
@@ -11,7 +11,7 @@ Sunmeld is still in development for iOS and Android. How Sunmeld introduces its 
 
 ## Learning a game, not a manual
 
-A game can lose a player by explaining everything on the first screen. Sunmeld goes the other way: the basics first, and the rest once you reach the next league. A short tutorial walks through the basics one step at a time.
+A game can lose a player by explaining everything on the first screen. Sunmeld goes the other way: the basics first, and the rest once the next league is open. A short tutorial walks through the basics one step at a time.
 
 ## Basics first
 
