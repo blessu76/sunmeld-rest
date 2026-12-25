@@ -1,17 +1,17 @@
 ---
-title: Eine neue Regel nach der anderen
-description: Wie Sunmeld seine Regeln behutsam einführt, damit eine Runde nie mehr als eine Sache auf einmal verlangt.
+title: Regeln in Schritten, von den Grundlagen an
+description: Wie Sunmeld seine Regeln in Schritten einführt: die Grundlagen zuerst, besondere Steine später.
 slug: one-new-rule-at-a-time
 lang: de
 category: devlog
 keywords: Sunmeld, Regeln, Lernen, Entwicklung, Journal
 translation_of: en
 ---
-Sunmeld ist noch für iOS und Android in Entwicklung. Diese Notiz handelt davon, wie das Spiel neue Regeln übergibt: eine nach der anderen, damit eine Runde nie mehr als eine Sache auf einmal verlangt.
+Sunmeld ist noch für iOS und Android in Entwicklung. So führt Sunmeld seine Regeln in Schritten ein: die Grundlagen zuerst, besondere Steine später.
 
 ## Ein Spiel lernen, kein Handbuch
 
-Ein Spiel kann einen Spieler verlieren, indem es alles auf dem ersten Bildschirm erklärt. Sunmeld geht den anderen Weg. Es lässt dich zuerst die Grundhandlung einer Runde treffen — zielen, fallen lassen, verschmelzen — und bringt erst danach etwas Neues. Es gibt keinen Moment, in dem der Bildschirm mit Regeln bedeckt ist, die du noch nicht getroffen hast.
+Ein Spiel kann einen Spieler verlieren, indem es alles auf dem ersten Bildschirm erklärt. Sunmeld geht den anderen Weg: die Grundlagen zuerst, und der Rest, sobald du die nächste Liga erreichst. Ein kurzes Tutorial führt dich Schritt für Schritt durch die Grundlagen.
 
 ## Eine Neuheit pro Schritt
 
@@ -19,7 +19,7 @@ Wenn etwas Neues kommt, kommt es allein. Eine Runde führt eine einzige Regel ei
 
 ## Warum es so leichter ist
 
-Wenn zwei neue Regeln zugleich landen, kannst du nicht sagen, welche was verursacht hat. Sie getrennt zu halten heißt: Wenn eine Runde gut oder schlecht läuft, weißt du genau, welche Regel den Unterschied gemacht hat. Die Regeln behalten ihre eigene Bedeutung, statt ineinander zu verschwimmen.
+Die erste Liga hält sich an diese Grundlagen. Wind-, Frost- und Lochsteine warten bis Liga 2, zusammen mit einem schnelleren Finale. Bis dahin sind Zielen und Verschmelzen vertraut, also ist Platz für etwas Neues.
 
 ## Noch im Bau
 
@@ -29,7 +29,7 @@ Das gehört zur laufenden Arbeit für iOS und Android. Die Reihenfolge, in der R
 
 ### Erklärt Sunmeld alles auf einmal?
 
-Nein. Es führt eine neue Regel nach der anderen ein, damit eine Runde nie mehr als eine Sache auf einmal verlangt.
+Nein. Ein kurzes Tutorial deckt die Grundlagen ab, und besondere Steine warten bis Liga 2.
 
 ### Was lehrt eine Runde zuerst?
 

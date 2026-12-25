@@ -1,17 +1,17 @@
 ---
-title: One new rule at a time
-description: How Sunmeld introduces its rules gently, so a round never asks you to learn more than one thing at once.
+title: Rules in steps, from the basics on
+description: How Sunmeld introduces its rules in steps: the basics first, special stones later.
 slug: one-new-rule-at-a-time
 lang: en
 category: devlog
 keywords: Sunmeld, rules, learning, development, journal
 translation_of: en
 ---
-Sunmeld is still in development for iOS and Android. This note is about how the game hands you new rules: one at a time, so a round never asks you to learn more than one thing at once.
+Sunmeld is still in development for iOS and Android. How Sunmeld introduces its rules in steps: the basics first, special stones later.
 
 ## Learning a game, not a manual
 
-A game can lose a player by explaining everything on the first screen. Sunmeld goes the other way. It lets you meet the basic act of a round first — aim, drop, merge — and only then brings in anything new. There is no moment where the screen is covered in rules you have not met yet.
+A game can lose a player by explaining everything on the first screen. Sunmeld goes the other way: the basics first, and the rest once you reach the next league. A short tutorial walks through the basics one step at a time.
 
 ## One new thing per step
 
@@ -19,7 +19,7 @@ When something new does arrive, it arrives alone. A round introduces a single ru
 
 ## Why it is easier this way
 
-When two new rules land together, you cannot tell which one caused what. Keeping them apart means that when a round goes well, or badly, you know exactly which rule made the difference. The rules keep their own meaning instead of blurring into each other.
+The first league keeps to those basics. Wind, frost and hole stones wait until League 2, along with a faster finish. By then aiming and merging are familiar, so there is room for something new.
 
 ## Still being built
 
@@ -29,7 +29,7 @@ This is part of the iOS and Android work in progress. The order in which rules a
 
 ### Does Sunmeld explain everything at once?
 
-No. It introduces one new rule at a time, so a round never asks you to learn more than one thing at once.
+No. A short tutorial covers the basics, and special stones wait until League 2.
 
 ### What does a round teach first?
 

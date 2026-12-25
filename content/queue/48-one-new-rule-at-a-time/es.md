@@ -1,17 +1,17 @@
 ---
-title: Una regla nueva a la vez
-description: Cómo Sunmeld presenta sus reglas con calma, para que una partida nunca te pida aprender más de una cosa a la vez.
+title: Reglas por pasos, desde lo básico
+description: Cómo Sunmeld presenta sus reglas por pasos: lo básico primero, las piedras especiales después.
 slug: one-new-rule-at-a-time
 lang: es
 category: devlog
 keywords: Sunmeld, reglas, aprendizaje, desarrollo, diario
 translation_of: en
 ---
-Sunmeld sigue en desarrollo para iOS y Android. Esta nota trata de cómo el juego te entrega las reglas nuevas: de una en una, para que una partida nunca te pida aprender más de una cosa a la vez.
+Sunmeld sigue en desarrollo para iOS y Android. Cómo Sunmeld presenta sus reglas por pasos: lo básico primero, las piedras especiales después.
 
 ## Aprender un juego, no un manual
 
-Un juego puede perder a un jugador por explicarlo todo en la primera pantalla. Sunmeld va al revés. Te deja encontrarte primero con el acto básico de una partida —apuntar, soltar, fusionar— y solo después trae algo nuevo. No hay un momento en que la pantalla quede cubierta de reglas que aún no has conocido.
+Un juego puede perder a un jugador por explicarlo todo en la primera pantalla. Sunmeld va al revés: lo básico primero, y el resto cuando llegas a la siguiente liga. Un tutorial corto recorre lo básico paso a paso.
 
 ## Una cosa nueva por paso
 
@@ -19,7 +19,7 @@ Cuando algo nuevo llega, llega solo. Una partida presenta una sola regla, te dej
 
 ## Por qué es más fácil así
 
-Cuando dos reglas nuevas llegan juntas, no puedes saber cuál causó qué. Mantenerlas separadas hace que, cuando una partida va bien o mal, sepas exactamente qué regla marcó la diferencia. Las reglas conservan su propio significado en lugar de difuminarse entre sí.
+La primera liga se queda en lo básico. Las piedras de viento, escarcha y hueco esperan hasta la liga 2, junto con un final más rápido. Para entonces apuntar y fusionar ya son familiares, así que hay sitio para algo nuevo.
 
 ## Todavía en construcción
 
@@ -29,7 +29,7 @@ Esto forma parte del trabajo en curso para iOS y Android. El orden en que se pre
 
 ### ¿Sunmeld lo explica todo de una vez?
 
-No. Presenta una regla nueva a la vez, así que una partida nunca te pide aprender más de una cosa a la vez.
+No. Un tutorial corto cubre lo básico, y las piedras especiales esperan hasta la liga 2.
 
 ### ¿Qué enseña primero una partida?
 

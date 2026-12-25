@@ -1,17 +1,17 @@
 ---
-title: Her seferinde bir yeni kural
-description: Sunmeld kurallarını nasıl yavaşça tanıtıyor da bir el senden hiçbir zaman aynı anda birden fazla şey öğrenmeni istemiyor.
+title: Adım adım kurallar, temelden başlayarak
+description: Sunmeld kurallarını adım adım nasıl tanıtıyor: önce temeller, özel taşlar sonra.
 slug: one-new-rule-at-a-time
 lang: tr
 category: devlog
 keywords: Sunmeld, kurallar, öğrenme, geliştirme, günlük
 translation_of: en
 ---
-Sunmeld hâlâ iOS ve Android için geliştiriliyor. Bu not, oyunun yeni kuralları sana nasıl verdiğiyle ilgili: teker teker, böylece bir el senden hiçbir zaman aynı anda birden fazla şey öğrenmeni istemiyor.
+Sunmeld hâlâ iOS ve Android için geliştiriliyor. Sunmeld kurallarını adım adım nasıl tanıtıyor: önce temeller, özel taşlar sonra.
 
 ## Bir el kitabı değil, bir oyun öğrenmek
 
-Bir oyun her şeyi ilk ekranda anlatarak oyuncuyu kaybedebilir. Sunmeld ters yöne gider. Önce bir elin temel hareketiyle karşılaşmana izin verir — nişan al, bırak, birleştir — ve ancak ondan sonra yeni bir şey getirir. Ekranın henüz karşılaşmadığın kurallarla kaplandığı bir an yoktur.
+Bir oyun her şeyi ilk ekranda anlatarak oyuncuyu kaybedebilir. Sunmeld ters yöne gider: önce temeller, gerisi ise bir sonraki lige ulaştığında. Kısa bir eğitim temelleri adım adım gösterir.
 
 ## Her adımda bir yeni şey
 
@@ -19,7 +19,7 @@ Yeni bir şey geldiğinde yalnız gelir. Bir el tek bir kural tanıtır, onunla 
 
 ## Neden böylesi daha kolay
 
-İki yeni kural birlikte geldiğinde hangisinin neye yol açtığını söyleyemezsin. Onları ayrı tutmak şunu sağlar: bir el iyi ya da kötü gittiğinde hangi kuralın fark yarattığını tam olarak bilirsin. Kurallar birbirine karışmak yerine kendi anlamlarını korur.
+İlk lig bu temellerle yetinir. Rüzgâr, kırağı ve delik taşları, daha hızlı bir finalle birlikte Lig 2'yi bekler. O zamana kadar nişan almak ve birleştirmek zaten tanıdıktır, yani yeni bir şeye yer vardır.
 
 ## Hâlâ yapılıyor
 
@@ -29,7 +29,7 @@ Bu, iOS ve Android için süren çalışmanın bir parçası. Kuralların tanıt
 
 ### Sunmeld her şeyi bir kerede mi anlatıyor?
 
-Hayır. Her seferinde bir yeni kural tanıtır, böylece bir el senden hiçbir zaman aynı anda birden fazla şey öğrenmeni istemez.
+Hayır. Kısa bir eğitim temelleri kapsar ve özel taşlar Lig 2'yi bekler.
 
 ### Bir el önce neyi öğretir?
 

@@ -1,17 +1,17 @@
 ---
-title: Mỗi lần một luật mới
-description: Cách Sunmeld giới thiệu luật của mình từ tốn, để một ván không bao giờ đòi bạn học nhiều hơn một thứ cùng lúc.
+title: Luật theo từng bước, từ cái cơ bản
+description: Cách Sunmeld giới thiệu luật của mình theo từng bước: cái cơ bản trước, đá đặc biệt sau.
 slug: one-new-rule-at-a-time
 lang: vi
 category: devlog
 keywords: Sunmeld, luật, học, phát triển, nhật ký
 translation_of: en
 ---
-Sunmeld vẫn đang được phát triển cho iOS và Android. Bài này nói về cách trò chơi trao cho bạn những luật mới: từng cái một, để một ván không bao giờ đòi bạn học nhiều hơn một thứ cùng lúc.
+Sunmeld vẫn đang được phát triển cho iOS và Android. Cách Sunmeld giới thiệu luật của mình theo từng bước: cái cơ bản trước, đá đặc biệt sau.
 
 ## Học một trò chơi, không phải một cuốn cẩm nang
 
-Một trò chơi có thể mất người chơi vì giảng giải mọi thứ ngay màn hình đầu. Sunmeld đi ngược lại. Nó để bạn gặp trước hết hành động cơ bản của một ván — ngắm, thả, hợp nhất — rồi mới mang đến thứ gì đó mới. Không có khoảnh khắc nào màn hình phủ kín những luật bạn chưa từng gặp.
+Một trò chơi có thể mất người chơi vì giảng giải mọi thứ ngay màn hình đầu. Sunmeld đi ngược lại: cái cơ bản trước, phần còn lại khi bạn lên tới giải kế tiếp. Một bài hướng dẫn ngắn dẫn bạn qua những điều cơ bản từng bước một.
 
 ## Mỗi bước một thứ mới
 
@@ -19,7 +19,7 @@ Khi có thứ mới đến, nó đến một mình. Một ván giới thiệu m�
 
 ## Vì sao cách này dễ hơn
 
-Khi hai luật mới ập đến cùng lúc, bạn không thể biết cái nào gây ra cái gì. Giữ chúng tách rời nghĩa là khi một ván diễn ra tốt hay xấu, bạn biết chính xác luật nào tạo nên khác biệt. Các luật giữ ý nghĩa riêng của mình thay vì nhòe lẫn vào nhau.
+Giải đầu chỉ giữ những điều cơ bản đó. Đá gió, đá sương giá và đá lỗ chờ đến Giải 2, cùng với một màn kết nhanh hơn. Đến lúc đó, ngắm và hợp nhất đã quen tay, nên có chỗ cho thứ mới.
 
 ## Vẫn đang được làm
 
@@ -29,7 +29,7 @@ Khi hai luật mới ập đến cùng lúc, bạn không thể biết cái nào
 
 ### Sunmeld có giải thích mọi thứ cùng lúc không?
 
-Không. Nó giới thiệu mỗi lần một luật mới, nên một ván không bao giờ đòi bạn học nhiều hơn một thứ cùng lúc.
+Không. Một bài hướng dẫn ngắn dạy những điều cơ bản, và đá đặc biệt chờ đến Giải 2.
 
 ### Một ván dạy gì trước?
 

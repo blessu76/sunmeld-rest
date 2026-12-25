@@ -1,17 +1,17 @@
 ---
-title: Satu aturan baru sekali waktu
-description: Bagaimana Sunmeld memperkenalkan aturannya dengan perlahan, supaya satu babak tidak pernah meminta kamu belajar lebih dari satu hal sekaligus.
+title: Aturan bertahap, mulai dari dasar
+description: Bagaimana Sunmeld memperkenalkan aturannya bertahap: dasar dulu, batu khusus belakangan.
 slug: one-new-rule-at-a-time
 lang: id
 category: devlog
 keywords: Sunmeld, aturan, belajar, pengembangan, jurnal
 translation_of: en
 ---
-Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal bagaimana permainan menyerahkan aturan baru: satu per satu, supaya satu babak tidak pernah meminta kamu belajar lebih dari satu hal sekaligus.
+Sunmeld masih dalam pengembangan untuk iOS dan Android. Bagaimana Sunmeld memperkenalkan aturannya bertahap: dasar dulu, batu khusus belakangan.
 
 ## Belajar permainan, bukan buku panduan
 
-Permainan bisa kehilangan pemain karena menjelaskan semuanya di layar pertama. Sunmeld mengambil arah sebaliknya. Ia membiarkanmu berjumpa dulu dengan tindakan dasar satu babak — membidik, menjatuhkan, menyatukan — dan baru setelah itu membawa sesuatu yang baru. Tidak ada saat ketika layar penuh aturan yang belum kamu jumpai.
+Permainan bisa kehilangan pemain karena menjelaskan semuanya di layar pertama. Sunmeld mengambil arah sebaliknya: dasar dulu, dan sisanya begitu kamu mencapai liga berikutnya. Tutorial singkat menuntunmu melewati dasar-dasarnya selangkah demi selangkah.
 
 ## Satu hal baru per langkah
 
@@ -19,7 +19,7 @@ Saat sesuatu yang baru datang, ia datang sendirian. Satu babak memperkenalkan sa
 
 ## Kenapa lebih mudah begini
 
-Saat dua aturan baru datang bersamaan, kamu tidak bisa tahu mana yang menyebabkan apa. Menjaganya tetap terpisah membuatmu tahu persis aturan mana yang membuat perbedaan ketika satu babak berjalan baik atau buruk. Aturan tetap memegang artinya sendiri alih-alih saling kabur.
+Liga pertama hanya berpegang pada dasar itu. Batu angin, embun beku, dan lubang menunggu sampai Liga 2, bersama akhir yang lebih cepat. Saat itu membidik dan menyatukan sudah akrab, jadi ada ruang untuk sesuatu yang baru.
 
 ## Masih dibangun
 
@@ -29,7 +29,7 @@ Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Urutan atu
 
 ### Apakah Sunmeld menjelaskan semuanya sekaligus?
 
-Tidak. Ia memperkenalkan satu aturan baru per satu waktu, jadi satu babak tidak pernah meminta kamu belajar lebih dari satu hal sekaligus.
+Tidak. Tutorial singkat mencakup dasarnya, dan batu khusus menunggu sampai Liga 2.
 
 ### Apa yang diajarkan satu babak lebih dulu?
 
