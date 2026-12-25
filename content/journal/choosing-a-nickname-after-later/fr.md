@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Pseudo, Réglages, Plus tard
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 Dans la version de test de Sunmeld, vous pouvez choisir « Plus tard » quand le jeu vous demande un pseudo après le tutoriel. Dès que vous avez une idée, rendez-vous dans les réglages. Sunmeld est en développement pour iOS et Android.
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Spitzname, Optionen, Später
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-25T15:13+09:00
 ---
 In der Testversion von Sunmeld kannst du bei der Frage nach deinem Spitznamen am Ende des Tutorials auf „Später“ tippen. Sobald dir ein Name einfällt, kannst du ihn in den Optionen eintragen. Sunmeld wird für iOS und Android entwickelt.
 
