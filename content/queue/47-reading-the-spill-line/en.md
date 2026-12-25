@@ -1,6 +1,6 @@
 ---
 title: Reading the spill line and the warning
-description: What the spill line is, and how the game warns you as a stack of stones climbs toward it.
+description: What the spill line is, and what happens when a stone stays above it.
 slug: reading-the-spill-line
 lang: en
 category: devlog
@@ -13,17 +13,17 @@ Sunmeld is still in development for iOS and Android. This note is about the line
 
 Every round has a line across the tub a little below the rim. Stones can sit below it and the round goes on. What the line marks is the place where the tub is too full — the point past which the round is decided by an overflow rather than by who merged better.
 
-## The warning that climbs with the stack
+## The warning when a stone goes over
 
-As a stack of stones climbs toward the line, the warning grows with it. The line starts to show that it is close, and the feeling of the round tightens. It is not a signal to hurry or to stop; it is a reading of how near the tub is to being too full.
+The warning comes on when a stone is over the line, not before. The line changes color and the screen shows how much time is left. If the stone settles back below the line, the warning goes away. If it stays above for about a second and a half, the round ends. The clock waits while a player is aiming.
 
 ## Who the warning is for
 
-The warning belongs to the board, not to one player. Both sides see the same line climbing, so it is a shared piece of information rather than a private alarm. The player who leaves the stack high is telling the other side that the next placement matters.
+Both sides see the same line and the same warning, but it does not weigh on them equally. If the tub spills, the player who dropped last loses the round. The player who leaves the stack high is telling the other side that the next placement matters.
 
 ## Still being built
 
-This is part of the iOS and Android work in progress. How the warning reads, and how loud it gets, can still change before release.
+This is part of the iOS and Android work in progress. How the warning reads, and how long a stone may stay over the line, can still change before release.
 
 ## FAQ
 
@@ -33,11 +33,11 @@ The line near the top of the tub that marks where the tub is too full.
 
 ### Does the warning tell me to hurry?
 
-No. It reads how close the tub is to being too full; whether to hurry is your call.
+No. It means a stone is over the line and time is running. The clock waits while you aim.
 
 ### Who does the warning belong to?
 
-To the board. Both sides read the same line climbing.
+Both sides see it, but the one who dropped last loses if the tub spills.
 
 ### Is this final?
 

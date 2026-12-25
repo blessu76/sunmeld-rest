@@ -1,6 +1,6 @@
 ---
 title: Die Überlauflinie und die Warnung lesen
-description: Was die Überlauflinie ist und wie das Spiel warnt, wenn ein Stapel Steine auf sie zuklettert.
+description: Was die Überlauflinie ist und was passiert, wenn ein Stein über ihr bleibt.
 slug: reading-the-spill-line
 lang: de
 category: devlog
@@ -13,17 +13,17 @@ Sunmeld ist noch für iOS und Android in Entwicklung. Diese Notiz handelt von de
 
 Jede Runde hat eine Linie quer über den Topf, ein Stück unter dem Rand. Steine können darunter liegen und die Runde geht weiter. Was die Linie markiert, ist die Stelle, an der der Topf zu voll ist: der Punkt, ab dem sich die Runde durch einen Überlauf entscheidet und nicht dadurch, wer besser verschmolzen hat.
 
-## Die Warnung, die mit dem Stapel steigt
+## Die Warnung, wenn ein Stein darübergeht
 
-Wenn ein Stapel Steine auf die Linie zuklettert, wächst die Warnung mit. Die Linie beginnt zu zeigen, dass sie nah ist, und die Spannung der Runde zieht sich an. Es ist kein Zeichen, sich zu beeilen oder aufzuhören; es ist eine Anzeige davon, wie nah der Topf am Zuvoll ist.
+Die Warnung kommt an, wenn ein Stein über der Linie ist, nicht vorher. Die Linie ändert die Farbe, und der Bildschirm zeigt, wie viel Zeit bleibt. Fällt der Stein wieder unter die Linie, geht die Warnung weg. Bleibt er etwa anderthalb Sekunden darüber, endet die Runde. Die Uhr hält an, während ein Spieler zielt.
 
 ## Für wen die Warnung ist
 
-Die Warnung gehört dem Feld, nicht einem Spieler. Beide Seiten sehen dieselbe steigende Linie, sie ist also geteilte Information und kein privater Alarm. Wer den Stapel hoch stehen lässt, sagt der anderen Seite, dass die nächste Ablage zählt.
+Beide Seiten sehen dieselbe Linie und dieselbe Warnung, aber sie lastet nicht auf beiden gleich. Läuft der Topf über, verliert der Spieler, der zuletzt gelegt hat. Wer den Stapel hoch stehen lässt, sagt der anderen Seite, dass die nächste Ablage zählt.
 
 ## Noch im Bau
 
-Das gehört zur laufenden Arbeit für iOS und Android. Wie die Warnung sich liest und wie laut sie wird, kann sich vor der Veröffentlichung noch ändern.
+Das gehört zur laufenden Arbeit für iOS und Android. Wie die Warnung sich liest und wie lange ein Stein über der Linie bleiben darf, kann sich vor der Veröffentlichung noch ändern.
 
 ## Häufige Fragen
 
@@ -33,11 +33,11 @@ Die Linie nahe dem oberen Rand des Topfs, die markiert, wo er zu voll ist.
 
 ### Sagt die Warnung mir, ich soll mich beeilen?
 
-Nein. Sie zeigt, wie nah der Topf am Zuvoll ist; ob du dich beeilst, entscheidest du.
+Nein. Sie bedeutet, dass ein Stein über der Linie ist und die Zeit läuft. Die Uhr hält an, während du zielst.
 
 ### Wem gehört die Warnung?
 
-Dem Feld. Beide Seiten lesen dieselbe steigende Linie.
+Beide sehen sie, aber wer zuletzt gelegt hat, verliert, wenn der Topf überläuft.
 
 ### Ist das endgültig?
 
