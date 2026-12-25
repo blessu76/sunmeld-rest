@@ -13,13 +13,13 @@ Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal satu ba
 
 Satu babak Sunmeld diputuskan di ponselmu sendiri. Batu jatuh, menyatu, skor dihitung, dan toples terisi atau tidak — semua itu terjadi di perangkat, jadi babaknya sendiri tidak butuh koneksi untuk mulai atau selesai.
 
-## Artinya di dalam penerbangan
+## Artinya saat di pesawat
 
 Nyalakan mode pesawat dan satu babak tetap bisa dimainkan. Papan tergambar, lawan AI menjalankan gilirannya, dan layar hasil muncul seperti di rumah. Cara satu babak berjalan tidak berubah saat sinyal hilang, karena babak itu tidak pernah menunggu sinyal.
 
 ## Yang tetap bisa butuh jaringan
 
-Beberapa hal di sekitar permainan bukan babaknya sendiri. Kalau kamu ingin membawa kemajuanmu ke perangkat lain, atau mencari halaman toko, itu urusan lain; bagian itu bukan babaknya dan sengaja dipisahkan darinya. Intinya, permainan yang kamu duduki untuk dimainkan tidak bergantung padanya.
+Beberapa hal di sekitar permainan bukan babaknya sendiri. Kalau kamu ingin membawa kemajuanmu ke perangkat lain, atau mencari halaman toko, itu urusan lain; bagian itu bukan babaknya dan sengaja dipisahkan darinya. Intinya, permainan yang ingin kamu mainkan tidak bergantung padanya.
 
 ## Masih dibangun
 

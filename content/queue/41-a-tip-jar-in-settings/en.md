@@ -22,7 +22,7 @@ A tip leaves nothing behind. There is no state to save, no badge for having give
 
 ## Where to find it
 
-The tip jar sits in Settings, so it is not in a player's way during a round. You will not find tip buttons on the board, the result screen, the league, or the home screen — only in Settings. If you never open it, nothing about the game changes.
+The tip jar sits in Settings, under "Support the maker", so it is not in a player's way during a round. You will not find tip buttons on the board, the result screen, the league, or the home screen — only in Settings. If you never open it, nothing about the game changes.
 
 ## FAQ
 

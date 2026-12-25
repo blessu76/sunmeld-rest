@@ -15,7 +15,7 @@ Un juego puede perder a un jugador por explicarlo todo en la primera pantalla. S
 
 ## Lo básico primero
 
-La primera liga se queda en lo básico. Las piedras de viento, escarcha y hueco esperan hasta la liga 2, junto con un final más rápido. Para entonces apuntar y fusionar ya son familiares, así que hay sitio para algo nuevo.
+La primera liga se queda en lo básico. Las piedras de viento, escarcha y agujero esperan hasta la liga 2, junto con un final más rápido. Para entonces apuntar y fusionar ya son familiares, así que hay sitio para algo nuevo.
 
 ## Por qué es más fácil así
 

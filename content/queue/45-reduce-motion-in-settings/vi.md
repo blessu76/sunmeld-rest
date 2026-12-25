@@ -15,7 +15,7 @@ Cài đặt của Sunmeld có một mục giúp giảm chuyển động trên m�
 
 ## Nó thay đổi điều gì
 
-Đá vẫn rơi và hợp nhất như thường lệ, và điểm vẫn thay đổi. Mục này cắt bớt phần trang trí: vệt sáng lan ra khi hợp nhất hoặc khi xuất hiện đá đặc biệt, cú nảy nhỏ của điểm, và cách màn hình kết quả trượt vào. Bản thân bàn chơi thì không bị đụng tới, nên không có thứ gì bạn cần để đọc một ván bị mất đi.
+Đá vẫn rơi và hợp nhất như thường lệ, và điểm vẫn thay đổi. Mục này cắt bớt phần trang trí: vệt sáng lan ra khi hợp nhất hoặc khi dùng đá đặc biệt, cú nảy nhỏ của điểm, và cách màn hình kết quả trượt vào. Bản thân bàn chơi thì không bị đụng tới, nên không có thứ gì bạn cần để đọc một ván bị mất đi.
 
 ## Đọc bàn chơi mà không cần vệt sáng
 
@@ -33,7 +33,7 @@ Trong Cài đặt, bên dưới mục số bậc.
 
 ### Nó tắt những gì?
 
-Vệt sáng khi hợp nhất và khi xuất hiện đá đặc biệt, cú nảy của điểm, và chuyển động của màn hình kết quả.
+Vệt sáng khi hợp nhất và khi dùng đá đặc biệt, cú nảy của điểm, và chuyển động của màn hình kết quả.
 
 ### Nó có đổi cách chơi không?
 

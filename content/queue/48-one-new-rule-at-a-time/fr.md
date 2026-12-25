@@ -15,11 +15,11 @@ Un jeu peut perdre un joueur en expliquant tout dès le premier écran. Sunmeld 
 
 ## Les bases d'abord
 
-La première ligue s'en tient à ces bases. Les pierres de vent, de gel et de trou attendent la ligue 2, avec un final plus rapide. D'ici là, viser et fusionner sont familiers, il y a donc la place pour du nouveau.
+La première ligue s'en tient à ces bases. Les pierres de vent, de givre et de trou attendent la ligue 2, avec un final plus rapide. À ce moment-là, viser et fusionner sont familiers, il y a donc la place pour du nouveau.
 
 ## Pourquoi c'est plus simple ainsi
 
-Quand vous savez déjà viser et fusionner, une nouvelle pierre est la seule partie inconnue de la manche. Vous voyez ce qu'elle change, parce que le reste se comporte comme prévu.
+Quand vous savez déjà viser et fusionner, une nouvelle pierre est la seule inconnue de la partie. Vous voyez ce qu'elle change, parce que le reste se comporte comme prévu.
 
 ## Encore en construction
 

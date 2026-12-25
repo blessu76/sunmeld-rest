@@ -1,5 +1,5 @@
 ---
-title: Menurunkan gerakan di Setelan
+title: Mengurangi gerakan di Setelan
 description: Sunmeld punya pengaturan yang mengurangi gerakan di layar. Ini yang diubahnya dan di mana menemukannya.
 slug: reduce-motion-in-settings
 lang: id
@@ -11,7 +11,7 @@ Sunmeld masih dalam pengembangan untuk iOS dan Android. Sunmeld punya pengaturan
 
 ## Satu pengaturan untuk gerakan
 
-Setelan di Sunmeld punya satu opsi yang menurunkan gerakan di layar. Suara dan getaran juga punya opsinya sendiri di layar yang sama, jadi hal-hal yang menentukan rasa satu babak berkumpul di satu tempat.
+Setelan di Sunmeld punya satu opsi yang mengurangi gerakan di layar. Suara dan getaran juga punya opsinya sendiri di layar yang sama, jadi hal-hal yang menentukan rasa satu babak berkumpul di satu tempat.
 
 ## Apa yang berubah
 
@@ -19,7 +19,7 @@ Batu tetap jatuh dan menyatu seperti biasa, dan skor tetap bergerak. Yang dipang
 
 ## Membaca papan tanpa cahaya
 
-Papan dirancang agar bisa dibaca tanpa gerakan tambahan. Batu dibedakan dari bentuknya; kalau kamu menyalakan nomor tahap, juga dari nomornya. Garis luap menjaga tempat serta namanya. Menurunkan gerakan tidak membuat satu babak jadi lebih sulit diikuti; ia menghapus hiasannya dan menyisakan informasinya.
+Papan dirancang agar bisa dibaca tanpa gerakan tambahan. Batu dibedakan dari bentuknya; kalau kamu menyalakan angka tahap, juga dari angkanya. Garis luap menjaga tempat serta namanya. Mengurangi gerakan tidak membuat satu babak jadi lebih sulit diikuti; ia menghapus hiasannya dan menyisakan informasinya.
 
 ## Masih dibangun
 
@@ -29,7 +29,7 @@ Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Apa yang d
 
 ### Di mana pengaturan gerakannya?
 
-Di Setelan, di bawah tombol nomor tahap.
+Di Setelan, di bawah tombol angka tahap.
 
 ### Apa yang dimatikannya?
 

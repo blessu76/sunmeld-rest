@@ -11,11 +11,11 @@ Versi uji Sunmeld punya dua tombol di Setelan: satu untuk suara, satu untuk geta
 
 ## Apa yang dilakukan tiap tombol
 
-Tombol suara mengatur efek yang berbunyi saat batu jatuh, saat batu menyatu, dan saat tabung memberi tahu bahwa isinya hampir penuh. Tombol getaran mengatur momen yang sama, tetapi sebagai getar kecil di tangan. Keduanya terpisah, jadi kamu bisa menyimpan getar dan mematikan suara, atau sebaliknya.
+Tombol suara mengatur efek yang berbunyi saat batu jatuh, saat batu menyatu, dan saat game memperingatkan bahwa ada batu melewati garis luap. Tombol getaran mengatur momen yang sama, tetapi sebagai getar kecil di tangan. Keduanya terpisah, jadi kamu bisa menyimpan getar dan mematikan suara, atau sebaliknya.
 
 ## Tidak setiap momen sama kuatnya
 
-Getaran bukan satu getar yang rata. Jatuhan biasa paling ringan, penyatuan menguat seiring naiknya tahap batu, dan rangkaian penyatuan lebih kuat lagi. Peringatan bahwa ada batu melewati garis punya getar kuat tersendiri. Kami ingin putaran ini juga berbicara lewat sentuhan, bukan hanya lewat gambar.
+Getaran bukan satu getar yang rata. Jatuhan biasa paling ringan, penyatuan menguat seiring naiknya tahap batu, dan rangkaian penyatuan lebih kuat lagi. Peringatan bahwa ada batu melewati garis punya getar kuat tersendiri. Kami ingin satu babak juga berbicara lewat sentuhan, bukan hanya lewat gambar.
 
 ## Dua ini tetap di perangkat ini
 
@@ -29,7 +29,7 @@ Bisa. Suara dan getaran adalah dua tombol terpisah, jadi kamu bisa mengatur masi
 
 ### Apakah getaran sama untuk setiap penyatuan?
 
-Tidak. Getarnya ringan saat jatuh, menguat saat batu makin tinggi, dan lebih kuat lagi pada rangkaian dan peringatan luapan.
+Tidak. Getarnya ringan saat jatuh, menguat seiring naiknya tahap batu, dan lebih kuat lagi pada rangkaian dan peringatan luapan.
 
 ### Apakah pengaturan ini ikut ke perangkat lain?
 
@@ -37,4 +37,4 @@ Tidak. Suara dan getaran tetap di perangkat tempat kamu mengaturnya dan tidak di
 
 ### Di mana tombolnya?
 
-Buka panel Setelan dari menu jeda, atau dari layar utama, lalu cari baris suara dan getaran.
+Buka panel Setelan dari menu jeda, atau dari layar utama, lalu cari baris Suara dan Getar.

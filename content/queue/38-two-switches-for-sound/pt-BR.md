@@ -11,11 +11,11 @@ A versão de teste do Sunmeld tem dois botões nos Ajustes: um para o som e outr
 
 ## O que cada botão faz
 
-O botão de som cobre os efeitos que tocam quando uma pedra cai, quando as pedras se fundem e quando o pote avisa que está enchendo. O botão de vibração controla os mesmos momentos, mas como um pequeno tremor na mão. Eles são separados, então você pode manter o tremor e desligar o som, ou o contrário.
+O botão de som cobre os efeitos que tocam quando uma pedra cai, quando as pedras se fundem e quando o jogo avisa que uma pedra passou da linha de transbordo. O botão de vibração controla os mesmos momentos, mas como um pequeno tremor na mão. Eles são separados, então você pode manter o tremor e desligar o som, ou o contrário.
 
 ## Nem todo momento é igual
 
-A vibração não é um único tremor. Uma queda simples é a mais suave, uma fusão cresce com o estágio das pedras e uma corrente de fusões é mais forte ainda. O aviso de que uma pedra passa a linha tem o próprio tremor intenso. Queríamos que a rodada dissesse algo com o tato, não só com a imagem.
+A vibração não é um único tremor. Uma queda simples é a mais suave, uma fusão cresce com o nível das pedras e uma corrente de fusões é mais forte ainda. O aviso de que uma pedra passa a linha tem o próprio tremor intenso. Queríamos que a partida dissesse algo com o tato, não só com a imagem.
 
 ## Estes dois ficam neste aparelho
 
@@ -25,11 +25,11 @@ Som e vibração são salvos só no aparelho. Eles não fazem parte do progresso
 
 ### Posso desligar o som e manter a vibração?
 
-Sim. Som e vibração são dois botões separados, então você pode ajustar cada um por conta própria.
+Sim. Som e vibração são dois botões separados, então você pode ajustar cada um separadamente.
 
 ### A vibração é igual em toda fusão?
 
-Não. O tremor é leve na queda, cresce com as pedras mais altas e volta mais forte nas correntes e no aviso de transbordamento.
+Não. O tremor é leve na queda, cresce com o nível das pedras e volta mais forte nas correntes e no aviso de transbordamento.
 
 ### Esses ajustes vão para os meus outros aparelhos?
 

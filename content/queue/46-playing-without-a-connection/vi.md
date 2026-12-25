@@ -37,7 +37,7 @@ Không. Bàn chơi được vẽ, đối thủ đi các lượt của mình, và
 
 ### Vì sao ván đấu được giữ trên thiết bị?
 
-Để một tín hiệu mất đi không mang ván đấu theo. Những phần không phải là ván đấu được tách khỏi nó.
+Để khi mất sóng, ván đấu không mất theo. Những phần không phải là ván đấu được tách khỏi nó.
 
 ### Đây đã là chốt chưa?
 

@@ -19,11 +19,11 @@ El juego ya tiene una compra, el desbloqueo completo, que abre una liga. El bote
 
 ## No se guarda nada
 
-Una propina no deja nada atrás. No hay estado que guardar, ni distintivo por haber dado una, ni nada que restaurar. Es a propósito: un agradecimiento no debería volverse en silencio algo que el juego registra.
+Una propina no deja rastro. No hay estado que guardar, ni distintivo por haber dado una, ni nada que restaurar. Es a propósito: un agradecimiento no debería volverse en silencio algo que el juego registra.
 
 ## Dónde encontrarlo
 
-El bote de propinas está en Ajustes, así que no estorba durante una partida. No encontrarás botones de propina en el tablero, la pantalla de resultado, la liga ni la pantalla de inicio: solo en Ajustes. Si nunca lo abres, nada del juego cambia.
+El bote de propinas está en Ajustes, en «Apoya al creador», así que no estorba durante una partida. No encontrarás botones de propina en el tablero, la pantalla de resultado, la liga ni la pantalla de inicio: solo en Ajustes. Si nunca lo abres, nada del juego cambia.
 
 ## Preguntas frecuentes
 

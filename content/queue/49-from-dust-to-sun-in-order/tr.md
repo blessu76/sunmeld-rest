@@ -11,7 +11,7 @@ Sunmeld hâlâ iOS ve Android için geliştiriliyor. Bu not, taşların tırmand
 
 ## Bir gök cisimleri merdiveni
 
-Sunmeld'deki taşlar tek bir sıra izler. Düşebilen en küçük şey olan tozdan başlar ve aradaki taşlı ve yuvarlak cisimlerden geçerek bir güneşte biter. Aynı sıradan iki taş birbirine değince bir üstü olur, yani her birleşme seni merdivende bir basamak yukarı taşır.
+Sunmeld'deki taşlar tek bir sıra izler. Düşebilen en küçük şey olan tozdan başlar ve aradaki kayalık ve yuvarlak cisimlerden geçerek bir güneşte biter. Aynı aşamadaki iki taş birbirine değince bir üstü olur, yani her birleşme seni merdivende bir basamak yukarı taşır.
 
 ## Sıra haritadır
 
@@ -19,11 +19,11 @@ Tırmanış tek bir sıra olduğu için tahta sana her zaman nerede olduğunu s�
 
 ## Çizimin merdiveni izlemesinin nedeni
 
-Her sıranın kendi çizimi var; hem görünüşüyle hem biçimiyle ayırt edilecek şekilde çizilmiş, çünkü sıra, tüm oyunun üzerine kurulduğu tek şey. Bir toz zerresi aya benzemez ve ay güneşe benzemez. Sırayı okumak, tahtayı okumaktır.
+Her aşamanın kendi çizimi var; hem görünüşüyle hem biçimiyle ayırt edilecek şekilde çizilmiş, çünkü sıra, tüm oyunun üzerine kurulduğu tek şey. Bir toz zerresi aya benzemez ve ay güneşe benzemez. Sırayı okumak, tahtayı okumaktır.
 
 ## Hâlâ yapılıyor
 
-Bu, iOS ve Android için süren çalışmanın bir parçası. Her sıranın çizimi ve tırmanışın küçük bir ekranda nasıl okunduğu çıkıştan önce hâlâ değişebilir.
+Bu, iOS ve Android için süren çalışmanın bir parçası. Her aşamanın çizimi ve tırmanışın küçük bir ekranda nasıl okunduğu çıkıştan önce hâlâ değişebilir.
 
 ## Sık sorulan sorular
 
@@ -31,13 +31,13 @@ Bu, iOS ve Android için süren çalışmanın bir parçası. Her sıranın çiz
 
 Tozdan başlayıp merdivenin bittiği güneşe kadar tırmanan tek bir sırayı.
 
-### Aynı sıradan iki taş birbirine değince ne olur?
+### Aynı aşamadaki iki taş birbirine değince ne olur?
 
 Bir üstü olurlar, yani her birleşme seni bir basamak yukarı taşır.
 
 ### Taşları nasıl ayırt ederim?
 
-Biçimleriyle ve çizimleriyle. Her sıra belirgin şekilde farklı görünür, yani sıra tahtadan okunur.
+Biçimleriyle ve çizimleriyle. Her aşama belirgin şekilde farklı görünür, yani sıra tahtadan okunur.
 
 ### Bu kesin mi?
 

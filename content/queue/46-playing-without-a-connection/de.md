@@ -15,11 +15,11 @@ Eine Runde Sunmeld entscheidet sich auf deinem eigenen Telefon. Die Steine falle
 
 ## Was das im Flugzeug heißt
 
-Schalte den Flugmodus ein, und eine Runde lässt sich trotzdem spielen. Das Feld wird gezeichnet, der KI-Gegner ist am Zug, und der Ergebnisbildschirm erscheint wie zu Hause. Am Ablauf einer Runde ändert sich nichts, wenn das Signal abreißt, denn die Runde hat nie auf eines gewartet.
+Schalte den Flugmodus ein, und eine Runde lässt sich trotzdem spielen. Das Feld wird gezeichnet, der KI-Gegner macht seine Züge, und der Ergebnisbildschirm erscheint wie zu Hause. Am Ablauf einer Runde ändert sich nichts, wenn das Signal abreißt, denn die Runde hat nie auf eines gewartet.
 
 ## Was trotzdem ein Netz wollen kann
 
-Manches rund um das Spiel ist nicht die Runde selbst. Wenn du deinen Fortschritt auf ein anderes Gerät mitnehmen willst, oder eine Store-Seite suchst, ist das etwas anderes; diese Teile sind nicht die Runde und bleiben mit Absicht von ihr getrennt. Der Punkt ist, dass das Spiel, zu dem du dich hingesetzt hast, nicht von ihnen abhängt.
+Manches rund um das Spiel ist nicht die Runde selbst. Wenn du deinen Fortschritt auf ein anderes Gerät mitnehmen willst oder eine Store-Seite suchst, ist das etwas anderes; diese Teile sind nicht die Runde und bleiben mit Absicht von ihr getrennt. Der Punkt ist, dass das Spiel, zu dem du dich hingesetzt hast, nicht von ihnen abhängt.
 
 ## Noch im Bau
 
@@ -33,7 +33,7 @@ Ja. Eine Runde läuft auf dem Gerät, sie braucht also keine Verbindung, um zu b
 
 ### Hält der Flugmodus eine Runde an?
 
-Nein. Das Feld wird gezeichnet, der Gegner ist am Zug, und das Ergebnis erscheint wie immer.
+Nein. Das Feld wird gezeichnet, der Gegner macht seine Züge, und das Ergebnis erscheint wie immer.
 
 ### Warum bleibt die Runde auf dem Gerät?
 

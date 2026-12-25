@@ -11,19 +11,19 @@ Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal urutan 
 
 ## Tangga benda langit
 
-Batu di Sunmeld mengikuti satu urutan. Ia mulai dari debu, hal terkecil yang bisa jatuh, dan mendaki melewati benda berbatu dan bulat di antaranya, berakhir di matahari. Dua batu dari urutan yang sama yang bersentuhan menjadi yang satu tingkat di atasnya, jadi setiap penyatuan membawamu satu anak tangga lebih jauh.
+Batu di Sunmeld mengikuti satu urutan. Ia mulai dari debu, hal terkecil yang bisa jatuh, dan mendaki melewati benda berbatu dan bulat di antaranya, berakhir di matahari. Dua batu dari tahap yang sama yang bersentuhan menjadi yang satu tingkat di atasnya, jadi setiap penyatuan membawamu satu anak tangga lebih jauh.
 
 ## Urutannya adalah peta
 
-Karena pendakiannya satu urutan, papan selalu memberi tahu kamu di mana berada. Sebuah batu lebih besar dari yang di bawahnya dan lebih kecil dari yang di atasnya, dan kamu bisa membaca sekali lihat sejauh mana satu tumpukan sudah mendaki. Kamu tidak perlu menghafal daftar; tangganya adalah papannya sendiri.
+Karena pendakiannya satu urutan, papan selalu memberi tahu di mana kamu berada. Sebuah batu lebih besar dari yang di bawahnya dan lebih kecil dari yang di atasnya, dan kamu bisa membaca sekali lihat sejauh mana satu tumpukan sudah mendaki. Kamu tidak perlu menghafal daftar; tangganya adalah papannya sendiri.
 
 ## Kenapa gambarnya mengikuti tangga
 
-Setiap urutan punya gambarnya sendiri, digambar agar bisa dibedakan dari bentuknya sebagaimana dari tampilannya, karena urutan adalah satu hal yang menjadi dasar seluruh permainan. Sebutir debu tidak tampak seperti bulan, dan bulan tidak tampak seperti matahari. Membaca urutan berarti membaca papan.
+Setiap tahap punya gambarnya sendiri, digambar agar bisa dibedakan dari bentuknya sebagaimana dari tampilannya, karena urutan adalah satu hal yang menjadi dasar seluruh permainan. Sebutir debu tidak tampak seperti bulan, dan bulan tidak tampak seperti matahari. Membaca urutan berarti membaca papan.
 
 ## Masih dibangun
 
-Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Gambar tiap urutan, dan bagaimana pendakian terbaca di layar kecil, masih bisa berubah sebelum rilis.
+Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Gambar tiap tahap, dan bagaimana pendakian terbaca di layar kecil, masih bisa berubah sebelum rilis.
 
 ## Pertanyaan umum
 
@@ -31,13 +31,13 @@ Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Gambar tia
 
 Satu urutan yang mulai dari debu dan mendaki sampai matahari, tempat tangganya berakhir.
 
-### Apa yang terjadi saat dua batu dari urutan yang sama bersentuhan?
+### Apa yang terjadi saat dua batu dari tahap yang sama bersentuhan?
 
 Mereka menjadi yang satu tingkat di atasnya, jadi setiap penyatuan membawamu satu anak tangga lebih jauh.
 
 ### Bagaimana cara membedakan batu?
 
-Dari bentuk dan gambarnya. Tiap urutan tampak jelas berbeda, jadi urutannya dibaca dari papan.
+Dari bentuk dan gambarnya. Tiap tahap tampak jelas berbeda, jadi urutannya dibaca dari papan.
 
 ### Apakah ini sudah final?
 

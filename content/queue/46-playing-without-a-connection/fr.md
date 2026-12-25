@@ -19,7 +19,7 @@ Activez le mode avion et une partie se joue quand même. Le plateau se dessine, 
 
 ## Ce qui peut encore vouloir du réseau
 
-Certaines choses autour du jeu ne sont pas la partie elle-même. Si vous voulez emporter votre progression sur un autre appareil, ou chercher une page de boutique, c'est autre chose; ces parties ne sont pas la partie et en sont tenues à l'écart exprès. Le point est que le jeu devant lequel vous vous êtes assis ne dépend pas d'elles.
+Certaines choses autour du jeu ne sont pas la partie elle-même. Si vous voulez emporter votre progression sur un autre appareil, ou chercher une page de boutique, c'est autre chose; ces éléments ne sont pas la partie et en sont tenus à l'écart exprès. L'essentiel est que le jeu devant lequel vous vous êtes assis ne dépend pas d'elles.
 
 ## Encore en construction
 
@@ -37,7 +37,7 @@ Non. Le plateau se dessine, l'adversaire joue ses tours et le résultat s'affich
 
 ### Pourquoi la partie reste-t-elle sur l'appareil?
 
-Pour qu'un signal qui tombe ne l'emporte pas avec lui. Les parties qui ne sont pas la partie en sont tenues à l'écart.
+Pour qu'un signal qui tombe ne l'emporte pas avec lui. Ce qui n'est pas la partie en est tenu à l'écart.
 
 ### Est-ce définitif?
 

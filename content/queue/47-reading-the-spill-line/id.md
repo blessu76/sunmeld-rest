@@ -11,7 +11,7 @@ Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal garis d
 
 ## Garis di dekat bagian atas
 
-Setiap babak punya garis yang melintang di toples sedikit di bawah bibirnya. Batu bisa duduk di bawahnya dan babak berlanjut. Yang ditandai garis ini adalah tempat toples terlalu penuh: titik yang setelahnya babak ditentukan oleh luapan, bukan oleh siapa yang menyatu lebih baik.
+Setiap babak punya garis yang melintang di toples sedikit di bawah bibirnya. Batu bisa berada di bawahnya dan babak berlanjut. Yang ditandai garis ini adalah tempat toples terlalu penuh: titik yang setelahnya babak ditentukan oleh luapan, bukan oleh siapa yang lebih baik menyatukan batu.
 
 ## Peringatan saat batu melewati garis
 

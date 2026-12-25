@@ -11,7 +11,7 @@ Bản thử nghiệm của Sunmeld có hai công tắc trong phần Cài đặt:
 
 ## Mỗi công tắc làm gì
 
-Công tắc âm thanh phụ trách những âm vang lên khi đá rơi, khi đá hợp nhất và khi hũ báo cho bạn biết nó đang đầy dần. Công tắc rung điều khiển đúng những khoảnh khắc đó, nhưng bằng một rung nhẹ trong tay. Hai cái tách riêng, nên bạn có thể giữ rung và tắt tiếng, hoặc ngược lại.
+Công tắc âm thanh phụ trách những âm vang lên khi đá rơi, khi đá hợp nhất và khi trò chơi báo có viên đá vượt vạch tràn. Công tắc rung điều khiển đúng những khoảnh khắc đó, nhưng bằng một nhịp rung nhẹ trong tay. Hai cái tách riêng, nên bạn có thể giữ rung và tắt tiếng, hoặc ngược lại.
 
 ## Không phải khoảnh khắc nào cũng mạnh như nhau
 
@@ -29,7 +29,7 @@ Rung không phải một nhịp đều nhau. Cú thả đơn giản là nhẹ nh
 
 ### Rung có giống nhau ở mỗi lần hợp nhất không?
 
-Không. Rung nhẹ khi thả, mạnh dần khi đá cao hơn, và mạnh hơn nữa ở chuỗi và ở lời cảnh báo tràn.
+Không. Rung nhẹ khi thả, mạnh dần theo bậc của đá, và mạnh hơn nữa ở chuỗi và ở lời cảnh báo tràn.
 
 ### Những cài đặt này có theo sang thiết bị khác không?
 

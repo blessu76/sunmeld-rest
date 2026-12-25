@@ -11,7 +11,7 @@ Versi uji Sunmeld punya toples tip, dan letaknya di Setelan. Game ini masih dala
 
 ## Empat ukuran, satu terima kasih
 
-Ada empat ukuran tip, dan memilih satu melakukan satu hal: berterima kasih kepada kami. Itu tidak membuka apa pun, tidak menaikkan skor, dan tidak membuat lawan lebih mudah. Tip tetap tip, dan game setelahnya tetap persis sama.
+Ada empat ukuran tip, dan memilih salah satunya hanya berarti satu hal: ucapan terima kasih untuk kami. Itu tidak membuka apa pun, tidak menaikkan skor, dan tidak membuat lawan lebih mudah. Tip tetap tip, dan game setelahnya tetap persis sama.
 
 ## Kenapa bukan bagian dari pembelian
 
@@ -23,13 +23,13 @@ Tip tidak meninggalkan apa pun. Tidak ada status untuk disimpan, tidak ada lenca
 
 ## Di mana menemukannya
 
-Toples tip ada di Setelan, jadi tidak menghalangi saat satu ronde berjalan. Kamu tidak akan menemukan tombol tip di papan, layar hasil, liga, atau layar utama — hanya di Setelan. Kalau kamu tidak pernah membukanya, tidak ada yang berubah di game.
+Toples tip ada di Setelan, di bagian "Dukung pembuatnya", jadi tidak menghalangi saat satu ronde berjalan. Kamu tidak akan menemukan tombol tip di papan, layar hasil, liga, atau layar utama — hanya di Setelan. Kalau kamu tidak pernah membukanya, tidak ada yang berubah di game.
 
 ## Pertanyaan umum
 
 ### Apakah tip membuka sesuatu?
 
-Tidak. Tip hanya berterima kasih. Tip tidak membuka fitur, bintang, atau lawan.
+Tidak. Tip hanyalah ucapan terima kasih. Tip tidak membuka fitur, bintang, atau lawan.
 
 ### Apakah toples tip sama dengan pembukaan penuh?
 

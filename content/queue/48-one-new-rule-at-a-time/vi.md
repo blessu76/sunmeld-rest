@@ -15,7 +15,7 @@ Một trò chơi có thể mất người chơi vì giảng giải mọi thứ n
 
 ## Cái cơ bản trước
 
-Giải đầu chỉ giữ những điều cơ bản đó. Đá gió, đá sương giá và đá lỗ chờ đến Giải 2, cùng với một màn kết nhanh hơn. Đến lúc đó, ngắm và hợp nhất đã quen tay, nên có chỗ cho thứ mới.
+Giải đầu chỉ giữ những điều cơ bản đó. Đá gió, đá băng và đá hố chờ đến Giải 2, cùng với một màn kết nhanh hơn. Đến lúc đó, ngắm và hợp nhất đã quen tay, nên có chỗ cho thứ mới.
 
 ## Vì sao cách này dễ hơn
 

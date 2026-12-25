@@ -15,11 +15,11 @@ Bir oyun her şeyi ilk ekranda anlatarak oyuncuyu kaybedebilir. Sunmeld ters yö
 
 ## Önce temeller
 
-İlk lig bu temellerle yetinir. Rüzgâr, kırağı ve delik taşları, daha hızlı bir finalle birlikte Lig 2'yi bekler. O zamana kadar nişan almak ve birleştirmek zaten tanıdıktır, yani yeni bir şeye yer vardır.
+İlk lig bu temellerle yetinir. Rüzgâr, buz ve delik taşları, daha hızlı bir finalle birlikte Lig 2'yi bekler. O zamana kadar nişan almak ve birleştirmek zaten tanıdıktır, yani yeni bir şeye yer vardır.
 
 ## Neden böylesi daha kolay
 
-Nişan almayı ve birleştirmeyi zaten biliyorsan, yeni bir taş turdaki tek yabancı parçadır. Neyi değiştirdiğini görebilirsin, çünkü geri kalan her şey beklediğin gibi davranır.
+Nişan almayı ve birleştirmeyi zaten biliyorsan, yeni bir taş eldeki tek yabancı parçadır. Neyi değiştirdiğini görebilirsin, çünkü geri kalan her şey beklediğin gibi davranır.
 
 ## Hâlâ yapılıyor
 

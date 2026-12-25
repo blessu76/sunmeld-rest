@@ -19,7 +19,7 @@ Ligue o modo avião e uma partida continua jogável. O tabuleiro é desenhado, o
 
 ## O que ainda pode querer rede
 
-Algumas coisas em volta do jogo não são a partida em si. Se você quer levar seu progresso para outro aparelho, ou procura uma página de loja, isso é outra história; essas partes não são a partida e ficam separadas dela de propósito. O ponto é que o jogo a que você se sentou para jogar não depende delas.
+Algumas coisas em volta do jogo não são a partida em si. Se você quer levar seu progresso para outro aparelho, ou procura uma página de loja, isso é outra história; essas partes não são a partida e ficam separadas dela de propósito. O importante é que o jogo que você se sentou para jogar não depende delas.
 
 ## Ainda em construção
 

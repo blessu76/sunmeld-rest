@@ -10,7 +10,7 @@ The Sunmeld test build has two switches in Settings: one for sound and one for v
 
 ## What each switch does
 
-The sound switch covers the effects that play when a stone lands, when stones merge, and when the tub warns you that it is filling up. The vibration switch controls the same moments, but as a small buzz in your hand. They are separate, so you can keep the buzz and turn the sound off, or the other way around.
+The sound switch covers the effects that play when you drop a stone, when stones merge, and when a stone is over the spill line. The vibration switch controls the same moments, but as a small buzz in your hand. They are separate, so you can keep the buzz and turn the sound off, or the other way around.
 
 ## Not every moment is the same strength
 
@@ -28,7 +28,7 @@ Yes. Sound and vibration are two separate switches, so you can set either one on
 
 ### Is vibration the same for every merge?
 
-No. The buzz is light for a drop, grows as the stones get higher, and comes back stronger for chains and for the overflow warning.
+No. The buzz is light for a drop, grows with the stage of the stones, and comes back stronger for chains and for the overflow warning.
 
 ### Do these settings travel to my other devices?
 

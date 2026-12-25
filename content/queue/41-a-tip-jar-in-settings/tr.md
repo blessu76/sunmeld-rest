@@ -15,7 +15,7 @@ Dört bahşiş boyutu var ve birini seçmek tek bir şey yapar: bize teşekkür 
 
 ## Neden satın almanın parçası değil
 
-Oyunun zaten bir satın alması var: bir ligi açan tam açılım. Bahşiş kavanozu ondan ayrıdır. İkisini birbirine bağlamak istemedik, bu yüzden bahşiş vermek ve açmak, kendi başına yapabileceğin ya da yapmayabileceğin iki ayrı şeydir.
+Oyunun zaten bir satın alması var: bir ligi açan tam açılım. Bahşiş kavanozu ondan ayrıdır. İkisini birbirine bağlamak istemedik, bu yüzden bahşiş vermek ve kilidi açmak, birbirinden bağımsız olarak yapabileceğin ya da yapmayabileceğin iki ayrı şeydir.
 
 ## Hiçbir şey saklanmaz
 
@@ -23,7 +23,7 @@ Bir bahşiş ardında hiçbir şey bırakmaz. Saklanacak durum yok, verilmiş ba
 
 ## Nerede bulunur
 
-Bahşiş kavanozu Ayarlar'da durur, bu yüzden bir tur sırasında engel olmaz. Tahtada, sonuç ekranında, ligde ya da ana ekranda bahşiş düğmesi bulamazsın — yalnızca Ayarlar'da. Hiç açmazsan oyunda hiçbir şey değişmez.
+Bahşiş kavanozu Ayarlar'da, "Geliştiriciye destek ol" altında durur, bu yüzden bir tur sırasında engel olmaz. Tahtada, sonuç ekranında, ligde ya da ana ekranda bahşiş düğmesi bulamazsın — yalnızca Ayarlar'da. Hiç açmazsan oyunda hiçbir şey değişmez.
 
 ## Sık sorulan sorular
 

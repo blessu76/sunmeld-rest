@@ -11,7 +11,7 @@ O Sunmeld ainda está em desenvolvimento para iOS e Android. Esta nota é sobre 
 
 ## Uma escada de planetas
 
-As pedras do Sunmeld seguem uma única ordem. Ela começa na poeira, a menor coisa que pode cair, e sobe pelos corpos rochosos e redondos do meio, terminando num sol. Duas pedras da mesma ordem que se tocam viram a próxima acima, então cada fusão te leva um degrau adiante na escada.
+As pedras do Sunmeld seguem uma única ordem. Ela começa na poeira, a menor coisa que pode cair, e sobe pelos corpos rochosos e redondos do meio, terminando num sol. Duas pedras do mesmo nível que se tocam viram a próxima acima, então cada fusão te leva um degrau adiante na escada.
 
 ## A ordem é o mapa
 
@@ -19,11 +19,11 @@ Como a subida é uma única ordem, o tabuleiro sempre te diz onde você está. U
 
 ## Por que a arte segue a escada
 
-Cada ordem tem sua própria arte, desenhada para se distinguir pela forma tanto quanto pela aparência, porque a ordem é a única coisa sobre a qual todo o jogo é construído. Um grão de poeira não se parece com uma lua, e uma lua não se parece com um sol. Ler a ordem é ler o tabuleiro.
+Cada nível tem sua própria arte, desenhada para se distinguir pela forma tanto quanto pela aparência, porque a ordem é a única coisa sobre a qual todo o jogo é construído. Um grão de poeira não se parece com uma lua, e uma lua não se parece com um sol. Ler a ordem é ler o tabuleiro.
 
 ## Ainda em construção
 
-Isso faz parte do trabalho em andamento para iOS e Android. A arte de cada ordem, e como a subida se lê numa tela pequena, ainda pode mudar antes do lançamento.
+Isso faz parte do trabalho em andamento para iOS e Android. A arte de cada nível, e como a subida se lê numa tela pequena, ainda pode mudar antes do lançamento.
 
 ## Perguntas frequentes
 
@@ -31,13 +31,13 @@ Isso faz parte do trabalho em andamento para iOS e Android. A arte de cada ordem
 
 Uma única ordem que começa na poeira e sobe até um sol, onde a escada termina.
 
-### O que acontece quando duas pedras da mesma ordem se tocam?
+### O que acontece quando duas pedras do mesmo nível se tocam?
 
 Elas viram a próxima acima, então cada fusão te leva um degrau adiante.
 
 ### Como eu distingo as pedras?
 
-Pela forma e pela arte. Cada ordem parece claramente diferente, então a ordem é lida no tabuleiro.
+Pela forma e pela arte. Cada nível parece claramente diferente, então a ordem é lida no tabuleiro.
 
 ### Isso é definitivo?
 

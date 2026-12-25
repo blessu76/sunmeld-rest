@@ -11,11 +11,11 @@ La versión de prueba de Sunmeld tiene dos interruptores en Ajustes: uno para el
 
 ## Qué hace cada interruptor
 
-El interruptor de sonido cubre los efectos que suenan cuando cae una piedra, cuando las piedras se fusionan y cuando el tarro te avisa de que se está llenando. El interruptor de vibración controla esos mismos momentos, pero como un pequeño zumbido en la mano. Son independientes, así que puedes dejar el zumbido y quitar el sonido, o al contrario.
+El interruptor de sonido cubre los efectos que suenan cuando cae una piedra, cuando las piedras se fusionan y cuando te avisa de que una piedra pasa la línea de derrame. El interruptor de vibración controla esos mismos momentos, pero como un pequeño zumbido en la mano. Son independientes, así que puedes dejar el zumbido y quitar el sonido, o al contrario.
 
-## No todos los momentos suenan igual
+## No todos los momentos tienen la misma fuerza
 
-La vibración no es un zumbido plano. Una caída sencilla es lo más suave, una fusión crece con la etapa de las piedras y una cadena de fusiones es aún más fuerte. El aviso de que una piedra pasa la línea tiene su propio zumbido intenso. Queríamos que la partida dijera algo con el tacto, no solo con la imagen.
+La vibración no es un zumbido plano. Una caída sencilla es lo más suave, una fusión crece con el nivel de las piedras y una cadena de fusiones es aún más fuerte. El aviso de que una piedra pasa la línea tiene su propio zumbido intenso. Queríamos que la partida dijera algo con el tacto, no solo con la imagen.
 
 ## Estos dos se quedan en este dispositivo
 
@@ -29,7 +29,7 @@ Sí. El sonido y la vibración son dos interruptores separados, así que puedes 
 
 ### ¿La vibración es igual en cada fusión?
 
-No. El zumbido es suave al caer, crece con las piedras más altas y vuelve más fuerte en las cadenas y en el aviso de desbordamiento.
+No. El zumbido es suave al caer, crece con el nivel de las piedras y vuelve más fuerte en las cadenas y en el aviso de desbordamiento.
 
 ### ¿Estos ajustes viajan a mis otros dispositivos?
 

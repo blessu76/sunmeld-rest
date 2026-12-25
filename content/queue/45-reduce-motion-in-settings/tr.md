@@ -19,7 +19,7 @@ Taşlar her zamanki gibi düşüp birleşiyor, puan da değişmeye devam ediyor.
 
 ## Işık olmadan tahtayı okumak
 
-Tahta, fazladan hareket olmadan okunacak şekilde yapılmış. Taşlar biçimleriyle ayırt ediliyor; basamak numaralarını açarsan numarasıyla da ayırt ediliyor. Taşma çizgisi yerini ve adını koruyor. Hareketi azaltmak bir eli izlemeyi zorlaştırmıyor; süsü alıp bilgiyi bırakıyor.
+Tahta, fazladan hareket olmadan okunacak şekilde yapılmış. Taşlar biçimleriyle ayırt ediliyor; aşama sayılarını açarsan sayılarıyla da ayırt ediliyor. Taşma çizgisi yerini ve adını koruyor. Hareketi azaltmak bir eli izlemeyi zorlaştırmıyor; süsü alıp bilgiyi bırakıyor.
 
 ## Hâlâ yapılıyor
 
@@ -29,7 +29,7 @@ Bu, iOS ve Android için süren çalışmanın bir parçası. Ayarın neyi kıst
 
 ### Hareket ayarı nerede?
 
-Ayarlar'da, basamak numaraları seçeneğinin altında.
+Ayarlar'da, aşama sayıları seçeneğinin altında.
 
 ### Neyi kapatıyor?
 

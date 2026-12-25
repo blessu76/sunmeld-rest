@@ -17,9 +17,9 @@ Un tour dans Sunmeld, c'est une pierre. Vous choisissez où elle tombe, vous voy
 
 Le jeu est fait pour qu'un choix rapide reste un choix éclairé. Le guide en pointillés montre où la pierre va probablement tomber, l'échelle des fusions dit ce qui se trouve au-dessus, et l'avertissement signale quand une pierre dépasse la ligne. Tout cela est sur le plateau pendant que vous décidez, donc vous ne devinez pas dans le noir.
 
-## Lire devant d'un seul regard
+## Anticiper d'un seul regard
 
-Un tour court récompense un regard, pas une étude. Regardez le haut de chaque pile, voyez quels couples se touchent, et vous savez déjà presque tout ce que fera votre pierre. Le reste, c'est le petit frisson des pierres qui vous surprennent.
+Un tour court récompense un regard, pas une étude. Regardez le haut de chaque pile, voyez quelles paires sont côte à côte, et vous savez déjà presque tout ce que fera votre pierre. Le reste, c'est le petit frisson des pierres qui vous surprennent.
 
 ## Toujours en chantier
 
@@ -33,11 +33,11 @@ Une pierre. Vous choisissez où elle tombe, vous voyez ce qu'elle touche, et le 
 
 ### Le tour est-il chronométré ?
 
-Oui. Un tour dure en général 7 secondes, un peu plus lors de vos toutes premières parties et moins dans la finale et dans Rush. Quand le temps est écoulé, la pierre tombe d'elle-même. Ces chiffres peuvent changer avant la sortie.
+Oui. Un tour dure en général 7 secondes, un peu plus lors de vos toutes premières parties et moins dans les Derniers coups et dans la Ruée. Quand le temps est écoulé, la pierre tombe d'elle-même. Ces chiffres peuvent changer avant la sortie.
 
 ### Comment choisir vite ?
 
-Lisez le haut de chaque pile, voyez quelles pierres identiques se touchent, et vous savez déjà presque tout ce que fera votre pierre.
+Lisez le haut de chaque pile, voyez quelles pierres identiques sont côte à côte, et vous savez déjà presque tout ce que fera votre pierre.
 
 ### Est-ce définitif ?
 

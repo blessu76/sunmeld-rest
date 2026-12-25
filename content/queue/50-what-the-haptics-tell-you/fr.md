@@ -1,6 +1,6 @@
 ---
 title: Ce que disent les vibrations
-description: Sunmeld vibre aux moments qui comptent, pour que vous sentiez dans la main une chute, une fusion et l'avertissement sans regarder.
+description: Sunmeld vibre aux moments qui comptent, pour que vous sentiez dans la main, sans regarder, la pierre que vous lâchez, une fusion et l'avertissement.
 slug: what-the-haptics-tell-you
 lang: fr
 category: devlog
@@ -15,9 +15,9 @@ Le plateau est une image, mais une image vous demande de regarder. La vibration 
 
 ## Chaque moment a son poids
 
-Lâcher une pierre est la plus légère. Une fusion est un peu plus pleine, et une chaîne qui continue grandit encore. L'avertissement qu'une pierre dépasse la ligne est une vibration forte, aussi forte qu'une longue chaîne ou une très grande fusion. Ici rien n'est un unique bourdonnement plat ; la force fait partie du message.
+Lâcher une pierre donne la vibration la plus légère. Une fusion est un peu plus pleine, et une chaîne qui continue grandit encore. L'avertissement qu'une pierre dépasse la ligne est une vibration forte, aussi forte qu'une longue chaîne ou une très grande fusion. Ici rien n'est un unique bourdonnement plat ; la force fait partie du message.
 
-## Pourquoi sentir vaut mieux que répondre
+## Pourquoi sentir vaut mieux que lire
 
 Les tours de Sunmeld sont rapides et silencieux. Une vibration vous laisse garder les yeux sur le plateau au lieu de vérifier une ligne de texte, et vous laisse lire la manche le téléphone à moitié en main. C'est une petite chose, mais elle garde la manche au rythme que le jeu veut.
 
@@ -33,7 +33,7 @@ Chacune marque un moment de la manche : lâcher une pierre, une fusion, une cha�
 
 ### Sont-elles toutes identiques ?
 
-Non. Lâcher une pierre est la plus légère, une fusion est plus pleine, une chaîne grandit encore et l'avertissement est l'une des plus fortes.
+Non. Lâcher une pierre donne la plus légère, une fusion est plus pleine, une chaîne grandit encore et l'avertissement est l'une des plus fortes.
 
 ### Pourquoi se servir de la vibration ?
 

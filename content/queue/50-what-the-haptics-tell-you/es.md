@@ -1,6 +1,6 @@
 ---
 title: Lo que te dicen las vibraciones
-description: Sunmeld vibra en los momentos que importan, para que sientas en la mano una caída, una fusión y el aviso sin mirar.
+description: Sunmeld vibra en los momentos que importan, para que sientas en la mano, sin mirar, la piedra que sueltas, una fusión y el aviso.
 slug: what-the-haptics-tell-you
 lang: es
 category: devlog
@@ -17,7 +17,7 @@ El tablero es una imagen, pero una imagen te pide que mires. La vibración añad
 
 Soltar una piedra es el toque más leve. Una fusión es algo más llena, y una cadena que sigue crece otra vez. El aviso de que una piedra pasa la línea es un zumbido fuerte, tan fuerte como una cadena larga o una fusión muy grande. Aquí nada es un único rumor plano; la intensidad es parte del mensaje.
 
-## Por qué sentir gana a responder
+## Por qué sentir gana a leer
 
 Los turnos de Sunmeld son rápidos y silenciosos. Un zumbido te deja mantener los ojos en el tablero en vez de revisar una línea de texto, y te deja leer la ronda con el teléfono a medio sujetar. Es algo pequeño, pero mantiene la ronda al ritmo que el juego quiere.
 

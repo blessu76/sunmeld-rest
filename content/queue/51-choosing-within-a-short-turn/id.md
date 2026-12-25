@@ -15,15 +15,15 @@ Satu giliran di Sunmeld adalah satu batu. Kamu memilih di mana batu itu jatuh, m
 
 ## Kenapa papan tetap terbaca
 
-Permainan dibuat supaya pilihan cepat tetap menjadi pilihan yang terinformasi. Panduan garis putus-putus menunjukkan ke mana batu mungkin akan jatuh, tangga penggabungan memberitahu apa yang ada di atasnya, dan peringatan menunjukkan kapan ada batu melewati garis. Semua itu ada di papan selagi kamu memutuskan, jadi kamu tidak menebak dalam gelap.
+Permainan dibuat supaya pilihan cepat tetap menjadi pilihan yang terinformasi. Panduan garis putus-putus menunjukkan ke mana batu mungkin akan jatuh, tangga penggabungan memberi tahu apa yang ada di atasnya, dan peringatan menunjukkan kapan ada batu melewati garis. Semua itu ada di papan selagi kamu memutuskan, jadi kamu tidak menebak dalam gelap.
 
 ## Membaca ke depan sekali lihat
 
-Giliran yang singkat memberi ganjaran pada sekali lihat, bukan pada menelaah. Lihat puncak setiap tumpukan, lihat pasangan mana yang bersebelahan, dan kamu sudah tahu hampir semua yang akan dilakukan batumu. Sisanya adalah getaran kecil dari batu-batu yang mengejutkanmu.
+Giliran yang singkat memberi ganjaran pada sekali lihat, bukan pada menelaah. Lihat puncak setiap tumpukan, lihat pasangan mana yang bersebelahan, dan kamu sudah tahu hampir semua yang akan dilakukan batumu. Sisanya adalah debaran kecil dari batu-batu yang mengejutkanmu.
 
 ## Masih dibangun
 
-Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Seberapa banyak papan ditampilkan sebelum jatuh, dan bagaimana giliran terasa dari satu perangkat ke perangkat lain, masih bisa berubah sebelum rilis.
+Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Seberapa banyak yang ditunjukkan papan sebelum batu jatuh, dan bagaimana giliran terasa dari satu perangkat ke perangkat lain, masih bisa berubah sebelum rilis.
 
 ## Pertanyaan umum
 
@@ -33,7 +33,7 @@ Satu batu. Kamu memilih di mana batu itu jatuh, melihat apa yang disentuhnya, da
 
 ### Apakah giliran dibatasi waktu?
 
-Ya. Satu giliran biasanya 7 detik, sedikit lebih lama di permainan paling awalmu dan lebih singkat di finale dan di Rush. Saat waktu habis, batu jatuh sendiri. Angka-angka ini bisa berubah sebelum rilis.
+Ya. Satu giliran biasanya 7 detik, sedikit lebih lama di permainan paling awalmu dan lebih singkat di babak akhir dan di Serbuan. Saat waktu habis, batu jatuh sendiri. Angka-angka ini bisa berubah sebelum rilis.
 
 ### Bagaimana cara memilih dengan cepat?
 

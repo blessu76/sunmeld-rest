@@ -11,7 +11,7 @@ Sunmeld is still in development for iOS and Android. This note is about a part o
 
 ## The round runs on the device
 
-A round of Sunmeld is decided on your own phone. The stones fall, they merge, the score is counted, and the tub either fills or does not — all of that happens on the device, so the round itself does not need a connection to start or to finish.
+A round of Sunmeld is decided on your own phone. The stones fall, they merge, the score is counted, and the jar either fills or does not — all of that happens on the device, so the round itself does not need a connection to start or to finish.
 
 ## What that means on a flight
 

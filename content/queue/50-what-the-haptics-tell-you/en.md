@@ -1,6 +1,6 @@
 ---
 title: What the haptics tell you
-description: Sunmeld buzzes at the moments that matter, so you can feel a drop, a merge, and the warning in your hand without looking.
+description: Sunmeld buzzes at the moments that matter, so you can feel letting go of a stone, a merge, and the warning in your hand without looking.
 slug: what-the-haptics-tell-you
 lang: en
 category: devlog
@@ -17,7 +17,7 @@ The board is a picture, but a picture asks you to look. Haptics add a second way
 
 Letting go of a stone is the lightest tap. A merge is a little fuller, and a chain that keeps going grows again. The warning that a stone is over the line is a strong buzz, as strong as a long chain or a very large merge. Nothing here is one flat rumble; the strength is part of the message.
 
-## Why feeling beats answering
+## Why feeling beats reading
 
 Sunmeld turns are quick and quiet. A buzz lets you keep your eyes on the board instead of checking a strip of text, and it lets you read the round with the phone half in hand. It is a small thing, but it keeps the round moving at the speed the game wants.
 

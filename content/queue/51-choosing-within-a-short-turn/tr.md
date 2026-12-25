@@ -33,7 +33,7 @@ Bir taş. Nereye düşeceğini seçersin, neye değdiğini görürsün ve sıra 
 
 ### Sıranın süresi sınırlı mı?
 
-Evet. Bir sıra genellikle 7 saniyedir, ilk oyunlarında biraz daha uzun, finalde ve Rush'ta daha kısa. Süre dolunca taş kendi kendine düşer. Bu sayılar çıkıştan önce değişebilir.
+Evet. Bir sıra genellikle 7 saniyedir, ilk oyunlarında biraz daha uzun, finalde ve Koşu'da daha kısa. Süre dolunca taş kendi kendine düşer. Bu sayılar çıkıştan önce değişebilir.
 
 ### Nasıl hızlı seçerim?
 

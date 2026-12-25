@@ -15,7 +15,7 @@ Ein Zug in Sunmeld ist ein Stein. Du wählst, wo er landet, siehst, was er berü
 
 ## Warum das Feld lesbar bleibt
 
-Das Spiel ist so gebaut, dass eine schnelle Wahl eine informierte Wahl bleibt. Die gestrichelte Führung zeigt, wo der Stein wahrscheinlich landet, die Fusionsleiter sagt, was darüber liegt, und die Warnung sagt, wann ein Stein über der Linie ist. All das liegt auf dem Feld, während du entscheidest, also rätst du nicht im Dunkeln.
+Das Spiel ist so gebaut, dass eine schnelle Wahl eine informierte Wahl bleibt. Die gestrichelte Hilfslinie zeigt, wo der Stein wahrscheinlich landet, die Fusionsleiter sagt, was darüber liegt, und die Warnung sagt, wann ein Stein über der Linie ist. All das liegt auf dem Feld, während du entscheidest, also rätst du nicht im Dunkeln.
 
 ## Mit einem Blick vorauslesen
 
@@ -33,11 +33,11 @@ Ein Stein. Du wählst, wo er landet, siehst, was er berührt, und der Zug ist vo
 
 ### Ist der Zug zeitlich begrenzt?
 
-Ja. Ein Zug dauert meist 7 Sekunden, in deinen allerersten Partien etwas länger und im Finale und im Rush kürzer. Wenn die Zeit abläuft, fällt der Stein von selbst. Diese Zahlen können sich vor der Veröffentlichung noch ändern.
+Ja. Ein Zug dauert meist 7 Sekunden, in deinen allerersten Partien etwas länger und im Endspiel und im Ansturm kürzer. Wenn die Zeit abläuft, fällt der Stein von selbst. Diese Zahlen können sich vor der Veröffentlichung noch ändern.
 
 ### Wie wähle ich schnell?
 
-Lies die Spitze jedes Stapels, schau, welche gleichen Steine zusammenliegen, und du weißt schon fast alles, was dein Stein tun wird.
+Lies die Spitze jedes Stapels, schau, welche gleichen Steine nebeneinander liegen, und du weißt schon fast alles, was dein Stein tun wird.
 
 ### Ist das endgültig?
 

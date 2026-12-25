@@ -11,7 +11,7 @@ Die Testversion von Sunmeld hat ein Trinkgeldglas, und es liegt in den Einstellu
 
 ## Vier Größen, ein Dankeschön
 
-Es gibt vier Trinkgeldgrößen, und eine zu wählen tut eines: sie dankt uns. Sie schaltet nichts frei, erhöht keinen Punktestand und macht keinen Gegner leichter. Trinkgeld ist Trinkgeld, und das Spiel bleibt danach genau gleich.
+Es gibt vier Trinkgeldgrößen, und eine zu wählen bewirkt nur eines: Du sagst uns damit danke. Das schaltet nichts frei, erhöht keinen Punktestand und macht keinen Gegner leichter. Trinkgeld ist Trinkgeld, und das Spiel bleibt danach genau gleich.
 
 ## Warum es nicht zum Kauf gehört
 
@@ -23,7 +23,7 @@ Ein Trinkgeld lässt nichts zurück. Es gibt keinen Zustand zu speichern, kein A
 
 ## Wo es zu finden ist
 
-Das Trinkgeldglas liegt in den Einstellungen, es steht also während einer Runde nicht im Weg. Auf dem Brett, dem Ergebnisbildschirm, der Liga oder dem Startbildschirm gibt es keine Trinkgeldknöpfe – nur in den Einstellungen. Öffnest du es nie, ändert sich nichts am Spiel.
+Das Trinkgeldglas liegt in den Einstellungen unter „Den Entwickler unterstützen“, es steht also während einer Runde nicht im Weg. Auf dem Brett, dem Ergebnisbildschirm, der Liga oder dem Startbildschirm gibt es keine Trinkgeldknöpfe – nur in den Einstellungen. Öffnest du es nie, ändert sich nichts am Spiel.
 
 ## Häufige Fragen
 

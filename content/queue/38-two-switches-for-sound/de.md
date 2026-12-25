@@ -11,7 +11,7 @@ Die Testversion von Sunmeld hat zwei Schalter in den Einstellungen: einen für d
 
 ## Was jeder Schalter macht
 
-Der Tonschalter steuert die Klänge, die erklingen, wenn ein Stein fällt, wenn Steine verschmelzen und wenn das Glas meldet, dass es sich füllt. Der Vibrationsschalter steuert dieselben Momente, aber als kleines Brummen in der Hand. Sie sind getrennt, du kannst also das Brummen behalten und den Ton abschalten – oder umgekehrt.
+Der Tonschalter steuert die Klänge, die erklingen, wenn ein Stein fällt, wenn Steine verschmelzen und wenn das Spiel warnt, dass ein Stein über der Überlauflinie ist. Der Vibrationsschalter steuert dieselben Momente, aber als kleines Brummen in der Hand. Sie sind getrennt, du kannst also das Brummen behalten und den Ton abschalten – oder umgekehrt.
 
 ## Nicht jeder Moment ist gleich stark
 
@@ -23,13 +23,13 @@ Ton und Vibration werden nur auf dem Gerät gespeichert. Sie gehören nicht zum 
 
 ## Häufige Fragen
 
-### Kann ich den Ton aus- und die Vibration anlassen?
+### Kann ich den Ton ausschalten und die Vibration anlassen?
 
 Ja. Ton und Vibration sind zwei getrennte Schalter, du kannst also jeden für sich einstellen.
 
 ### Ist die Vibration bei jeder Verschmelzung gleich?
 
-Nein. Beim Fallen ist das Brummen leicht, wird mit höheren Steinen stärker und kommt bei Ketten und bei der Überlaufwarnung kräftiger zurück.
+Nein. Beim Fallen ist das Brummen leicht, wird mit der Stufe der Steine stärker und kommt bei Ketten und bei der Überlaufwarnung kräftiger zurück.
 
 ### Wandern diese Einstellungen auf meine anderen Geräte?
 

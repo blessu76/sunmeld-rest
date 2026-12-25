@@ -15,7 +15,7 @@ Có bốn mức tip, và chọn một mức chỉ làm một việc: cảm ơn c
 
 ## Vì sao không nằm trong gói mua
 
-Trò chơi đã có một gói mua, bản mở khoá đầy đủ, mở ra một giải đấu. Hũ tip tách khỏi gói đó. Chúng tôi không muốn gắn hai thứ lại, nên tip và mở khoá là hai việc riêng mà bạn có thể làm, hoặc không, mỗi thứ một mình.
+Trò chơi đã có một gói mua, bản mở khoá đầy đủ, mở ra một giải đấu. Hũ tip tách khỏi gói đó. Chúng tôi không muốn gắn hai thứ lại, nên tip và mở khoá là hai việc riêng mà bạn có thể làm, hoặc không, độc lập với nhau.
 
 ## Không lưu lại gì
 
@@ -23,7 +23,7 @@ Một lần tip không để lại gì. Không có trạng thái để lưu, kh�
 
 ## Tìm ở đâu
 
-Hũ tip nằm trong phần Cài đặt, nên không cản trở khi chơi một ván. Bạn sẽ không thấy nút tip trên bàn chơi, màn hình kết quả, giải đấu hay màn hình chính — chỉ trong Cài đặt. Nếu không bao giờ mở, không có gì trong trò chơi thay đổi.
+Hũ tip nằm trong phần Cài đặt, ở mục "Ủng hộ tác giả", nên không cản trở khi chơi một ván. Bạn sẽ không thấy nút tip trên bàn chơi, màn hình kết quả, giải đấu hay màn hình chính — chỉ trong Cài đặt. Nếu không bao giờ mở, không có gì trong trò chơi thay đổi.
 
 ## Câu hỏi thường gặp
 

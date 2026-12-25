@@ -23,7 +23,7 @@ Uma gorjeta não deixa nada para trás. Não há estado para salvar, nem selo po
 
 ## Onde encontrar
 
-O pote de gorjetas fica nos Ajustes, então não atrapalha durante uma rodada. Você não encontrará botões de gorjeta no tabuleiro, na tela de resultado, na liga ou na tela inicial — só nos Ajustes. Se você nunca abrir, nada no jogo muda.
+O pote de gorjetas fica nos Ajustes, em "Apoie o criador", então não atrapalha durante uma rodada. Você não encontrará botões de gorjeta no tabuleiro, na tela de resultado, na liga ou na tela inicial — só nos Ajustes. Se você nunca abrir, nada no jogo muda.
 
 ## Perguntas frequentes
 

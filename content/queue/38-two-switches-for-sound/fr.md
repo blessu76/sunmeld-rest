@@ -11,11 +11,11 @@ La version d'essai de Sunmeld a deux réglages dans les Réglages : un pour le s
 
 ## Ce que fait chaque réglage
 
-Le réglage du son couvre les effets qui se jouent quand une pierre tombe, quand des pierres fusionnent et quand le bocal vous prévient qu'il se remplit. Le réglage des vibrations contrôle ces mêmes instants, mais par une petite secousse dans la main. Ils sont séparés : vous pouvez garder la secousse et couper le son, ou l'inverse.
+Le réglage du son couvre les effets qui se jouent quand une pierre tombe, quand des pierres fusionnent et quand le jeu vous prévient qu'une pierre dépasse la ligne de débordement. Le réglage des vibrations contrôle ces mêmes instants, mais par une petite secousse dans la main. Ils sont séparés : vous pouvez garder la secousse et couper le son, ou l'inverse.
 
 ## Chaque instant n'a pas la même force
 
-La vibration n'est pas une secousse uniforme. Une simple chute est la plus légère, une fusion grandit avec le palier des pierres et une chaîne de fusions est plus forte encore. L'avertissement qu'une pierre dépasse la ligne a sa propre secousse, intense. Nous voulions que la manche se raconte aussi au toucher, pas seulement à l'image.
+La vibration n'est pas une secousse uniforme. Une simple chute est la plus légère, une fusion grandit avec le palier des pierres et une chaîne de fusions est plus forte encore. L'avertissement qu'une pierre dépasse la ligne a sa propre secousse, intense. Nous voulions que la partie se raconte aussi au toucher, pas seulement à l'image.
 
 ## Ces deux-là restent sur cet appareil
 
@@ -29,7 +29,7 @@ Oui. Le son et les vibrations sont deux réglages distincts : vous pouvez régle
 
 ### Les vibrations sont-elles les mêmes à chaque fusion ?
 
-Non. La secousse est légère à la chute, grandit avec des pierres plus hautes et revient plus forte sur les chaînes et sur l'avertissement de débordement.
+Non. La secousse est légère à la chute, grandit avec le palier des pierres et revient plus forte sur les chaînes et sur l'avertissement de débordement.
 
 ### Ces réglages suivent-ils sur mes autres appareils ?
 

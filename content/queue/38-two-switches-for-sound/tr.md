@@ -11,11 +11,11 @@ Sunmeld'in test sürümünde Ayarlar'da iki anahtar var: biri ses, biri titreşi
 
 ## Her anahtar ne yapar
 
-Ses anahtarı taş düştüğünde, taşlar birleştiğinde ve kavanoz dolmakta olduğunu bildirdiğinde çalan sesleri yönetir. Titreşim anahtarı aynı anları elinde küçük bir titremeyle iletir. İkisi ayrıdır, yani titremeyi tutup sesi kapatabilir ya da tersini yapabilirsin.
+Ses anahtarı taş düştüğünde, taşlar birleştiğinde ve oyun bir taşın taşma çizgisini geçtiğini bildirdiğinde çalan sesleri yönetir. Titreşim anahtarı aynı anları elinde küçük bir titremeyle iletir. İkisi ayrıdır, yani titremeyi tutup sesi kapatabilir ya da tersini yapabilirsin.
 
 ## Her an aynı güçte değil
 
-Titreşim tek düze bir sarsıntı değildir. Basit bir bırakış en hafiftir, birleşme taşların basamağı yükseldikçe artar, birleşme zinciri ise daha da güçlüdür. Bir taşın çizgiyi geçtiği uyarısının kendine özgü güçlü bir titremesi vardır. Turun hissinin yalnızca görüntüyle değil, dokunuşla da bir şey söylemesini istedik.
+Titreşim tekdüze bir sarsıntı değildir. Basit bir bırakış en hafiftir, birleşme taşların aşaması yükseldikçe artar, birleşme zinciri ise daha da güçlüdür. Bir taşın çizgiyi geçtiği uyarısının kendine özgü güçlü bir titremesi vardır. Elin hissinin yalnızca görüntüyle değil, dokunuşla da bir şey söylemesini istedik.
 
 ## Bu ikisi bu cihazda kalır
 
@@ -29,7 +29,7 @@ Evet. Ses ve titreşim iki ayrı anahtardır, her birini tek başına ayarlayabi
 
 ### Her birleşmede titreşim aynı mı?
 
-Hayır. Bırakışta titreme hafiftir, taşlar yükseldikçe artar, zincirlerde ve taşma uyarısında daha güçlü geri gelir.
+Hayır. Bırakışta titreme hafiftir, taşların aşaması yükseldikçe artar, zincirlerde ve taşma uyarısında daha güçlü geri gelir.
 
 ### Bu ayarlar diğer cihazlarıma geçer mi?
 

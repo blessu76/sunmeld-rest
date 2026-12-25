@@ -15,11 +15,11 @@ Jede Runde hat eine Linie quer über das Glas, ein Stück unter dem Rand. Steine
 
 ## Die Warnung, wenn ein Stein darübergeht
 
-Die Warnung kommt an, wenn ein Stein über der Linie ist, nicht vorher. Die Linie ändert die Farbe, und der Bildschirm zeigt, wie viel Zeit bleibt. Fällt der Stein wieder unter die Linie, geht die Warnung weg. Bleibt er etwa anderthalb Sekunden darüber, endet die Runde. Die Uhr hält an, während ein Spieler zielt.
+Die Warnung geht an, wenn ein Stein über der Linie ist, nicht vorher. Die Linie ändert die Farbe, und der Bildschirm zeigt, wie viel Zeit bleibt. Fällt der Stein wieder unter die Linie, geht die Warnung weg. Bleibt er etwa anderthalb Sekunden darüber, endet die Runde. Die Uhr hält an, während ein Spieler zielt.
 
 ## Für wen die Warnung ist
 
-Beide Seiten sehen dieselbe Linie und dieselbe Warnung, aber sie lastet nicht auf beiden gleich. Läuft das Glas über, verliert der Spieler, der zuletzt gelegt hat. Wer den Stapel hoch stehen lässt, sagt der anderen Seite, dass die nächste Ablage zählt.
+Beide Seiten sehen dieselbe Linie und dieselbe Warnung, aber sie lastet nicht auf beiden gleich. Läuft das Glas über, verliert der Spieler, der zuletzt gelegt hat. Wer den Stapel hoch stehen lässt, sagt der anderen Seite, dass der nächste Zug zählt.
 
 ## Noch im Bau
 

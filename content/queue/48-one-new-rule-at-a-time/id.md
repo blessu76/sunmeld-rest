@@ -15,7 +15,7 @@ Permainan bisa kehilangan pemain karena menjelaskan semuanya di layar pertama. S
 
 ## Dasar dulu
 
-Liga pertama hanya berpegang pada dasar itu. Batu angin, embun beku, dan lubang menunggu sampai Liga 2, bersama akhir yang lebih cepat. Saat itu membidik dan menyatukan sudah akrab, jadi ada ruang untuk sesuatu yang baru.
+Liga pertama hanya berpegang pada dasar itu. Batu angin, es, dan lubang menunggu sampai Liga 2, bersama akhir yang lebih cepat. Saat itu membidik dan menyatukan sudah akrab, jadi ada ruang untuk sesuatu yang baru.
 
 ## Kenapa lebih mudah begini
 

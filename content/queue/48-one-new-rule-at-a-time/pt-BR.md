@@ -15,7 +15,7 @@ Um jogo pode perder um jogador por explicar tudo na primeira tela. O Sunmeld faz
 
 ## O básico primeiro
 
-A primeira liga se atém a esse básico. As pedras de vento, geada e buraco esperam até a liga 2, junto com um final mais rápido. Nessa altura, mirar e fundir já são familiares, então há espaço para algo novo.
+A primeira liga se atém a esse básico. As pedras de vento, gelo e buraco esperam até a liga 2, junto com um final mais rápido. Nessa altura, mirar e fundir já são familiares, então há espaço para algo novo.
 
 ## Por que é mais fácil assim
 

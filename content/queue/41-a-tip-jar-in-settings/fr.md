@@ -23,7 +23,7 @@ Un pourboire ne laisse rien derrière lui. Aucun état à enregistrer, aucun ins
 
 ## Où le trouver
 
-Le pot à pourboires est dans les Réglages, il ne gêne donc pas pendant une manche. Vous ne trouverez pas de boutons de pourboire sur le plateau, l'écran de résultat, la ligue ou l'écran d'accueil — seulement dans les Réglages. Si vous ne l'ouvrez jamais, rien ne change dans le jeu.
+Le pot à pourboires est dans les Réglages, sous « Soutenir le créateur » ; il ne gêne donc pas pendant une manche. Vous ne trouverez pas de boutons de pourboire sur le plateau, l'écran de résultat, la ligue ou l'écran d'accueil — seulement dans les Réglages. Si vous ne l'ouvrez jamais, rien ne change dans le jeu.
 
 ## Questions fréquentes
 

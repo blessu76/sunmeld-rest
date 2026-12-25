@@ -1,13 +1,13 @@
 ---
-title: Apa yang diberitahu getaran
-description: Sunmeld bergetar pada momen yang penting, supaya kamu bisa merasakan di tangan sebuah jatuh, penggabungan, dan peringatan tanpa menoleh.
+title: Apa yang diberitahukan getaran
+description: Sunmeld bergetar pada momen yang penting, supaya kamu bisa merasakan di tangan saat batu dilepas, penyatuan, dan peringatan tanpa melihat.
 slug: what-the-haptics-tell-you
 lang: id
 category: devlog
 keywords: Sunmeld, getaran, haptik, umpan balik, pengembangan, jurnal
 translation_of: en
 ---
-Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal getaran kecil di tanganmu, dan apa yang diberitahu oleh masing-masingnya.
+Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini soal getaran kecil di tanganmu, dan apa yang diberitahukan oleh masing-masing getaran.
 
 ## Cara kedua membaca papan
 
@@ -17,7 +17,7 @@ Papan adalah sebuah gambar, tetapi gambar memintamu menoleh. Getaran menambah ca
 
 Melepas batu adalah ketukan paling ringan. Penyatuan sedikit lebih penuh, dan rangkaian yang terus berjalan tumbuh lagi. Peringatan bahwa batu melewati garis adalah getaran kuat, sekuat rangkaian panjang atau penyatuan yang sangat besar. Di sini tidak ada satu gemuruh rata; kekuatannya adalah bagian dari pesan.
 
-## Kenapa merasa mengalahkan menoleh
+## Kenapa merasakan lebih baik daripada membaca
 
 Giliran di Sunmeld cepat dan tenang. Sebuah getaran membuatmu menjaga matamu di papan alih-alih memeriksa sebaris teks, dan membiarkanmu membaca babak dengan ponsel separuh di tangan. Ini hal kecil, tetapi menjaga babak berjalan pada kecepatan yang diinginkan permainan.
 

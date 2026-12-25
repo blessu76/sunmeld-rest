@@ -17,7 +17,7 @@ Un turno en Sunmeld es una piedra. Eliges dónde cae, ves qué toca y el turno s
 
 El juego está hecho para que una elección rápida siga siendo una elección informada. La guía de puntos muestra dónde caerá probablemente la piedra, la escala de fusiones te dice qué hay encima, y el aviso dice cuándo una piedra pasa la línea. Todo está en el tablero mientras decides, así que no adivinas a oscuras.
 
-## Leer por delante de un vistazo
+## Anticipar de un vistazo
 
 Un turno corto premia un vistazo, no un estudio. Mira la cima de cada pila, ve qué pares quedan uno al lado del otro y ya sabes casi todo lo que hará tu piedra. El resto es el pequeño cosquilleo de las piedras que te sorprenden.
 
@@ -33,11 +33,11 @@ Una piedra. Eliges dónde cae, ves qué toca y el turno se acaba.
 
 ### ¿El turno tiene tiempo límite?
 
-Sí. Un turno suele durar 7 segundos, algo más en tus primeras partidas y menos en el final y en Rush. Cuando se acaba el tiempo, la piedra cae sola. Estas cifras pueden cambiar antes del lanzamiento.
+Sí. Un turno suele durar 7 segundos, algo más en tus primeras partidas y menos en el final y en Embestida. Cuando se acaba el tiempo, la piedra cae sola. Estas cifras pueden cambiar antes del lanzamiento.
 
 ### ¿Cómo elijo rápido?
 
-Lee la cima de cada pila, ve qué piedras iguales quedan juntas y ya sabes casi todo lo que hará tu piedra.
+Lee la cima de cada pila, ve qué piedras iguales quedan una al lado de la otra y ya sabes casi todo lo que hará tu piedra.
 
 ### ¿Es definitivo?
 

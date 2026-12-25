@@ -1,6 +1,6 @@
 ---
 title: Titreşimlerin sana söylediği
-description: Sunmeld önemli anlarda titrer; böylece bakmadan elinde bir inişi, bir birleşmeyi ve uyarıyı hissedersin.
+description: Sunmeld önemli anlarda titrer; böylece bakmadan elinde bir taşı bırakışını, bir birleşmeyi ve uyarıyı hissedersin.
 slug: what-the-haptics-tell-you
 lang: tr
 category: devlog
@@ -15,9 +15,9 @@ Tahta bir resimdir, ama bir resim sana bakmanı söyler. Titreşim onu okumanın
 
 ## Her anın kendi ağırlığı var
 
-Bir taşı bırakmak en hafif dokunuştur. Bir birleşme biraz daha doludur ve devam eden bir zincir yeniden büyür. Bir taşın çizgiyi geçtiği uyarısı güçlü bir titreşimdir; uzun bir zincir ya da çok büyük bir birleşme kadar güçlü. Burada hiçbir şey tek düze bir uğultu değil; şiddet mesajın bir parçası.
+Bir taşı bırakmak en hafif dokunuştur. Bir birleşme biraz daha doludur ve devam eden bir zincir yeniden büyür. Bir taşın çizgiyi geçtiği uyarısı güçlü bir titreşimdir; uzun bir zincir ya da çok büyük bir birleşme kadar güçlü. Burada hiçbir şey tekdüze bir uğultu değil; şiddet mesajın bir parçası.
 
-## Neden hissetmek cevaplamaktan iyidir
+## Neden hissetmek okumaktan iyidir
 
 Sunmeld'de sıralar hızlı ve sessizdir. Bir titreşim, bir metin satırını kontrol etmek yerine gözlerini tahtada tutmanı sağlar ve telefonu yarım elle tutarken de turu okumanı sağlar. Küçük bir şey, ama turu oyunun istediği hızda tutar.
 
@@ -29,7 +29,7 @@ Bu, iOS ve Android için süren çalışmanın bir parçası. Hangi anların tit
 
 ### Titreşimler bana ne söyler?
 
-Her biri turdaki bir anı işaretler: bir taşı bırakmak, bir birleşme, bir zincir ya da bir taşın çizgiyi geçtiği uyarı.
+Her biri turdaki bir anı işaretler: bir taşı bırakmak, bir birleşme, bir zincir ya da bir taşın çizgiyi geçtiği uyarısı.
 
 ### Hepsi aynı mı?
 
@@ -37,7 +37,7 @@ Hayır. Bir taşı bırakmak en hafiftir, bir birleşme daha doludur, bir zincir
 
 ### Neden titreşim kullanılır?
 
-Turu dokunarak okumanı ve gözlerini bir metin satırı yerine tahtada tutmanı sağlar.
+Turu hissederek okumanı ve gözlerini bir metin satırı yerine tahtada tutmanı sağlar.
 
 ### Bu kesin mi?
 
