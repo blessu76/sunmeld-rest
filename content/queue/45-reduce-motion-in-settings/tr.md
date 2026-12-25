@@ -1,25 +1,25 @@
 ---
 title: Ayarlardan hareketi azaltma
-description: Sunmeld'de ekrandaki hareketi azaltan bir ayar var ve ses ile titreşimin hemen yanında duruyor.
+description: Sunmeld'de ekrandaki hareketi azaltan bir ayar var. Neyi değiştirdiği ve nerede bulunduğu burada.
 slug: reduce-motion-in-settings
 lang: tr
 category: devlog
 keywords: Sunmeld, ayarlar, hareket, erişilebilirlik, geliştirme, günlük
 translation_of: en
 ---
-Sunmeld hâlâ iOS ve Android için geliştiriliyor. Bu not, ekrandaki hareketi azaltan bir ayarla ilgili.
+Sunmeld hâlâ iOS ve Android için geliştiriliyor. Sunmeld'de ekrandaki hareketi azaltan bir ayar var. Neyi değiştirdiği ve nerede bulunduğu burada.
 
 ## Hareket için bir ayar
 
-Sunmeld'in Ayarlar bölümünde ekrandaki hareketi azaltan bir seçenek var. Ses ve titreşimin de hemen yanında kendi seçeneği bulunuyor, yani bir elin hissini belirleyen şeyler tek bir yerde toplanıyor.
+Sunmeld'in Ayarlar bölümünde ekrandaki hareketi azaltan bir seçenek var. Ses ve titreşimin de aynı ekranda kendi seçeneği bulunuyor, yani bir elin hissini belirleyen şeyler tek bir yerde toplanıyor.
 
 ## Neyi değiştiriyor
 
-Taşlar her zamanki gibi düşüp birleşiyor, puan da değişmeye devam ediyor. Bu ayarın kıstığı şey süsleme: birleşmeden yayılan ışık, Satürn ya da daha büyük bir taş birleşirken oluşan küçük sarsıntı ve taşma çizgisinin çevresindeki yanıp sönme. Tahtanın kendisine dokunmuyor, yani bir eli okumak için gereken hiçbir şey kaybolmuyor.
+Taşlar her zamanki gibi düşüp birleşiyor, puan da değişmeye devam ediyor. Bu ayarın kıstığı şey süsleme: bir birleşmeden ya da özel bir taştan yayılan ışık, puanın küçük sıçrayışı ve sonuç ekranının sahneye girişi. Tahtanın kendisine dokunmuyor, yani bir eli okumak için gereken hiçbir şey kaybolmuyor.
 
 ## Işık olmadan tahtayı okumak
 
-Tahta, fazladan hareket olmadan okunacak şekilde yapılmış. Taşlar renkle değil, biçimleriyle ve üzerlerine işlenmiş işaretle ayırt ediliyor; taşma çizgisi de yanıp sönsün ya da sönmesin yerini ve adını koruyor. Hareketi azaltmak bir eli izlemeyi zorlaştırmıyor; süsü alıp bilgiyi bırakıyor.
+Tahta, fazladan hareket olmadan okunacak şekilde yapılmış. Taşlar renkle değil, biçimleriyle ve üzerlerine işlenmiş işaretle ayırt ediliyor; basamak numaralarını açarsan numarasıyla da ayırt ediliyor. Taşma çizgisi yerini ve adını koruyor. Hareketi azaltmak bir eli izlemeyi zorlaştırmıyor; süsü alıp bilgiyi bırakıyor.
 
 ## Hâlâ yapılıyor
 
@@ -29,11 +29,11 @@ Bu, iOS ve Android için süren çalışmanın bir parçası. Ayarın neyi kıst
 
 ### Hareket ayarı nerede?
 
-Ayarlar'da, ses ve titreşim seçenekleriyle aynı grupta.
+Ayarlar'da, basamak numaraları seçeneğinin altında.
 
 ### Neyi kapatıyor?
 
-Bir birleşmenin ışığını, büyük birleşmedeki sarsıntıyı ve taşma çizgisinin çevresindeki yanıp sönmeyi.
+Birleşmelerin ve özel taşların ışığını, puanın sıçrayışını ve sonuç ekranının hareketini.
 
 ### Oynanışı değiştiriyor mu?
 
