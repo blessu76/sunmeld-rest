@@ -148,13 +148,15 @@ class SiteFiles(unittest.TestCase):
             self.assertIn("/journal/%s/" % d.name, t)
 
     def test_robots_does_not_block_ai_crawlers(self):
+        # robots.txt is rendered by ipe_web_kit.geo (see geo.json / scripts/build_site.py): every AI crawler is allowed,
+        # in one allow-group per policy.
         t = (REPO / "robots.txt").read_text(encoding="utf-8")
         self.assertNotRegex(t, r"(?im)^\s*Disallow:\s*/\s*$")
-        for bot in ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended"):
-            m = re.search(r"User-agent: %s\n((?:(?!User-agent).*\n?)*)" % bot, t)
-            self.assertIsNotNone(m, bot)
-            self.assertIn("Allow: /", m.group(1))
-            self.assertNotIn("Disallow", m.group(1))
+        self.assertNotIn("Disallow:", t)  # the site gates no paths -> nothing is disallowed
+        bots = re.findall(r"(?m)^User-agent:\s*(\S.*?)\s*$", t)
+        for bot in ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "Googlebot", "Bingbot", "*"):
+            self.assertIn(bot, bots)
+        self.assertIn("Allow: /", t)
         self.assertIn("Sitemap: https://sunmeld.ipe.rest/sitemap.xml", t)
 
     def test_support_pages_have_faqpage_matching_their_faq_section(self):
@@ -167,6 +169,44 @@ class SiteFiles(unittest.TestCase):
             self.assertGreaterEqual(len(faq["mainEntity"]), 2, f)
             for q in faq["mainEntity"]:
                 self.assertTrue(q["name"] and q["acceptedAnswer"]["text"], f)
+
+
+class CheckShGeoGate(unittest.TestCase):
+    """scripts/check.sh must stop with a non-zero exit when geocheck finds a problem."""
+
+    def _site(self):
+        """A repo-shaped copy whose earlier gate steps are fast: the real build, but tests/ holds one passing stub so
+        check.sh's unit-test step exits 0 quickly and reaches the geo step."""
+        import shutil
+        import subprocess
+        from helpers import make_site, build
+        root = make_site()
+        self.addCleanup(shutil.rmtree, root, True)
+        shutil.copytree(REPO / "scripts", root / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
+        shutil.copy(REPO / ".gitignore", root / ".gitignore")
+        (root / "tests").mkdir()
+        (root / "tests" / "test_ok.py").write_text("import unittest\n\n\nclass Ok(unittest.TestCase):\n    def test_ok(self):\n        self.assertTrue(True)\n", encoding="utf-8")
+        build(root)
+        return root, subprocess
+
+    def test_check_sh_stops_on_geocheck_failure(self):
+        root, subprocess = self._site()
+        # an .html inside assets/ is scanned by geocheck (it checks every *.html) but ignored by check.sh's
+        # "build is up to date" diff (that step excludes assets/) -> only the geo step can catch it.
+        # A page with no h1 (and no canonical/OG) is exactly what geocheck rejects.
+        (root / "assets" / "geo-gate-probe.html").write_text("<html><head><title>Probe</title></head><body><p>no h1</p></body></html>", encoding="utf-8")
+        r = subprocess.run(["bash", "scripts/check.sh"], cwd=root, capture_output=True, text=True)
+        self.assertNotEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("geo check:", r.stdout)
+        self.assertIn("실패", r.stdout)
+        self.assertNotIn("GREEN", r.stdout)
+
+    def test_check_sh_passes_geocheck_on_the_real_build(self):
+        root, subprocess = self._site()
+        r = subprocess.run(["bash", "scripts/check.sh"], cwd=root, capture_output=True, text=True)
+        self.assertIn("geo check: 통과", r.stdout, r.stdout + r.stderr)
+        self.assertIn("GREEN", r.stdout, r.stdout + r.stderr)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
 
 if __name__ == "__main__":

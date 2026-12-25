@@ -12,6 +12,7 @@ Static site on GitHub Pages. The generator is `scripts/build_site.py` (Python 3.
 | `content/pages/{en,ko}/{about,privacy,support,terms}.md` | pages (front matter: title, description, updated) |
 | `content/journal/<slug>/{en,ko}.md` | published posts |
 | `content/queue/NN-slug/{en,ko}.md` | queued posts (no `published:` yet) |
+| `geo.json` | GEO values (host, langs, geocheck skips) — `robots.txt` is rendered from it by `ipe_web_kit.geo` |
 | `assets/` | CSS (design tokens are CSS variables), JS, icons, og image |
 | `scripts/` | build, checks, publish, IndexNow |
 | `ops/` | daily 18:00 KST publish job (template only, not installed) |
@@ -23,7 +24,7 @@ English is at the root, Korean under `/ko/`. More languages can be added later b
 
 ```
 python3 scripts/build_site.py          # regenerate the site
-bash scripts/check.sh                  # green gate: sources, tests, build up to date, sitemap
+bash scripts/check.sh                  # green gate: sources, tests, build up to date, GEO check (geocheck), sitemap
 NODE_PATH=<dir with playwright> node tests/ui_check.js [outDir]   # overflow / clipping / console check at 375, 320, 768, 1280 px
 NODE_PATH=<dir with playwright> node scripts/render_png.js        # og-image and icons from assets/og-source.html and favicon.svg
 python3 scripts/publish_post.py --daily                           # move the next queued post into the journal

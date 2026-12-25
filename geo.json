@@ -1,0 +1,8 @@
+{
+  "_note": "GEO configuration for ipe_web_kit.geo (v0.10.0+): builds robots.txt and is read by `python3 -m ipe_web_kit.geocheck <build> --config geo.json` in scripts/check.sh. All AI crawlers are allowed (the site has no gated paths).",
+  "host": "sunmeld.ipe.rest",
+  "langs": ["en", "ko", "ja", "zh-Hant", "es", "pt-BR", "fr", "de", "id", "th", "vi", "tr"],
+  "check": {
+    "skip": ["assets/og-source.html"]
+  }
+}

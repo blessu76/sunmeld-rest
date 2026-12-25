@@ -6,6 +6,7 @@ Sources
   content/pages/<lang>/<page>.md        about / privacy / support / terms (front matter title + description + updated,
                                         Markdown body, placeholders {{OPERATOR}} {{EMAIL}} {{EFFECTIVE}} {{TERMS_EFFECTIVE}})
   privacy.json                          privacy policy configuration for ipe_web_kit.privacy module (comments disabled)
+  geo.json                              GEO values (host, langs, geocheck skips) — robots.txt is rendered from it via ipe_web_kit.geo
   content/journal/<slug>/<lang>.md      PUBLISHED posts (front matter + Markdown). Queue lives in content/queue/ and is never built.
 
 Output (generated — never edit by hand)
@@ -36,10 +37,13 @@ from pathlib import Path
 # Add vendor to path for ipe_web_kit import
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "vendor"))
 from ipe_web_kit import languages, langswitch, redirects
+from ipe_web_kit import geo as geo_module
 try:
     from ipe_web_kit import privacy as privacy_module
 except ImportError:
     privacy_module = None
+
+GEO_CONFIG = "geo.json"  # site-wide GEO values (host, langs, check skips); robots.txt is rendered from it
 
 SITE = "https://sunmeld.ipe.rest"
 ASSET_V = "20261114a"  # keep in sync: bump when assets/sunmeld.css changes
@@ -104,8 +108,6 @@ FORBIDDEN = ("/Users/", "ipe-harness", "ipe-room", "claude.ai/", "AuthKey_", "ap
 # brand / policy rules for every public text: no trademarked game name, no emoji
 BANNED_WORDS = re.compile(r"\bsuika\b|수박\s?게임|watermelon game", re.I)
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
-BOTS = ("GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-Web", "anthropic-ai", "PerplexityBot",
-        "Google-Extended", "Applebot-Extended", "CCBot", "Bytespider", "Amazonbot", "cohere-ai", "Meta-ExternalAgent")
 
 
 
@@ -837,12 +839,12 @@ def build_sitemap(ctx):
     return "\n".join(rows) + "\n"
 
 
-def build_robots():
-    rows = ["# %s" % GEN_MARK, "User-agent: *", "Allow: /", ""]
-    for b in BOTS:
-        rows += ["User-agent: %s" % b, "Allow: /", ""]
-    rows += ["Sitemap: %s/sitemap.xml" % SITE, ""]
-    return "\n".join(rows)
+def build_robots(root):
+    """robots.txt from geo.json via ipe_web_kit.geo — the same renderer scripts/check.sh checks it against."""
+    cfg = geo_module.load(Path(root) / GEO_CONFIG)
+    if cfg.get("host") != SITE.replace("https://", ""):
+        raise ValueError("%s host %r != SITE %r" % (GEO_CONFIG, cfg.get("host"), SITE))
+    return geo_module.render_robots(cfg)
 
 
 def build_llms(ctx):
@@ -962,7 +964,7 @@ def build_all(ctx):
     files.update(redirects.generate(LEGACY_PATHS, SITE, en_root=True, available=lambda new, rest: (new in ctx.langs)))
     files["assets/ipe-lang.js"] = langswitch.JS.read_text(encoding="utf-8")
     files["sitemap.xml"] = build_sitemap(ctx)
-    files["robots.txt"] = build_robots()
+    files["robots.txt"] = build_robots(ctx.root)
     files["llms.txt"] = build_llms(ctx)
     for l in MAIN_LANGS:
         if l in ctx.langs:
