@@ -13,13 +13,13 @@ Sunmeld vẫn đang được phát triển cho iOS và Android. Cách Sunmeld gi
 
 Một trò chơi có thể mất người chơi vì giảng giải mọi thứ ngay màn hình đầu. Sunmeld đi ngược lại: cái cơ bản trước, phần còn lại khi bạn lên tới giải kế tiếp. Một bài hướng dẫn ngắn dẫn bạn qua những điều cơ bản từng bước một.
 
-## Mỗi bước một thứ mới
+## Cái cơ bản trước
 
-Khi có thứ mới đến, nó đến một mình. Một ván giới thiệu một luật duy nhất, cho bạn chơi với nó, rồi mới đi tiếp. Nhờ vậy, thứ bạn vừa học là thứ duy nhất bạn đang nghĩ tới, và không có gì mới tranh giành sự chú ý với nó.
+Giải đầu chỉ giữ những điều cơ bản đó. Đá gió, đá sương giá và đá lỗ chờ đến Giải 2, cùng với một màn kết nhanh hơn. Đến lúc đó, ngắm và hợp nhất đã quen tay, nên có chỗ cho thứ mới.
 
 ## Vì sao cách này dễ hơn
 
-Giải đầu chỉ giữ những điều cơ bản đó. Đá gió, đá sương giá và đá lỗ chờ đến Giải 2, cùng với một màn kết nhanh hơn. Đến lúc đó, ngắm và hợp nhất đã quen tay, nên có chỗ cho thứ mới.
+Khi bạn đã biết cách ngắm và hợp nhất, viên đá mới là phần duy nhất xa lạ trong ván. Bạn thấy được nó thay đổi điều gì, vì phần còn lại hành xử đúng như bạn mong đợi.
 
 ## Vẫn đang được làm
 
@@ -35,9 +35,9 @@ Không. Một bài hướng dẫn ngắn dạy những điều cơ bản, và đ
 
 Hành động cơ bản của một ván: ngắm, thả, hợp nhất. Thứ mới đến sau đó.
 
-### Vì sao không giới thiệu các luật cùng nhau?
+### Vì sao không cho thấy đá đặc biệt ngay từ đầu?
 
-Vì khi đó bạn không thể biết cái nào gây ra cái gì. Tách rời ra thì mỗi luật giữ ý nghĩa riêng của nó.
+Vì cái cơ bản đến trước. Khi ngắm và hợp nhất đã quen, sẽ dễ thấy hơn viên đá mới thay đổi điều gì.
 
 ### Đây đã là chốt chưa?
 

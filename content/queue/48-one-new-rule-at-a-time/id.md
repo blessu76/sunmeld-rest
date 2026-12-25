@@ -13,13 +13,13 @@ Sunmeld masih dalam pengembangan untuk iOS dan Android. Bagaimana Sunmeld memper
 
 Permainan bisa kehilangan pemain karena menjelaskan semuanya di layar pertama. Sunmeld mengambil arah sebaliknya: dasar dulu, dan sisanya begitu kamu mencapai liga berikutnya. Tutorial singkat menuntunmu melewati dasar-dasarnya selangkah demi selangkah.
 
-## Satu hal baru per langkah
+## Dasar dulu
 
-Saat sesuatu yang baru datang, ia datang sendirian. Satu babak memperkenalkan satu aturan, membiarkanmu bermain dengannya, dan baru kemudian melanjut. Dengan begitu, hal yang baru kamu pelajari menjadi satu-satunya yang kamu pikirkan, dan tidak ada yang baru berebut perhatian dengan itu.
+Liga pertama hanya berpegang pada dasar itu. Batu angin, embun beku, dan lubang menunggu sampai Liga 2, bersama akhir yang lebih cepat. Saat itu membidik dan menyatukan sudah akrab, jadi ada ruang untuk sesuatu yang baru.
 
 ## Kenapa lebih mudah begini
 
-Liga pertama hanya berpegang pada dasar itu. Batu angin, embun beku, dan lubang menunggu sampai Liga 2, bersama akhir yang lebih cepat. Saat itu membidik dan menyatukan sudah akrab, jadi ada ruang untuk sesuatu yang baru.
+Kalau kamu sudah tahu cara membidik dan menyatukan, batu baru adalah satu-satunya bagian yang asing di babak itu. Kamu bisa melihat apa yang diubahnya, karena sisanya berperilaku seperti yang kamu duga.
 
 ## Masih dibangun
 
@@ -35,9 +35,9 @@ Tidak. Tutorial singkat mencakup dasarnya, dan batu khusus menunggu sampai Liga 
 
 Tindakan dasar satu babak: membidik, menjatuhkan, menyatukan. Yang baru datang setelah itu.
 
-### Kenapa tidak memperkenalkan aturan bersamaan?
+### Kenapa tidak menampilkan batu khusus sejak awal?
 
-Karena dengan begitu kamu tidak bisa tahu mana yang menyebabkan apa. Jika dipisah, tiap aturan memegang artinya sendiri.
+Karena dasarnya lebih dulu. Kalau membidik dan menyatukan sudah akrab, lebih mudah melihat apa yang diubah batu baru.
 
 ### Apakah ini sudah final?
 

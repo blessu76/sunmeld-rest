@@ -13,13 +13,13 @@ Sunmeld est encore en développement pour iOS et Android. Comment Sunmeld prése
 
 Un jeu peut perdre un joueur en expliquant tout dès le premier écran. Sunmeld fait l'inverse : les bases d'abord, et le reste une fois la ligue suivante atteinte. Un court tutoriel déroule les bases une étape à la fois.
 
-## Une seule nouveauté par étape
+## Les bases d'abord
 
-Quand quelque chose de nouveau arrive, il arrive seul. Une partie présente une seule règle, vous laisse jouer avec elle, et ne passe à la suite qu'après. Ainsi, ce que vous venez d'apprendre est la seule chose à laquelle vous pensez, et rien de nouveau ne lui dispute votre attention.
+La première ligue s'en tient à ces bases. Les pierres de vent, de gel et de trou attendent la ligue 2, avec un final plus rapide. D'ici là, viser et fusionner sont familiers, il y a donc la place pour du nouveau.
 
 ## Pourquoi c'est plus simple ainsi
 
-La première ligue s'en tient à ces bases. Les pierres de vent, de gel et de trou attendent la ligue 2, avec un final plus rapide. D'ici là, viser et fusionner sont familiers, il y a donc la place pour du nouveau.
+Quand vous savez déjà viser et fusionner, une nouvelle pierre est la seule partie inconnue de la manche. Vous voyez ce qu'elle change, parce que le reste se comporte comme prévu.
 
 ## Encore en construction
 
@@ -35,9 +35,9 @@ Non. Un court tutoriel couvre les bases, et les pierres spéciales attendent la 
 
 Le geste de base d'une partie: viser, lâcher, fusionner. Le nouveau vient après.
 
-### Pourquoi ne pas présenter les règles ensemble?
+### Pourquoi ne pas montrer les pierres spéciales dès le début?
 
-Parce qu'alors vous ne pouvez pas dire laquelle a causé quoi. Séparées, chaque règle garde son propre sens.
+Parce que les bases passent d'abord. Une fois viser et fusionner familiers, il est plus facile de voir ce qu'une nouvelle pierre change.
 
 ### Est-ce définitif?
 

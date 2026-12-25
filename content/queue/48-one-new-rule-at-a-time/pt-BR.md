@@ -13,13 +13,13 @@ O Sunmeld ainda está em desenvolvimento para iOS e Android. Como o Sunmeld apre
 
 Um jogo pode perder um jogador por explicar tudo na primeira tela. O Sunmeld faz o contrário: o básico primeiro, e o resto quando você chega à próxima liga. Um tutorial curto percorre o básico um passo de cada vez.
 
-## Uma coisa nova por passo
+## O básico primeiro
 
-Quando algo novo chega, chega sozinho. Uma partida apresenta uma única regra, deixa você brincar com ela e só então segue adiante. Assim, o que você acabou de aprender é a única coisa em que você pensa, e nada novo disputa sua atenção com isso.
+A primeira liga se atém a esse básico. As pedras de vento, geada e buraco esperam até a liga 2, junto com um final mais rápido. Nessa altura, mirar e fundir já são familiares, então há espaço para algo novo.
 
 ## Por que é mais fácil assim
 
-A primeira liga se atém a esse básico. As pedras de vento, geada e buraco esperam até a liga 2, junto com um final mais rápido. Nessa altura, mirar e fundir já são familiares, então há espaço para algo novo.
+Quando você já sabe mirar e fundir, uma pedra nova é a única parte desconhecida da partida. Você consegue ver o que ela muda, porque o resto se comporta como você espera.
 
 ## Ainda em construção
 
@@ -35,9 +35,9 @@ Não. Um tutorial curto cobre o básico, e as pedras especiais esperam até a li
 
 O ato básico de uma partida: mirar, soltar, fundir. O que é novo vem depois.
 
-### Por que não apresentar as regras juntas?
+### Por que não mostrar as pedras especiais desde o começo?
 
-Porque aí você não consegue dizer qual causou o quê. Separadas, cada regra guarda seu próprio sentido.
+Porque o básico vem primeiro. Quando mirar e fundir já são familiares, fica mais fácil ver o que uma pedra nova muda.
 
 ### Isso é definitivo?
 

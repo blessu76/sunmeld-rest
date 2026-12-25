@@ -13,13 +13,13 @@ Sunmeld hâlâ iOS ve Android için geliştiriliyor. Sunmeld kurallarını adım
 
 Bir oyun her şeyi ilk ekranda anlatarak oyuncuyu kaybedebilir. Sunmeld ters yöne gider: önce temeller, gerisi ise bir sonraki lige ulaştığında. Kısa bir eğitim temelleri adım adım gösterir.
 
-## Her adımda bir yeni şey
+## Önce temeller
 
-Yeni bir şey geldiğinde yalnız gelir. Bir el tek bir kural tanıtır, onunla oynamana izin verir ve ancak ondan sonra devam eder. Böylece az önce öğrendiğin şey düşündüğün tek şey olur ve yeni hiçbir şey onunla dikkatin için yarışmaz.
+İlk lig bu temellerle yetinir. Rüzgâr, kırağı ve delik taşları, daha hızlı bir finalle birlikte Lig 2'yi bekler. O zamana kadar nişan almak ve birleştirmek zaten tanıdıktır, yani yeni bir şeye yer vardır.
 
 ## Neden böylesi daha kolay
 
-İlk lig bu temellerle yetinir. Rüzgâr, kırağı ve delik taşları, daha hızlı bir finalle birlikte Lig 2'yi bekler. O zamana kadar nişan almak ve birleştirmek zaten tanıdıktır, yani yeni bir şeye yer vardır.
+Nişan almayı ve birleştirmeyi zaten biliyorsan, yeni bir taş turdaki tek yabancı parçadır. Neyi değiştirdiğini görebilirsin, çünkü geri kalan her şey beklediğin gibi davranır.
 
 ## Hâlâ yapılıyor
 
@@ -35,9 +35,9 @@ Hayır. Kısa bir eğitim temelleri kapsar ve özel taşlar Lig 2'yi bekler.
 
 Bir elin temel hareketini: nişan al, bırak, birleştir. Yeni olan ondan sonra gelir.
 
-### Kurallar neden birlikte tanıtılmıyor?
+### Özel taşlar neden baştan gösterilmiyor?
 
-Çünkü o zaman hangisinin neye yol açtığını söyleyemezsin. Ayrı tutulunca her kural kendi anlamını korur.
+Çünkü önce temeller gelir. Nişan almak ve birleştirmek tanıdık olunca, yeni bir taşın neyi değiştirdiğini görmek kolaylaşır.
 
 ### Bu kesin mi?
 

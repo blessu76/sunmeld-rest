@@ -13,13 +13,13 @@ Sunmeld ist noch für iOS und Android in Entwicklung. So führt Sunmeld seine Re
 
 Ein Spiel kann einen Spieler verlieren, indem es alles auf dem ersten Bildschirm erklärt. Sunmeld geht den anderen Weg: die Grundlagen zuerst, und der Rest, sobald du die nächste Liga erreichst. Ein kurzes Tutorial führt dich Schritt für Schritt durch die Grundlagen.
 
-## Eine Neuheit pro Schritt
+## Die Grundlagen zuerst
 
-Wenn etwas Neues kommt, kommt es allein. Eine Runde führt eine einzige Regel ein, lässt dich damit spielen und geht erst dann weiter. So ist das, was du gerade gelernt hast, das Einzige, woran du denkst, und nichts Neues streitet mit ihm um deine Aufmerksamkeit.
+Die erste Liga hält sich an diese Grundlagen. Wind-, Frost- und Lochsteine warten bis Liga 2, zusammen mit einem schnelleren Finale. Bis dahin sind Zielen und Verschmelzen vertraut, also ist Platz für etwas Neues.
 
 ## Warum es so leichter ist
 
-Die erste Liga hält sich an diese Grundlagen. Wind-, Frost- und Lochsteine warten bis Liga 2, zusammen mit einem schnelleren Finale. Bis dahin sind Zielen und Verschmelzen vertraut, also ist Platz für etwas Neues.
+Wenn du schon zielen und verschmelzen kannst, ist ein neuer Stein das einzige Unbekannte in der Runde. Du siehst, was er ändert, denn der Rest verhält sich wie erwartet.
 
 ## Noch im Bau
 
@@ -35,9 +35,9 @@ Nein. Ein kurzes Tutorial deckt die Grundlagen ab, und besondere Steine warten b
 
 Die Grundhandlung einer Runde: zielen, fallen lassen, verschmelzen. Neues kommt danach.
 
-### Warum Regeln nicht zusammen einführen?
+### Warum die besonderen Steine nicht von Anfang an zeigen?
 
-Weil du dann nicht sagen kannst, welche was verursacht hat. Getrennt behält jede Regel ihre eigene Bedeutung.
+Weil die Grundlagen zuerst kommen. Sind Zielen und Verschmelzen vertraut, sieht man leichter, was ein neuer Stein ändert.
 
 ### Ist das endgültig?
 
