@@ -24,7 +24,7 @@ Die Synchronisierung zwischen deinen Geräten braucht Zeit, die Apple kontrollie
 
 ## Einstellungen und Spitzname
 
-Auch deine Einstellungen — das Design, die Sprache und die ein- oder ausgeschalteten Sounds — werden zwischen deinen Geräten synchronisiert. Für den Spitznamen gilt eine eigene Regel: Änderst du ihn auf zwei Geräten, gewinnt die jüngste Änderung, und ein Gerät ohne Spitznamen löscht nie einen vorhandenen.
+Auch deine Einstellungen — das Design, die Sprache, der Steinstil und das Brettmuster — werden zwischen deinen Geräten synchronisiert. Sound und Vibration stellst du auf jedem Gerät einzeln ein. Für den Spitznamen gilt eine eigene Regel: Änderst du ihn auf zwei Geräten, gewinnt die jüngste Änderung, und ein Gerät ohne Spitznamen löscht nie einen vorhandenen.
 
 ## Warum das wichtig ist
 

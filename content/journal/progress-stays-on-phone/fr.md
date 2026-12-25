@@ -24,7 +24,7 @@ La synchronisation entre tes appareils prend du temps que Apple contrôle, gén�
 
 ## Réglages et pseudo
 
-Tes réglages — le thème, la langue et les sons activés ou désactivés — sont eux aussi synchronisés entre tes appareils. Le pseudo suit sa propre règle : si tu le modifies sur deux appareils, la modification la plus récente l'emporte, et un appareil sans pseudo n'efface jamais celui qui existe déjà.
+Tes réglages — le thème, la langue, le Style des pierres et le Motif du plateau — sont eux aussi synchronisés entre tes appareils. Le son et la vibration se règlent séparément sur chaque appareil. Le pseudo suit sa propre règle : si tu le modifies sur deux appareils, la modification la plus récente l'emporte, et un appareil sans pseudo n'efface jamais celui qui existe déjà.
 
 ## Pourquoi c'est important
 

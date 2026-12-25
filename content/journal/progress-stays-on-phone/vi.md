@@ -24,7 +24,7 @@ Nếu bạn chơi Sunmeld trên thiết bị khác với cùng tài khoản Appl
 
 ## Cài đặt và biệt danh
 
-Cài đặt của bạn — chủ đề, ngôn ngữ và âm thanh bạn bật hoặc tắt — cũng được đồng bộ giữa các thiết bị. Biệt danh theo quy tắc riêng: nếu bạn đổi ở hai thiết bị, thay đổi mới nhất được áp dụng, và thiết bị chưa có biệt danh sẽ không xóa biệt danh đã có.
+Cài đặt của bạn — chủ đề, ngôn ngữ, Kiểu viên đá và Hoa văn bàn chơi — cũng được đồng bộ giữa các thiết bị. Âm thanh và độ rung được đặt riêng trên từng thiết bị. Biệt danh theo quy tắc riêng: nếu bạn đổi ở hai thiết bị, thay đổi mới nhất được áp dụng, và thiết bị chưa có biệt danh sẽ không xóa biệt danh đã có.
 
 ## Tại sao điều này lại quan trọng
 

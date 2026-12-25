@@ -24,7 +24,7 @@ Saat diputar ke samping, layar utama terbagi dua. Di kiri ada gambar besar dan p
 
 ## Lembar dikumpulkan di tengah
 
-Lembar seperti pengaturan, tangga, dan cara bermain tidak memenuhi seluruh layar. Lembar berada di tengah dengan lebar tertentu. Liga dan kustomisasi memakai kolom yang lebih lebar, dan kartu untuk pemain baru lebih sempit lagi. Baris teks yang memanjang tanpa akhir di layar lebar sulit dibaca.
+Lembar seperti setelan, tangga, dan cara bermain tidak memenuhi seluruh layar. Lembar berada di tengah dengan lebar tertentu. Liga dan kustomisasi memakai kolom yang lebih lebar, dan kartu untuk pemain baru lebih sempit lagi. Baris teks yang memanjang tanpa akhir di layar lebar sulit dibaca.
 
 ## Teks sedikit lebih besar
 

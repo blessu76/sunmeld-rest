@@ -24,7 +24,7 @@ Cihazlarınız arasında senkronizasyon, Apple'ın kontrol ettiği bir zaman al�
 
 ## Ayarlar ve takma ad
 
-Ayarlarınız — tema, dil ve açıp kapattığınız sesler — cihazlarınız arasında senkronize edilir. Takma ad kendi kuralını izler: iki cihazda da değiştirirseniz en son değişiklik geçerli olur ve takma adı olmayan bir cihaz, var olan takma adı asla silmez.
+Ayarlarınız — tema, dil, Taş stili ve Tahta deseni — cihazlarınız arasında senkronize edilir. Ses ve titreşim her cihazda ayrı ayrı ayarlanır. Takma ad kendi kuralını izler: iki cihazda da değiştirirseniz en son değişiklik geçerli olur ve takma adı olmayan bir cihaz, var olan takma adı asla silmez.
 
 ## Bunun neden önemli olduğu
 

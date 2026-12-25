@@ -16,7 +16,7 @@ Versi pertama layarnya terasa belum selesai. Fungsinya jalan, tetapi tampak sepe
 
 ## Gelap dan terang, sesuai pilihan
 
-Setelah itu kami menambahkan pilihan tema di pengaturan: ikuti sistem, gelap, atau terang. Tampilan gelap adalah langit malam yang dalam dengan bintang-bintang. Tampilan terang adalah fajar yang lembut dengan warna pastel dan kartu berwarna krem. Kalau kamu memilih "ikuti sistem", game berganti mengikuti ponselmu, bahkan saat sebuah sheet sedang terbuka.
+Setelah itu kami menambahkan pilihan tema di setelan: ikuti sistem, gelap, atau terang. Tampilan gelap adalah langit malam yang dalam dengan bintang-bintang. Tampilan terang adalah fajar yang lembut dengan warna pastel dan kartu berwarna krem. Kalau kamu memilih "ikuti sistem", game berganti mengikuti ponselmu, bahkan saat sebuah sheet sedang terbuka.
 
 ## Toples tetap gelap
 
@@ -24,7 +24,7 @@ Toples adalah satu-satunya hal yang tidak berubah mengikuti tema. Bahkan di tema
 
 ## Hal-hal kecil yang harus kami tangani
 
-Teks pada tombol emas dan merah muda membutuhkan tinta gelap tersendiri agar tetap terbaca. Warna layar peluncuran harus cocok dengan tema sebelum aplikasi bisa membaca pengaturanmu, jadi warnanya hanya mengikuti sistem. Itu batasan dari ponsel, bukan pilihan kami. Kami juga menyimpan tes yang memastikan tema gelap dan terang mendefinisikan kumpulan warna yang persis sama, sehingga salah satunya tidak kekurangan warna yang dimiliki yang lain.
+Teks pada tombol emas dan merah muda membutuhkan tinta gelap tersendiri agar tetap terbaca. Warna layar peluncuran harus cocok dengan tema sebelum aplikasi bisa membaca setelanmu, jadi warnanya hanya mengikuti sistem. Itu batasan dari ponsel, bukan pilihan kami. Kami juga menyimpan tes yang memastikan tema gelap dan terang mendefinisikan kumpulan warna yang persis sama, sehingga salah satunya tidak kekurangan warna yang dimiliki yang lain.
 
 ## Selanjutnya
 
@@ -38,7 +38,7 @@ Batu dengan cahayanya paling jelas terlihat di langit gelap. Papan yang tampak s
 
 ### Pilihan tema apa saja yang ada?
 
-Di pengaturan, Anda bisa memilih ikuti sistem, gelap, atau terang.
+Di setelan, Anda bisa memilih ikuti sistem, gelap, atau terang.
 
 ### Apakah gim ikut berganti dengan tema ponsel saya?
 

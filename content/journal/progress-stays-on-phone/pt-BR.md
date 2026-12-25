@@ -22,9 +22,9 @@ Se você jogar Sunmeld em outro dispositivo com a mesma conta Apple, o progresso
 
 A sincronização entre seus dispositivos leva um tempo que a Apple controla, geralmente alguns segundos a alguns minutos. Você pode precisar esperar um momento ou voltar ao jogo após um pouco para ver o progresso do outro dispositivo.
 
-## Configurações e apelido
+## Ajustes e apelido
 
-Suas configurações — o tema, o idioma e os sons que você ligou ou desligou — também são sincronizadas entre seus dispositivos. O apelido segue uma regra própria: se você o alterar em dois dispositivos, vale a alteração mais recente, e um dispositivo sem apelido nunca apaga um que já exista.
+Seus ajustes — o tema, o idioma, o Estilo das pedras e o Padrão do tabuleiro — também são sincronizados entre seus dispositivos. O som e a vibração são definidos separadamente em cada dispositivo. O apelido segue uma regra própria: se você o alterar em dois dispositivos, vale a alteração mais recente, e um dispositivo sem apelido nunca apaga um que já exista.
 
 ## Por que isso é importante
 

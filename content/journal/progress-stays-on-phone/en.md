@@ -24,7 +24,7 @@ The sync between your devices takes time that Apple controls, usually a few seco
 
 ## Settings and nickname
 
-Your settings — the theme, the language and the sounds you turned on or off — sync across your devices too. Your nickname follows its own rule: if you change it on two devices, the most recent change wins, and a device that has no nickname never erases one that does.
+Your settings — the theme, the language, the stone style and the board pattern — sync across your devices too. Sounds and vibration are set separately on each device. Your nickname follows its own rule: if you change it on two devices, the most recent change wins, and a device that has no nickname never erases one that does.
 
 ## Why this matters
 

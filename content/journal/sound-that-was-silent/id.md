@@ -1,18 +1,18 @@
 ---
 title: Tombol suara yang tidak melakukan apa-apa
-description: Mengapa pengaturan suara Sunmeld sempat diam, dan apa yang kami tambahkan agar bunyi penggabungan bisa terdengar.
+description: Mengapa setelan suara Sunmeld sempat diam, dan apa yang kami tambahkan agar bunyi penggabungan bisa terdengar.
 slug: sound-that-was-silent
 lang: id
 category: devlog
-keywords: Sunmeld, suara, audio, pengaturan, mode senyap, jurnal
+keywords: Sunmeld, suara, audio, setelan, mode senyap, jurnal
 translation_of: en
 published: 2026-11-19T17:45+09:00
 ---
-Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini membahas pengaturan yang ada tetapi tidak bisa berbuat apa-apa.
+Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini membahas setelan yang ada tetapi tidak bisa berbuat apa-apa.
 
 ## Tombolnya ada, suaranya tidak
 
-Layar pengaturan punya tombol suara, dan pilihanmu tersimpan dengan benar. Game memeriksanya setiap kali batu jatuh atau bergabung. Tetapi bagian yang seharusnya memutar suara hanyalah placeholder kosong. Kami sengaja membiarkannya begitu, karena berkas suara dan lisensinya belum diputuskan. Tombolnya sendiri tidak pernah rusak. Yang belum ada adalah suaranya.
+Layar setelan punya tombol suara, dan pilihanmu tersimpan dengan benar. Game memeriksanya setiap kali batu jatuh atau bergabung. Tetapi bagian yang seharusnya memutar suara hanyalah placeholder kosong. Kami sengaja membiarkannya begitu, karena berkas suara dan lisensinya belum diputuskan. Tombolnya sendiri tidak pernah rusak. Yang belum ada adalah suaranya.
 
 ## Membuat suaranya sendiri
 
@@ -34,8 +34,8 @@ Keluaran suaranya berupa placeholder senyap. Berkas suara dan bagian audio aplik
 
 ### Apakah game menghormati tombol senyap di iPhone?
 
-Begitulah pengaturannya. Kami belum memeriksanya di perangkat sungguhan, dan kami akan memberi kabar setelah itu.
+Begitulah setelannya. Kami belum memeriksanya di perangkat sungguhan, dan kami akan memberi kabar setelah itu.
 
 ### Bisakah saya mematikan suaranya?
 
-Bisa. Tombol suara di pengaturan mengendalikan efek. Saat dimatikan, game tidak memutar apa pun.
+Bisa. Tombol suara di setelan mengendalikan efek. Saat dimatikan, game tidak memutar apa pun.

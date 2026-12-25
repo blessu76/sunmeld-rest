@@ -9,11 +9,11 @@ translation_of: en
 copy_review: iris 2026-12-19
 published: 2026-12-25T15:13+09:00
 ---
-In der Testversion von Sunmeld kannst du bei der Frage nach deinem Spitznamen am Ende des Tutorials auf „Später“ tippen. Sobald dir ein Name einfällt, kannst du ihn in den Optionen eintragen. Sunmeld wird für iOS und Android entwickelt.
+In der Testversion von Sunmeld kannst du bei der Frage nach deinem Spitznamen am Ende des Tutorials auf „Später“ tippen. Sobald dir ein Name einfällt, kannst du ihn in den Einstellungen eintragen. Sunmeld wird für iOS und Android entwickelt.
 
 ## Zurück zum Eingabefeld
 
-Beim nächsten Start fragt dich das Spiel kein zweites Mal. Öffne auf dem Startbildschirm „Optionen“ und tippe auf „Spitzname“. Hast du noch keinen gewählt, steht in dieser Zeile „Nicht gesetzt“.
+Beim nächsten Start fragt dich das Spiel kein zweites Mal. Öffne auf dem Startbildschirm „Einstellungen“ und tippe auf „Spitzname“. Hast du noch keinen gewählt, steht in dieser Zeile „Nicht gesetzt“.
 
 ## So sieht der gespeicherte Name aus
 
@@ -27,7 +27,7 @@ Nein. Das Fenster schließt sich und der Spitzname bleibt offen.
 
 ### Wie ändere ich meinen gespeicherten Spitznamen?
 
-Öffne unter „Optionen“ wieder „Spitzname“, bearbeite den Namen und tippe auf „Speichern“.
+Öffne unter „Einstellungen“ wieder „Spitzname“, bearbeite den Namen und tippe auf „Speichern“.
 
 ### Kann ich mehrere Leerzeichen zwischen Wörtern behalten?
 

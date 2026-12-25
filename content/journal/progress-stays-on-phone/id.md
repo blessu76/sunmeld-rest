@@ -22,9 +22,9 @@ Jika kamu bermain Sunmeld di perangkat lain dengan akun Apple yang sama, kemajua
 
 Sinkronisasi antar perangkatmu memerlukan waktu yang dikendalikan Apple, biasanya beberapa detik hingga beberapa menit. Kamu mungkin harus menunggu sebentar atau kembali ke permainan setelah beberapa saat untuk melihat kemajuan perangkat lain.
 
-## Pengaturan dan nama panggilan
+## Setelan dan nama panggilan
 
-Pengaturanmu — tema, bahasa, dan suara yang kamu aktifkan atau matikan — juga disinkronkan antar perangkat. Nama panggilan mengikuti aturannya sendiri: jika kamu mengubahnya di dua perangkat, perubahan terbaru yang berlaku, dan perangkat tanpa nama panggilan tidak akan menghapus yang sudah ada.
+Setelanmu — tema, bahasa, Gaya batu, dan Pola papan — juga disinkronkan antar perangkat. Suara dan getaran diatur terpisah di setiap perangkat. Nama panggilan mengikuti aturannya sendiri: jika kamu mengubahnya di dua perangkat, perubahan terbaru yang berlaku, dan perangkat tanpa nama panggilan tidak akan menghapus yang sudah ada.
 
 ## Mengapa ini penting
 

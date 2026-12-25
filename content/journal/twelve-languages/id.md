@@ -12,7 +12,7 @@ Tampilan layar baru di Sunmeld tersedia dalam 12 bahasa. Begini cara pengerjaann
 
 ## Memilih bahasa
 
-Game mengikuti daftar bahasa di ponselmu dan memakai bahasa pertama yang didukungnya. Jika tidak ada yang cocok, game kembali ke bahasa Inggris. Kamu juga bisa memilih bahasa sendiri di pengaturan.
+Game mengikuti daftar bahasa di ponselmu dan memakai bahasa pertama yang didukungnya. Jika tidak ada yang cocok, game kembali ke bahasa Inggris. Kamu juga bisa memilih bahasa sendiri di setelan.
 
 ## Menerjemahkan
 
@@ -34,7 +34,7 @@ Tampilan layar yang baru tersedia dalam 12 bahasa, dan bahasa Arab salah satunya
 
 ### Bagaimana game memilih bahasa?
 
-Game mengikuti daftar bahasa di ponselmu dan memakai bahasa pertama yang didukung, lalu kembali ke bahasa Inggris. Kamu juga bisa memilih di pengaturan.
+Game mengikuti daftar bahasa di ponselmu dan memakai bahasa pertama yang didukung, lalu kembali ke bahasa Inggris. Kamu juga bisa memilih di setelan.
 
 ### Apakah penutur asli sudah meninjau terjemahannya?
 

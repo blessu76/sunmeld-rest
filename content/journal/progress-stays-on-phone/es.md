@@ -24,7 +24,7 @@ La sincronización entre tus dispositivos toma tiempo que Apple controla, normal
 
 ## Ajustes y apodo
 
-Tus ajustes — el tema, el idioma y los sonidos que activaste o desactivaste — también se sincronizan entre tus dispositivos. El apodo sigue su propia regla: si lo cambias en dos dispositivos, gana el cambio más reciente, y un dispositivo sin apodo nunca borra el que ya existe.
+Tus ajustes — el tema, el idioma, el Estilo de piedra y el Diseño del tablero — también se sincronizan entre tus dispositivos. El sonido y la vibración se ajustan por separado en cada dispositivo. El apodo sigue su propia regla: si lo cambias en dos dispositivos, gana el cambio más reciente, y un dispositivo sin apodo nunca borra el que ya existe.
 
 ## Por qué esto importa
 
