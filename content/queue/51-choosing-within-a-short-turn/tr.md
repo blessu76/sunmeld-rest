@@ -15,7 +15,7 @@ Sunmeld'de bir sıra bir taştır. Taşın nereye düşeceğini seçersin, neye 
 
 ## Tahta neden okunur kalır
 
-Oyun, hızlı bir seçimin yine de bilgiye dayalı bir seçim olması için yapılmıştır. Kesikli kılavuz taşın nereye düşeceğini gösterir, birleşme merdiveni üstünde ne olduğunu söyler ve uyarı teknenin dolmaya yakın olduğunu bildirir. Karar verirken bunların hepsi tahtadadır, yani karanlıkta tahmin etmiyorsun.
+Oyun, hızlı bir seçimin yine de bilgiye dayalı bir seçim olması için yapılmıştır. Kesikli kılavuz taşın muhtemelen nereye düşeceğini gösterir, birleşme merdiveni üstünde ne olduğunu söyler ve uyarı bir taşın çizgiyi geçtiğini bildirir. Karar verirken bunların hepsi tahtadadır, yani karanlıkta tahmin etmiyorsun.
 
 ## Tek bakışta ileriyi okumak
 
@@ -33,7 +33,7 @@ Bir taş. Nereye düşeceğini seçersin, neye değdiğini görürsün ve sıra 
 
 ### Sıranın süresi sınırlı mı?
 
-Tur kendi temposunu tutar, ama tahta hızlı bir seçimin bilgiye dayalı kalması için yapılmıştır. Karanlıkta karar vermeye bırakılmazsın.
+Evet. Bir sıra genellikle 7 saniyedir, ilk oyunlarında biraz daha uzun, finalde ve Rush'ta daha kısa. Süre dolunca taş kendi kendine düşer. Bu sayılar çıkıştan önce değişebilir.
 
 ### Nasıl hızlı seçerim?
 

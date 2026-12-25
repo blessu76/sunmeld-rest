@@ -15,7 +15,7 @@ Un tour dans Sunmeld, c'est une pierre. Vous choisissez où elle tombe, vous voy
 
 ## Pourquoi le plateau reste lisible
 
-Le jeu est fait pour qu'un choix rapide reste un choix éclairé. Le guide en pointillés montre où la pierre va tomber, l'échelle des fusions dit ce qui se trouve au-dessus, et l'avertissement signale quand la cuve est presque pleine. Tout cela est sur le plateau pendant que vous décidez, donc vous ne devinez pas dans le noir.
+Le jeu est fait pour qu'un choix rapide reste un choix éclairé. Le guide en pointillés montre où la pierre va probablement tomber, l'échelle des fusions dit ce qui se trouve au-dessus, et l'avertissement signale quand une pierre dépasse la ligne. Tout cela est sur le plateau pendant que vous décidez, donc vous ne devinez pas dans le noir.
 
 ## Lire devant d'un seul regard
 
@@ -33,7 +33,7 @@ Une pierre. Vous choisissez où elle tombe, vous voyez ce qu'elle touche, et le 
 
 ### Le tour est-il chronométré ?
 
-La manche garde son propre rythme, mais le plateau est fait pour qu'un choix rapide reste éclairé. On ne vous laisse pas décider à l'aveugle.
+Oui. Un tour dure en général 7 secondes, un peu plus lors de vos toutes premières parties et moins dans la finale et dans Rush. Quand le temps est écoulé, la pierre tombe d'elle-même. Ces chiffres peuvent changer avant la sortie.
 
 ### Comment choisir vite ?
 

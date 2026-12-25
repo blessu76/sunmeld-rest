@@ -33,7 +33,7 @@ Uma pedra. Você escolhe onde ela cai, vê no que toca e o turno acaba.
 
 ### O turno tem tempo limite?
 
-A rodada segue o seu próprio ritmo, mas o tabuleiro é feito para que uma escolha rápida continue informada. Você não decide no escuro.
+Sim. Um turno costuma durar 7 segundos, um pouco mais nas suas primeiras partidas e menos no final e no Rush. Quando o tempo acaba, a pedra cai sozinha. Estes números podem mudar antes do lançamento.
 
 ### Como escolho depressa?
 

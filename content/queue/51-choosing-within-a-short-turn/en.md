@@ -15,7 +15,7 @@ A turn in Sunmeld is one drop. You pick where a stone lands, watch what it touch
 
 ## Why the board stays readable
 
-The game is built so a fast choice is still an informed one. The dashed guide shows where the stone is likely to land, the merge ladder tells you what sits above it, and the warning says when the tub is close to full. All of it is on the board while you decide, so you are not guessing in the dark.
+The game is built so a fast choice is still an informed one. The dashed guide shows where the stone is likely to land, the merge ladder tells you what sits above it, and the warning says when a stone is over the line. All of it is on the board while you decide, so you are not guessing in the dark.
 
 ## Reading ahead in one glance
 
@@ -33,7 +33,7 @@ One drop. You choose where a stone lands, watch what it touches, and the turn is
 
 ### Is the turn timed?
 
-The round keeps its own pace, but the board is built so a quick choice is still an informed one. You are not left deciding blind.
+Yes. A turn is usually 7 seconds, a little longer in your very first games and shorter in the finale and in Rush. When time runs out, the stone drops by itself. These numbers may change before release.
 
 ### How do I choose quickly?
 

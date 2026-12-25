@@ -15,7 +15,7 @@ Một lượt trong Sunmeld là một viên đá. Bạn chọn nơi viên đá r
 
 ## Vì sao bàn chơi vẫn đọc được
 
-Trò chơi được làm để một lựa chọn nhanh vẫn là một lựa chọn có thông tin. Đường chỉ dẫn nét đứt cho thấy viên đá sẽ rơi ở đâu, chiếc thang hợp nhất nói cho bạn biết có gì ở trên nó, và lời cảnh báo cho biết khi bồn gần đầy. Tất cả đều ở trên bàn chơi trong lúc bạn quyết định, nên bạn không đoán trong tối.
+Trò chơi được làm để một lựa chọn nhanh vẫn là một lựa chọn có thông tin. Đường chỉ dẫn nét đứt cho thấy viên đá có thể sẽ rơi ở đâu, chiếc thang hợp nhất nói cho bạn biết có gì ở trên nó, và lời cảnh báo cho biết khi có viên đá vượt qua vạch. Tất cả đều ở trên bàn chơi trong lúc bạn quyết định, nên bạn không đoán trong tối.
 
 ## Đọc trước trong một cái nhìn
 
@@ -33,7 +33,7 @@ Một viên đá. Bạn chọn nơi viên đá rơi, xem nó chạm vào gì, v�
 
 ### Lượt có bị tính giờ không?
 
-Ván giữ nhịp riêng của nó, nhưng bàn chơi được làm để một lựa chọn nhanh vẫn có thông tin. Bạn không bị bỏ mặc để quyết trong tối.
+Có. Một lượt thường kéo dài 7 giây, lâu hơn một chút trong những ván đầu tiên và ngắn hơn ở trận cuối và trong Rush. Khi hết thời gian, viên đá tự rơi. Những con số này có thể thay đổi trước khi phát hành.
 
 ### Làm sao để chọn nhanh?
 

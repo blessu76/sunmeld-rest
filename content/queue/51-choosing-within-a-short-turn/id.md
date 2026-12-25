@@ -15,7 +15,7 @@ Satu giliran di Sunmeld adalah satu batu. Kamu memilih di mana batu itu jatuh, m
 
 ## Kenapa papan tetap terbaca
 
-Permainan dibuat supaya pilihan cepat tetap menjadi pilihan yang terinformasi. Panduan garis putus-putus menunjukkan ke mana batu akan jatuh, tangga penggabungan memberitahu apa yang ada di atasnya, dan peringatan menunjukkan kapan tabung hampir penuh. Semua itu ada di papan selagi kamu memutuskan, jadi kamu tidak menebak dalam gelap.
+Permainan dibuat supaya pilihan cepat tetap menjadi pilihan yang terinformasi. Panduan garis putus-putus menunjukkan ke mana batu mungkin akan jatuh, tangga penggabungan memberitahu apa yang ada di atasnya, dan peringatan menunjukkan kapan ada batu melewati garis. Semua itu ada di papan selagi kamu memutuskan, jadi kamu tidak menebak dalam gelap.
 
 ## Membaca ke depan sekali lihat
 
@@ -33,7 +33,7 @@ Satu batu. Kamu memilih di mana batu itu jatuh, melihat apa yang disentuhnya, da
 
 ### Apakah giliran dibatasi waktu?
 
-Babak menjaga temponya sendiri, tetapi papan dibuat supaya pilihan cepat tetap terinformasi. Kamu tidak dibiarkan memutuskan dalam gelap.
+Ya. Satu giliran biasanya 7 detik, sedikit lebih lama di permainan paling awalmu dan lebih singkat di finale dan di Rush. Saat waktu habis, batu jatuh sendiri. Angka-angka ini bisa berubah sebelum rilis.
 
 ### Bagaimana cara memilih dengan cepat?
 
