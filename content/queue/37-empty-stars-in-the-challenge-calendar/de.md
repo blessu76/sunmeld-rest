@@ -12,7 +12,7 @@ In der Testversion von Sunmeld zeigt eine Reihe leerer Sterne, dass du das Tages
 
 ## Den Kalender öffnen
 
-Öffne nach deinem ersten abgeschlossenen Tagesduell auf dem Startbildschirm „Optionen“ und dann „Meine Bilanz“. Tippe unter „Tagesduell“ auf „Kalender“. Mit den Pfeilen blätterst du vom Monat des ersten gespeicherten Duells bis zum aktuellen Monat.
+Öffne nach deinem ersten abgeschlossenen Tagesduell auf dem Startbildschirm „Einstellungen“ und dann „Meine Bilanz“. Tippe unter „Tagesduell“ auf „Kalender“. Mit den Pfeilen blätterst du vom Monat des ersten gespeicherten Duells bis zum aktuellen Monat.
 
 ## Zwei Tage vergleichen
 
