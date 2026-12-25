@@ -5,7 +5,6 @@ slug: from-dust-to-sun-in-order
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 돌, 순서, 먼지, 해, 개발, 저널
-translation_of: en
 ---
 썬멜드는 아직 iOS·Android 개발 중입니다. 이 글은 돌이 오르는 순서, 즉 먼지에서 해까지 한 칸씩 위로 올라가는 순서에 대한 이야기입니다.
 

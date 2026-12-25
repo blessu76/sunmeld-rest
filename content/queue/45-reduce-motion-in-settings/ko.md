@@ -5,7 +5,6 @@ slug: reduce-motion-in-settings
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 설정, 움직임, 접근성, 개발, 저널
-translation_of: en
 ---
 썬멜드는 아직 iOS·Android 개발 중입니다. 썬멜드 설정에 있는 모션 줄이기가 무엇을 바꾸고 어디에 있는지 적었습니다.
 

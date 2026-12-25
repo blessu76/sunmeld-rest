@@ -5,7 +5,6 @@ slug: playing-without-a-connection
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 오프라인, 비행기 모드, 개발, 저널
-translation_of: en
 ---
 썬멜드는 아직 iOS·Android 개발 중입니다. 이 글은 네트워크 없이 돌아가도록 만든 부분, 그중에서도 한 판 자체에 대한 이야기입니다.
 

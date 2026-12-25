@@ -5,7 +5,6 @@ slug: one-new-rule-at-a-time
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 규칙, 배우기, 개발, 저널
-translation_of: en
 ---
 썬멜드는 아직 iOS·Android 개발 중입니다. 썬멜드가 규칙을 소개하는 순서입니다. 기본이 먼저고, 특수 돌은 나중입니다.
 

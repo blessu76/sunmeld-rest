@@ -5,7 +5,6 @@ slug: reading-the-spill-line
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 넘침선, 넘침, 경고, 개발, 저널
-translation_of: en
 ---
 썬멜드는 아직 iOS·Android 개발 중입니다. 이 글은 통 위쪽 가까이에 있는 선, 그리고 그 선이 주는 경고를 읽는 법에 대한 이야기입니다.
 
