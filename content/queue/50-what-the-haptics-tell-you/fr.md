@@ -15,7 +15,7 @@ Le plateau est une image, mais une image vous demande de regarder. La vibration 
 
 ## Chaque moment a son poids
 
-Une seule pierre qui se pose est la plus légère. Une fusion est un peu plus pleine, et une chaîne qui continue grandit encore. L'avertissement que la cuve se remplit est sa propre vibration forte, faite pour se lire à travers la poche. Ici rien n'est un unique bourdonnement plat ; la force fait partie du message.
+Lâcher une pierre est la plus légère. Une fusion est un peu plus pleine, et une chaîne qui continue grandit encore. L'avertissement qu'une pierre dépasse la ligne est une vibration forte, aussi forte qu'une longue chaîne ou une très grande fusion. Ici rien n'est un unique bourdonnement plat ; la force fait partie du message.
 
 ## Pourquoi sentir vaut mieux que répondre
 
@@ -29,11 +29,11 @@ Cela fait partie du travail en cours pour iOS et Android. Quels moments vibrent,
 
 ### Que me disent les vibrations ?
 
-Chacune marque un moment de la manche : une pierre qui se pose, une fusion, une chaîne ou l'avertissement que la cuve se remplit.
+Chacune marque un moment de la manche : lâcher une pierre, une fusion, une chaîne ou l'avertissement qu'une pierre dépasse la ligne.
 
 ### Sont-elles toutes identiques ?
 
-Non. Une chute est la plus légère, une fusion est plus pleine, une chaîne grandit encore et l'avertissement est sa propre vibration plus forte.
+Non. Lâcher une pierre est la plus légère, une fusion est plus pleine, une chaîne grandit encore et l'avertissement est l'une des plus fortes.
 
 ### Pourquoi se servir de la vibration ?
 

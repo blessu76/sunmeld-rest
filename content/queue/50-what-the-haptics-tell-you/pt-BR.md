@@ -15,7 +15,7 @@ O tabuleiro é uma imagem, mas uma imagem pede que você olhe. A vibração acre
 
 ## Cada momento tem o seu peso
 
-Uma única pedra pousando é o toque mais leve. Uma fusão é um pouco mais cheia, e uma corrente que continua cresce de novo. O aviso de que a tina está enchendo é o seu próprio zumbido forte, feito para ser lido através do bolso. Aqui nada é um único rumor achatado; a intensidade faz parte da mensagem.
+Soltar uma pedra é o toque mais leve. Uma fusão é um pouco mais cheia, e uma corrente que continua cresce de novo. O aviso de que uma pedra passou a linha é um zumbido forte, tão forte quanto uma corrente longa ou uma fusão muito grande. Aqui nada é um único rumor achatado; a intensidade faz parte da mensagem.
 
 ## Por que sentir vence responder
 
@@ -29,11 +29,11 @@ Isto faz parte do trabalho em curso para iOS e Android. Quais momentos vibram, e
 
 ### O que as vibrações me dizem?
 
-Cada uma marca um momento da rodada: uma pedra pousando, uma fusão, uma corrente ou o aviso de que a tina está enchendo.
+Cada uma marca um momento da rodada: soltar uma pedra, uma fusão, uma corrente ou o aviso de que uma pedra passou a linha.
 
 ### São todas iguais?
 
-Não. Uma queda é a mais leve, uma fusão é mais cheia, uma corrente cresce de novo e o aviso é o seu próprio zumbido mais forte.
+Não. Soltar uma pedra é o mais leve, uma fusão é mais cheia, uma corrente cresce de novo e o aviso é um dos mais fortes.
 
 ### Por que usar vibração?
 

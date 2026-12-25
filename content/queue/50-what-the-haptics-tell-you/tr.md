@@ -15,7 +15,7 @@ Tahta bir resimdir, ama bir resim sana bakmanı söyler. Titreşim onu okumanın
 
 ## Her anın kendi ağırlığı var
 
-Tek bir taşın inişi en hafif dokunuştur. Bir birleşme biraz daha doludur ve devam eden bir zincir yeniden büyür. Teknenin dolmakta olduğu uyarısı kendi güçlü titreşimidir; cepten okunacak şekilde yapılmıştır. Burada hiçbir şey tek düze bir uğultu değil; şiddet mesajın bir parçası.
+Bir taşı bırakmak en hafif dokunuştur. Bir birleşme biraz daha doludur ve devam eden bir zincir yeniden büyür. Bir taşın çizgiyi geçtiği uyarısı güçlü bir titreşimdir; uzun bir zincir ya da çok büyük bir birleşme kadar güçlü. Burada hiçbir şey tek düze bir uğultu değil; şiddet mesajın bir parçası.
 
 ## Neden hissetmek cevaplamaktan iyidir
 
@@ -29,11 +29,11 @@ Bu, iOS ve Android için süren çalışmanın bir parçası. Hangi anların tit
 
 ### Titreşimler bana ne söyler?
 
-Her biri turdaki bir anı işaretler: bir taşın inişini, bir birleşmeyi, bir zinciri ya da teknenin dolmakta olduğu uyarısını.
+Her biri turdaki bir anı işaretler: bir taşı bırakmak, bir birleşme, bir zincir ya da bir taşın çizgiyi geçtiği uyarı.
 
 ### Hepsi aynı mı?
 
-Hayır. Bir iniş en hafiftir, bir birleşme daha doludur, bir zincir yeniden büyür ve uyarı kendi daha güçlü titreşimidir.
+Hayır. Bir taşı bırakmak en hafiftir, bir birleşme daha doludur, bir zincir yeniden büyür ve uyarı en güçlülerden biridir.
 
 ### Neden titreşim kullanılır?
 

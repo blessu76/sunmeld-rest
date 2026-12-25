@@ -15,7 +15,7 @@ Papan adalah sebuah gambar, tetapi gambar memintamu menoleh. Getaran menambah ca
 
 ## Setiap momen punya bobotnya
 
-Sebuah batu yang mendarat adalah ketukan paling ringan. Sebuah penggabungan sedikit lebih penuh, dan rangkaian yang terus berjalan tumbuh lagi. Peringatan bahwa tabung mulai penuh adalah getarannya sendiri yang kuat, dibuat agar terbaca lewat saku. Di sini tidak ada satu gemuruh rata; kekuatannya adalah bagian dari pesan.
+Melepas batu adalah ketukan paling ringan. Penyatuan sedikit lebih penuh, dan rangkaian yang terus berjalan tumbuh lagi. Peringatan bahwa batu melewati garis adalah getaran kuat, sekuat rangkaian panjang atau penyatuan yang sangat besar. Di sini tidak ada satu gemuruh rata; kekuatannya adalah bagian dari pesan.
 
 ## Kenapa merasa mengalahkan menoleh
 
@@ -29,11 +29,11 @@ Ini bagian dari pekerjaan untuk iOS dan Android yang sedang berjalan. Momen mana
 
 ### Apa yang diberitahukan getaran kepadaku?
 
-Masing-masing menandai satu momen dalam babak: batu yang mendarat, sebuah penggabungan, sebuah rangkaian, atau peringatan bahwa tabung mulai penuh.
+Masing-masing menandai satu momen dalam babak: melepas batu, penyatuan, rangkaian, atau peringatan bahwa batu melewati garis.
 
 ### Apakah semua getaran sama?
 
-Tidak. Jatuh itu paling ringan, penggabungan lebih penuh, rangkaian tumbuh lagi, dan peringatan adalah getarannya sendiri yang lebih kuat.
+Tidak. Melepas batu paling ringan, penyatuan lebih penuh, rangkaian tumbuh lagi, dan peringatan adalah salah satu yang terkuat.
 
 ### Kenapa memakai getaran sama sekali?
 

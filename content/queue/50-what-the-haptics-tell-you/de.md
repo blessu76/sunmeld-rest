@@ -15,7 +15,7 @@ Das Feld ist ein Bild, aber ein Bild bittet dich hinzusehen. Die Vibration fügt
 
 ## Jeder Moment hat sein Gewicht
 
-Ein einzelner Stein, der landet, ist das leichteste Tippen. Eine Fusion ist etwas voller, und eine Kette, die weiterläuft, wächst wieder. Die Warnung, dass der Bottich sich füllt, ist ihr eigenes starkes Summen, gemacht, um durch die Tasche gelesen zu werden. Hier ist nichts ein flaches, gleichförmiges Rumpeln; die Stärke ist Teil der Botschaft.
+Einen Stein loszulassen ist das leichteste Tippen. Eine Fusion ist etwas voller, und eine Kette, die weiterläuft, wächst wieder. Die Warnung, dass ein Stein über die Linie geht, ist ein starkes Summen, so stark wie eine lange Kette oder eine sehr große Fusion. Hier ist nichts ein flaches, gleichförmiges Rumpeln; die Stärke ist Teil der Botschaft.
 
 ## Warum Fühlen besser ist als Antworten
 
@@ -29,11 +29,11 @@ Das ist Teil der laufenden Arbeit für iOS und Android. Welche Momente vibrieren
 
 ### Was sagen mir die Vibrationen?
 
-Jede markiert einen Moment der Runde: einen landenden Stein, eine Fusion, eine Kette oder die Warnung, dass der Bottich sich füllt.
+Jede markiert einen Moment der Runde: einen Stein loslassen, eine Fusion, eine Kette oder die Warnung, dass ein Stein über die Linie geht.
 
 ### Sind alle gleich?
 
-Nein. Ein Landen ist das leichteste, eine Fusion ist voller, eine Kette wächst wieder, und die Warnung ist ihr eigenes stärkeres Summen.
+Nein. Einen Stein loszulassen ist das leichteste, eine Fusion ist voller, eine Kette wächst wieder, und die Warnung ist eine der stärksten.
 
 ### Warum überhaupt Vibration?
 

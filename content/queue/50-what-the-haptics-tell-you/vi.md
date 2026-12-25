@@ -15,7 +15,7 @@ Bàn chơi là một hình ảnh, nhưng hình ảnh đòi bạn phải nhìn. R
 
 ## Mỗi khoảnh khắc có cân nặng riêng
 
-Một viên đá hạ xuống là cái chạm nhẹ nhất. Một lần hợp nhất đầy hơn một chút, và một chuỗi tiếp diễn lại lớn thêm. Lời cảnh báo rằng bồn đang đầy là cái rung mạnh riêng của nó, được làm để đọc được qua túi áo. Ở đây không có gì là một tiếng ầm đều phẳng lì; độ mạnh là một phần của thông điệp.
+Thả một viên đá là cái chạm nhẹ nhất. Một lần hợp nhất đầy hơn một chút, và một chuỗi tiếp diễn lại lớn thêm. Lời cảnh báo rằng một viên đá vượt qua vạch là cái rung mạnh, mạnh ngang một chuỗi dài hay một lần hợp nhất rất lớn. Ở đây không có gì là một tiếng ầm đều phẳng lì; độ mạnh là một phần của thông điệp.
 
 ## Vì sao cảm nhận thắng trả lời
 
@@ -29,11 +29,11 @@ Các lượt trong Sunmeld nhanh và im. Một cái rung để bạn giữ mắt
 
 ### Rung động nói với tôi điều gì?
 
-Mỗi lần đánh dấu một khoảnh khắc trong lượt: một viên đá hạ xuống, một lần hợp nhất, một chuỗi, hay lời cảnh báo rằng bồn đang đầy.
+Mỗi lần đánh dấu một khoảnh khắc trong lượt: thả một viên đá, một lần hợp nhất, một chuỗi, hay lời cảnh báo rằng một viên đá vượt qua vạch.
 
 ### Mọi lần rung đều giống nhau sao?
 
-Không. Một cú rơi là nhẹ nhất, một lần hợp nhất đầy hơn, một chuỗi lớn thêm, và lời cảnh báo là cái rung mạnh riêng của nó.
+Không. Thả một viên đá là nhẹ nhất, một lần hợp nhất đầy hơn, một chuỗi lớn thêm, và lời cảnh báo là một trong những cái mạnh nhất.
 
 ### Dùng rung động để làm gì?
 

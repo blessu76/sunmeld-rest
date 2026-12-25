@@ -15,7 +15,7 @@ The board is a picture, but a picture asks you to look. Haptics add a second way
 
 ## Each moment has its own weight
 
-A single stone touching down is the lightest tap. A merge is a little fuller, and a chain that keeps going grows again. The warning that the tub is filling up is its own strong buzz, meant to be read through a pocket. Nothing here is one flat rumble; the strength is part of the message.
+Letting go of a stone is the lightest tap. A merge is a little fuller, and a chain that keeps going grows again. The warning that a stone is over the line is a strong buzz, as strong as a long chain or a very large merge. Nothing here is one flat rumble; the strength is part of the message.
 
 ## Why feeling beats answering
 
@@ -29,11 +29,11 @@ This is part of the iOS and Android work in progress. Which moments buzz, and ho
 
 ### What do the haptics tell me?
 
-Each one marks a moment in the round: a stone landing, a merge, a chain, or the warning that the tub is filling up.
+Each one marks a moment in the round: letting go of a stone, a merge, a chain, or the warning that a stone is over the line.
 
 ### Is every buzz the same?
 
-No. A drop is the lightest, a merge is fuller, a chain grows again, and the warning is its own stronger buzz.
+No. Letting go of a stone is the lightest, a merge is fuller, a chain grows again, and the warning is one of the strongest.
 
 ### Why use vibration at all?
 
