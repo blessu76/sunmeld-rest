@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Reto diario, Mis récords, Calendario
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 En la versión de prueba de Sunmeld, una fila de estrellas vacías indica que terminaste el reto de ese día sin ganar estrellas. El día cuenta para tu racha. Sunmeld está en desarrollo para iOS y Android.
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, サンメルド, 今日のチャレンジ, マイ記録, カレンダー
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 サンメルドのテスト版では、カレンダーに白抜きの星だけが並んでいる日は、星を獲得できなくても最後までチャレンジを遊んだ日です。連続日数にも数えられます。サンメルドはiOSとAndroid向けに開発中です。
 

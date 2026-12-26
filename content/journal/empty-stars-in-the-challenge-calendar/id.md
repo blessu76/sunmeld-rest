@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Tantangan harian, Rekorku, Kalender
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 Di versi uji coba Sunmeld, deretan bintang kosong berarti kamu menuntaskan tantangan hari itu tanpa meraih bintang. Hari itu tetap dihitung dalam rentetan hari bermainmu. Sunmeld sedang dikembangkan untuk iOS dan Android.
 

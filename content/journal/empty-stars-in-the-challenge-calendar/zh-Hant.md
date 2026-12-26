@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, 每日挑戰, 我的紀錄, 月曆
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 在 Sunmeld 測試版中，月曆上的一排空心星星表示你玩完了當天的挑戰，只是沒拿到星星。這天仍會計入連續天數。團隊目前正在開發 iOS 和 Android 版本。
 

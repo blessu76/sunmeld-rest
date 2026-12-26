@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Thử thách hằng ngày, Thành tích của tôi, Lịch
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 Trong bản thử nghiệm của Sunmeld, một hàng sao rỗng cho biết bạn đã hoàn thành thử thách hôm đó nhưng không giành được sao nào. Ngày ấy vẫn được tính vào chuỗi ngày chơi liên tiếp. Sunmeld đang được phát triển cho iOS và Android.
 

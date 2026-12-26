@@ -29,6 +29,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (English)
 
+- [Why empty stars still count toward your streak](https://sunmeld.ipe.rest/journal/empty-stars-in-the-challenge-calendar/) — 2026-12-26 — See how Sunmeld’s Daily challenge calendar distinguishes a day you finished without earning a star from a day with no recorded finish.
 - [Choosing a nickname after tapping “Later”](https://sunmeld.ipe.rest/journal/choosing-a-nickname-after-later/) — 2026-12-25 — Where to set your Sunmeld nickname if you skipped the prompt, and how to check the spelling and spacing once you save.
 - [Change the sound while a round is paused](https://sunmeld.ipe.rest/journal/open-settings-from-pause/) — 2026-12-24 — Open Settings from the Sunmeld pause menu, change the sound and return to the same round.
 - [Review one choice after the round](https://sunmeld.ipe.rest/journal/review-one-choice-after-a-round/) — 2026-12-11 — Review one choice after the round: a practical Sunmeld note about look back at a placement and what followed.
@@ -71,6 +72,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (한국어)
 
+- [오늘의 도전에서 빈 별만 있는 날도 연속 일수에 포함될까요?](https://sunmeld.ipe.rest/ko/journal/empty-stars-in-the-challenge-calendar/) — 2026-12-26 — 썬멜드 도전 달력에서 빈 별이 줄지어 있는 날과 날짜만 적힌 날이 어떻게 다른지 알아봐요.
 - [「나중에」를 눌렀다면 별명은 어디서 정하나요?](https://sunmeld.ipe.rest/ko/journal/choosing-a-nickname-after-later/) — 2026-12-25 — 썬멜드에서 처음에 건너뛴 별명 입력창을 다시 열고 저장한 이름의 띄어쓰기를 확인해 봐요.
 - [판을 멈춘 채 소리 설정 바꾸기](https://sunmeld.ipe.rest/ko/journal/open-settings-from-pause/) — 2026-12-24 — 썬멜드 일시정지 메뉴에서 소리를 바꾸고 같은 판을 이어서 해요.
 - [한 판이 끝난 뒤 한 수를 돌아봐요](https://sunmeld.ipe.rest/ko/journal/review-one-choice-after-a-round/) — 2026-12-11 — 썬멜드에서 돌을 놓은 자리와 그다음에 이어진 일을 살펴보는 것에 관한 짧은 플레이 팁이에요.

@@ -6,6 +6,7 @@ lang: ko
 category: devlog
 keywords: Sunmeld, 썬멜드, 오늘의 도전, 내 기록, 달력 보기
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 썬멜드 테스트 빌드에서 도전 달력에 빈 별만 줄지어 있다면 별을 얻지 못했어도 그날 도전을 끝까지 마쳤다는 뜻이에요. 이날도 연속 일수에 포함돼요. 썬멜드는 iOS와 Android용으로 개발 중이에요.
 

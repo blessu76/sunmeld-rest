@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Sunmeld, Daily challenge, My records, Calendar
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 In the Sunmeld test build, a row of empty stars means you finished that day’s challenge without earning a star. The day still counts toward your streak. Sunmeld is in development for iOS and Android.
 

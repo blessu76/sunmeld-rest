@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Günlük meydan okuma, Rekorlarım, Takvim
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 Sunmeld’in test sürümünde bir sıra boş yıldız, o günkü meydan okumayı yıldız kazanmadan tamamladığın anlamına gelir. O gün de serine sayılır. Sunmeld, iOS ve Android için geliştiriliyor.
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Tagesduell, Meine Bilanz, Kalender
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 In der Testversion von Sunmeld zeigt eine Reihe leerer Sterne, dass du das Tagesduell an diesem Tag ohne Stern zu Ende gespielt hast. Der Tag zählt für deine Serie. Sunmeld wird für iOS und Android entwickelt.
 

@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Desafio diário, Meus recordes, Calendário
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 Na versão de teste do Sunmeld, uma fileira de estrelas vazias indica que você terminou o desafio daquele dia sem ganhar estrelas. O dia conta para a sua sequência. O Sunmeld está em desenvolvimento para iOS e Android.
 

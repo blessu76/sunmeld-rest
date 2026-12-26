@@ -7,6 +7,7 @@ category: devlog
 keywords: Sunmeld, Défi du jour, Mes records, Calendrier
 translation_of: en
 copy_review: iris 2026-12-19
+published: 2026-12-26T17:33+09:00
 ---
 Dans la version de test de Sunmeld, une rangée d’étoiles vides indique que vous avez terminé le défi du jour sans gagner d’étoile. Cette journée compte dans votre série de jours consécutifs. Sunmeld est en développement pour iOS et Android.
 
