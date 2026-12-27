@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, som, vibração, ajustes, diário
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 A versão de teste do Sunmeld tem dois botões nos Ajustes: um para o som e outro para a vibração. Os dois ficam no aparelho onde você os define. O jogo ainda está em desenvolvimento para iOS e Android.
 

@@ -5,6 +5,7 @@ slug: two-switches-for-sound
 lang: en
 category: devlog
 keywords: Sunmeld, sound, vibration, haptics, settings
+published: 2026-12-27T16:08+09:00
 ---
 The Sunmeld test build has two switches in Settings: one for sound and one for vibration. Both stay on the device where you set them. The game is still in development for iOS and Android.
 

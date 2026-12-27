@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, suara, getaran, pengaturan, jurnal
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 Versi uji Sunmeld punya dua tombol di Setelan: satu untuk suara, satu untuk getaran. Keduanya tetap di perangkat tempat kamu mengaturnya. Game ini masih dalam pengembangan untuk iOS dan Android.
 

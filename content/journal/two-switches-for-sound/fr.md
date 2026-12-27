@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, son, vibrations, réglages, journal
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 La version d'essai de Sunmeld a deux réglages dans les Réglages : un pour le son, un pour les vibrations. Les deux restent sur l'appareil où vous les avez réglés. Le jeu est encore en développement pour iOS et Android.
 

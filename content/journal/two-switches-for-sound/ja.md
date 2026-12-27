@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, 効果音, ふるえ, 設定
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 サンメルドのテストビルドには設定にスイッチが2つあります。1つは効果音、もう1つはふるえです。どちらも設定した端末にだけ残ります。ゲームはまだ iOS と Android 向けに開発中です。
 

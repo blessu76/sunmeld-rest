@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 音效, 震動, 設定, 日誌
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 Sunmeld 測試版在設定裡有兩個開關：一個是音效，一個是震動。兩個都只留在你設定的那台裝置上。遊戲仍在 iOS 與 Android 開發中。
 

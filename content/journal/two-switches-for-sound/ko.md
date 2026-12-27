@@ -5,6 +5,7 @@ slug: two-switches-for-sound
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 소리, 진동, 설정
+published: 2026-12-27T16:08+09:00
 ---
 썬멜드 테스트 빌드의 설정에는 스위치가 두 개 있어요. 하나는 소리, 하나는 진동이에요. 둘 다 설정한 기기에만 남아요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

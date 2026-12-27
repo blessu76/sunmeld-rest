@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, ses, titreşim, ayarlar, günlük
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 Sunmeld'in test sürümünde Ayarlar'da iki anahtar var: biri ses, biri titreşim. İkisi de ayarladığın cihazda kalır. Oyun hâlâ iOS ve Android için geliştiriliyor.
 

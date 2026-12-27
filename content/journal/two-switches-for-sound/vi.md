@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, âm thanh, rung, cài đặt, nhật ký
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 Bản thử nghiệm của Sunmeld có hai công tắc trong phần Cài đặt: một cho âm thanh, một cho rung. Cả hai chỉ ở lại trên thiết bị bạn đặt. Trò chơi vẫn đang được phát triển cho iOS và Android.
 

@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Ton, Vibration, Einstellungen, Journal
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 Die Testversion von Sunmeld hat zwei Schalter in den Einstellungen: einen für den Ton und einen für die Vibration. Beide bleiben auf dem Gerät, auf dem du sie gesetzt hast. Das Spiel ist noch für iOS und Android in Entwicklung.
 

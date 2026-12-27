@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, sonido, vibración, ajustes, diario
 translation_of: en
+published: 2026-12-27T16:08+09:00
 ---
 La versión de prueba de Sunmeld tiene dos interruptores en Ajustes: uno para el sonido y otro para la vibración. Los dos se quedan en el dispositivo donde los configuras. El juego sigue en desarrollo para iOS y Android.
 
