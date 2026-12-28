@@ -6,6 +6,7 @@ lang: th
 category: devlog
 keywords: Sunmeld, ลีก, ซื้อ, ปลดล็อก, บันทึก
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 ลีก 2 อยู่ในเวอร์ชันทดลองของ Sunmeld และเปิดในแบบของตัวเอง เกมยังอยู่ระหว่างพัฒนาสำหรับ iOS และ Android
 

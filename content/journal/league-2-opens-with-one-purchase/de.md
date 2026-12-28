@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Liga, Kauf, Freischaltung, Journal
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 Liga 2 gehört zur Testversion von Sunmeld und öffnet sich auf ihre eigene Weise. Das Spiel ist noch für iOS und Android in Entwicklung.
 

@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, liga, compra, desbloqueo, diario
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 La Liga 2 forma parte de la versión de prueba de Sunmeld y se abre a su manera. El juego sigue en desarrollo para iOS y Android.
 

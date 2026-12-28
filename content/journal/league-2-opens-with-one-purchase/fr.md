@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, ligue, achat, déblocage, journal
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 La Ligue 2 fait partie de la version d'essai de Sunmeld et s'ouvre à sa manière. Le jeu est encore en développement pour iOS et Android.
 

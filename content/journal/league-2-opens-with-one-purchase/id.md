@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, liga, pembelian, buka, jurnal
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 Liga 2 ada di versi uji Sunmeld dan terbuka dengan caranya sendiri. Game ini masih dalam pengembangan untuk iOS dan Android.
 

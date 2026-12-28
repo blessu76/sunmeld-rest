@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 聯賽, 購買, 解鎖, 日誌
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 聯賽 2 已放進 Sunmeld 測試版，並用它自己的方式開啟。遊戲仍在 iOS 與 Android 開發中。
 

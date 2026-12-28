@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, リーグ, 購入, 解放
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 リーグ2はサンメルドのテストビルドにあり、それなりの仕方で開きます。ゲームはまだ iOS と Android 向けに開発中です。
 

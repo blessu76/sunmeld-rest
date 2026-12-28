@@ -5,6 +5,7 @@ slug: league-2-opens-with-one-purchase
 lang: en
 category: devlog
 keywords: Sunmeld, league, purchase, unlock, journal
+published: 2026-12-28T14:13+09:00
 ---
 League 2 is part of the Sunmeld test build, and it opens in its own way. The game is still in development for iOS and Android.
 

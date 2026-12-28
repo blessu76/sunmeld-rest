@@ -5,6 +5,7 @@ slug: league-2-opens-with-one-purchase
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 리그, 결제, 해금, 저널
+published: 2026-12-28T14:13+09:00
 ---
 리그 2는 썬멜드 테스트 빌드에 있고, 나름의 방식으로 열려요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

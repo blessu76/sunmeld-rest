@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, lig, satın alma, açılış, günlük
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 Lig 2, Sunmeld'in test sürümünde ve kendi tarzında açılır. Oyun hâlâ iOS ve Android için geliştiriliyor.
 

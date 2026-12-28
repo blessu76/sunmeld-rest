@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, giải đấu, mua, mở khoá, nhật ký
 translation_of: en
+published: 2026-12-28T14:13+09:00
 ---
 Giải 2 có trong bản thử nghiệm của Sunmeld và mở theo cách riêng của nó. Trò chơi vẫn đang được phát triển cho iOS và Android.
 
