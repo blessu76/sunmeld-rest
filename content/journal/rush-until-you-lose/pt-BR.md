@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, Corrida, rodadas, sobrevivência, diário
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 O Corrida é um modo da versão de teste do Sunmeld, por enquanto atrás de uma flag de recurso. O jogo ainda está em desenvolvimento para iOS e Android.
 

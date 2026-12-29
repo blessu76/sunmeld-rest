@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 衝刺, 連續挑戰, 短局, 日誌
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 衝刺是 Sunmeld 測試版裡的一個模式，目前放在功能旗標後面。遊戲仍在 iOS 與 Android 開發中。
 

@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, ラッシュ, 連続挑戦, ジャーナル
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 ラッシュはサンメルドのテストビルドにあるモードで、今は機能フラグの後ろにあります。ゲームはまだ iOS と Android 向けに開発中です。
 

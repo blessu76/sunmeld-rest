@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, Serbuan, ronde, bertahan, jurnal
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 Serbuan adalah mode di versi uji Sunmeld, untuk sekarang berada di balik penanda fitur. Game ini masih dalam pengembangan untuk iOS dan Android.
 

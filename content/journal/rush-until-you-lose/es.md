@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, Embestida, rondas, supervivencia, diario
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 Embestida es un modo de la versión de prueba de Sunmeld, por ahora detrás de una bandera de función. El juego sigue en desarrollo para iOS y Android.
 

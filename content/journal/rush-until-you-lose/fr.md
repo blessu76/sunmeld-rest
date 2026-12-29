@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, Ruée, manches, survie, journal
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 La Ruée est un mode de la version d'essai de Sunmeld, encore derrière un drapeau de fonction. Le jeu est encore en développement pour iOS et Android.
 

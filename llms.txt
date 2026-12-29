@@ -29,6 +29,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (English)
 
+- [Rush: short rounds until you lose one](https://sunmeld.ipe.rest/journal/rush-until-you-lose/) — 2026-12-29 — How Rush in Sunmeld chains short rounds against one rival after another, and ends the run when you lose.
 - [League 2 opens with one purchase](https://sunmeld.ipe.rest/journal/league-2-opens-with-one-purchase/) — 2026-12-28 — League 2 in Sunmeld unlocks with a single purchase and does not wait for you to finish League 1.
 - [Two switches for sound and vibration](https://sunmeld.ipe.rest/journal/two-switches-for-sound/) — 2026-12-27 — Sunmeld keeps sound and vibration in Settings, and each switch stays on the device you set it on.
 - [Why empty stars still count toward your streak](https://sunmeld.ipe.rest/journal/empty-stars-in-the-challenge-calendar/) — 2026-12-26 — See how Sunmeld’s Daily challenge calendar distinguishes a day you finished without earning a star from a day with no recorded finish.
@@ -74,6 +75,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (한국어)
 
+- [러시: 한 판씩 이어 가다 지면 끝나요](https://sunmeld.ipe.rest/ko/journal/rush-until-you-lose/) — 2026-12-29 — 썬멜드의 러시가 짧은 판을 상대에서 상대로 이어 붙이고, 한 판을 지면 그 도전이 끝나는 방식을 소개해요.
 - [리그 2는 한 번 결제로 열려요](https://sunmeld.ipe.rest/ko/journal/league-2-opens-with-one-purchase/) — 2026-12-28 — 썬멜드의 리그 2는 한 번의 결제로 열리고, 리그 1을 다 깨기를 기다리지 않아요.
 - [소리와 진동, 스위치 두 개](https://sunmeld.ipe.rest/ko/journal/two-switches-for-sound/) — 2026-12-27 — 썬멜드는 소리와 진동을 설정에 두고, 각 스위치는 설정한 기기에만 남아요.
 - [오늘의 도전에서 빈 별만 있는 날도 연속 일수에 포함될까요?](https://sunmeld.ipe.rest/ko/journal/empty-stars-in-the-challenge-calendar/) — 2026-12-26 — 썬멜드 도전 달력에서 빈 별이 줄지어 있는 날과 날짜만 적힌 날이 어떻게 다른지 알아봐요.

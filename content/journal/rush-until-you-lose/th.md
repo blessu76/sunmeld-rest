@@ -6,6 +6,7 @@ lang: th
 category: devlog
 keywords: Sunmeld, รัช, รอบสั้น, เอาตัวรอด, บันทึก
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 รัชเป็นโหมดในเวอร์ชันทดลองของ Sunmeld ตอนนี้อยู่หลังธงฟีเจอร์ เกมยังอยู่ระหว่างพัฒนาสำหรับ iOS และ Android
 

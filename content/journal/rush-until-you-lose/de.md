@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Ansturm, Runden, Überleben, Journal
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 Ansturm ist ein Modus in der Testversion von Sunmeld, vorerst hinter einem Funktionsschalter. Das Spiel ist noch für iOS und Android in Entwicklung.
 

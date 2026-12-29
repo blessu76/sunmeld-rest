@@ -5,6 +5,7 @@ slug: rush-until-you-lose
 lang: en
 category: devlog
 keywords: Sunmeld, rush, rounds, survival, journal
+published: 2026-12-29T12:04+09:00
 ---
 Rush is a mode in the Sunmeld test build, sitting behind a feature flag for now. The game is still in development for iOS and Android.
 

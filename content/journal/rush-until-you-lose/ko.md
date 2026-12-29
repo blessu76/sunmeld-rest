@@ -5,6 +5,7 @@ slug: rush-until-you-lose
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 러시, 연속 도전, 저널
+published: 2026-12-29T12:04+09:00
 ---
 러시는 썬멜드 테스트 빌드에 있는 모드이고, 지금은 기능 플래그 뒤에 있어요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

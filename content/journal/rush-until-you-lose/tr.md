@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, Koşu, turlar, hayatta kalma, günlük
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 Koşu, Sunmeld'in test sürümünde bir moddur ve şimdilik bir özellik bayrağının arkasında. Oyun hâlâ iOS ve Android için geliştiriliyor.
 

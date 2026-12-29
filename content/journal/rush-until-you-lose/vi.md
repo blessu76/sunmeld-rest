@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, Rush, ván ngắn, sinh tồn, nhật ký
 translation_of: en
+published: 2026-12-29T12:04+09:00
 ---
 Rush là một chế độ trong bản thử nghiệm của Sunmeld, hiện nằm sau một cờ tính năng. Trò chơi vẫn đang được phát triển cho iOS và Android.
 
