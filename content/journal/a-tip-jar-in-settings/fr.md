@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, pourboires, soutien, réglages, achat
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 La version d'essai de Sunmeld a un pot à pourboires, et il se trouve dans les Réglages. Le jeu est encore en développement pour iOS et Android.
 

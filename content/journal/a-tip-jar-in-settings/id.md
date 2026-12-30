@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, tip, dukungan, pengaturan, pembelian
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 Versi uji Sunmeld punya toples tip, dan letaknya di Setelan. Game ini masih dalam pengembangan untuk iOS dan Android.
 

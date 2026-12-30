@@ -6,6 +6,7 @@ lang: th
 category: devlog
 keywords: Sunmeld, ทิป, สนับสนุน, ตั้งค่า, ซื้อ
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 เวอร์ชันทดลองของ Sunmeld มีกระปุกทิป และอยู่ในหน้าตั้งค่า เกมยังอยู่ระหว่างพัฒนาสำหรับ iOS และ Android
 

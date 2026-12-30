@@ -5,6 +5,7 @@ slug: a-tip-jar-in-settings
 lang: en
 category: devlog
 keywords: Sunmeld, tips, support, purchase, settings
+published: 2026-12-30T17:54+09:00
 ---
 The Sunmeld test build has a tip jar, and it lives in Settings. The game is still in development for iOS and Android.
 

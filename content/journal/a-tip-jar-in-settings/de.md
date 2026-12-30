@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Trinkgeld, Unterstützung, Einstellungen, Kauf
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 Die Testversion von Sunmeld hat ein Trinkgeldglas, und es liegt in den Einstellungen. Das Spiel ist noch für iOS und Android in Entwicklung.
 

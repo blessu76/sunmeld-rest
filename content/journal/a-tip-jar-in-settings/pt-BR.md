@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, gorjetas, apoio, ajustes, compra
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 A versão de teste do Sunmeld tem um pote de gorjetas, e ele fica nos Ajustes. O jogo ainda está em desenvolvimento para iOS e Android.
 

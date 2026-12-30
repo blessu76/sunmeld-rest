@@ -5,6 +5,7 @@ slug: a-tip-jar-in-settings
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 팁, 후원, 설정, 결제
+published: 2026-12-30T17:54+09:00
 ---
 썬멜드 테스트 빌드에는 팁 항아리가 있고, 설정 안에 있어요. 게임은 아직 iOS와 Android용으로 개발 중이에요.
 

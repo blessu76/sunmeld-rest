@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 小費, 支持, 設定, 購買
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 Sunmeld 測試版裡有個小費罐，就放在設定中。遊戲仍在 iOS 與 Android 開發中。
 

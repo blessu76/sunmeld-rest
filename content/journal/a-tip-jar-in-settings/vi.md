@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, tip, ủng hộ, cài đặt, mua
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 Bản thử nghiệm của Sunmeld có một hũ tip, và nó nằm trong phần Cài đặt. Trò chơi vẫn đang được phát triển cho iOS và Android.
 

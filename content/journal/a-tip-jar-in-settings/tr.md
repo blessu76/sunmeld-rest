@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, bahşiş, destek, ayarlar, satın alma
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 Sunmeld'in test sürümünde bir bahşiş kavanozu var ve Ayarlar'da duruyor. Oyun hâlâ iOS ve Android için geliştiriliyor.
 

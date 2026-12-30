@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, propinas, apoyo, ajustes, compra
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 La versión de prueba de Sunmeld tiene un bote de propinas, y vive en Ajustes. El juego sigue en desarrollo para iOS y Android.
 

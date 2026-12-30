@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, チップ, 支援, 設定, 購入
 translation_of: en
+published: 2026-12-30T17:54+09:00
 ---
 サンメルドのテストビルドにはチップの壺があり、設定の中にあります。ゲームはまだ iOS と Android 向けに開発中です。
 
