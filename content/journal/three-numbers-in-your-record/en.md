@@ -5,6 +5,7 @@ slug: three-numbers-in-your-record
 lang: en
 category: devlog
 keywords: Sunmeld, record, score, streak, journal
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld is still in development for iOS and Android. This note is about the three numbers the record sheet shows, and why there are three and not ten.
 

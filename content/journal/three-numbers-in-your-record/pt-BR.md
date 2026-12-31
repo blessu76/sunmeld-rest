@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, registro, pontuação, sequência, diário
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 O Sunmeld ainda está em desenvolvimento para iOS e Android. Esta nota é sobre os três números que a folha de registro mostra e por que são três, e não dez.
 

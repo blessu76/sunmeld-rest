@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, rekor, skor, rentetan, jurnal
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini membahas tiga angka yang ditampilkan lembar rekor dan kenapa hanya tiga, bukan sepuluh.
 

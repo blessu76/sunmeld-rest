@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, kayıt, puan, seri, günlük
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld hâlâ iOS ve Android için geliştiriliyor. Bu notta kayıt sayfasının gösterdiği üç sayı ve neden on değil de üç oldukları anlatılıyor.
 

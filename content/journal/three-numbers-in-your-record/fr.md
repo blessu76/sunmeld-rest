@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, registre, score, série, journal
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld est encore en développement pour iOS et Android. Cette note porte sur les trois nombres que montre la fiche de registre, et sur la raison pour laquelle ils sont trois et non dix.
 

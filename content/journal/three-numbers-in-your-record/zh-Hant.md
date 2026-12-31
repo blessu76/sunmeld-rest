@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 紀錄, 分數, 連勝, 日誌
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld 仍在 iOS 與 Android 開發中。這篇講的是紀錄畫面顯示的三個數字，以及為什麼是三個而不是十個。
 

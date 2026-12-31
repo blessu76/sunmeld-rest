@@ -5,6 +5,7 @@ slug: three-numbers-in-your-record
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 기록, 점수, 연승, 저널
+published: 2026-12-31T14:14+09:00
 ---
 썬멜드는 아직 iOS와 Android용으로 개발 중이에요. 이 글은 기록 화면이 보여 주는 세 숫자와, 왜 열 가지가 아니라 세 가지인지에 대한 이야기예요.
 

@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, registro, puntuación, racha, diario
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld sigue en desarrollo para iOS y Android. Esta nota trata de los tres números que muestra la hoja de registro y de por qué son tres y no diez.
 

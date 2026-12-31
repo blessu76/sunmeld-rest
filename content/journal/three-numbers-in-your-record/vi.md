@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, thành tích, điểm số, chuỗi thắng, nhật ký
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld vẫn đang được phát triển cho iOS và Android. Bài này nói về ba con số mà bảng thành tích hiển thị, và vì sao là ba chứ không phải mười.
 

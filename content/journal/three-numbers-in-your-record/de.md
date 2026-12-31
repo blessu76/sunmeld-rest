@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Rekord, Punktzahl, Serie, Journal
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 Sunmeld ist noch für iOS und Android in Entwicklung. In dieser Notiz geht es um die drei Zahlen auf dem Rekordblatt und darum, warum es drei sind und nicht zehn.
 

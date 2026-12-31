@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, 記録, 点数, 連勝, ジャーナル
 translation_of: en
+published: 2026-12-31T14:14+09:00
 ---
 サンメルドはまだ iOS と Android 向けに開発中です。この記事は記録画面が示す3つの数字と、なぜ10ではなく3つなのかについてです。
 
