@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, kayıt, antrenman, lig, günlük
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld hâlâ iOS ve Android için geliştiriliyor. Bu not, kaydının nerede hareket edebileceği ve neden yalnızca antrenman maçlarında olduğuyla ilgili.
 

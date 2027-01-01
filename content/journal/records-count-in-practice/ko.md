@@ -5,6 +5,7 @@ slug: records-count-in-practice
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 기록, 연습, 리그, 저널
+published: 2027-01-01T16:55+09:00
 ---
 썬멜드는 아직 iOS·Android 개발 중입니다. 이 글은 기록이 어디에서 움직일 수 있는지, 그리고 왜 연습 판에서만인지에 대한 이야기입니다.
 

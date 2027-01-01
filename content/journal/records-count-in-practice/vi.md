@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, thành tích, luyện tập, giải đấu, nhật ký
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld vẫn đang được phát triển cho iOS và Android. Bài này nói về nơi thành tích của bạn được phép thay đổi, và vì sao chỉ ở các trận luyện tập.
 

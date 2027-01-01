@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, 記録, 練習, リーグ, ジャーナル
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 サンメルドはまだ iOS と Android 向けに開発中です。この記事は、記録がどこで動けるのか、そしてなぜ練習試合だけなのかについてです。
 

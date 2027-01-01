@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, registre, entraînement, ligue, journal
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld est encore en développement pour iOS et Android. Cette note porte sur l'endroit où ton registre peut bouger, et sur la raison pour laquelle c'est uniquement en partie d'entraînement.
 

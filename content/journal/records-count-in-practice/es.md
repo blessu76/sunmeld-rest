@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, registro, práctica, liga, diario
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld sigue en desarrollo para iOS y Android. Esta nota trata de dónde puede moverse tu registro y de por qué solo en las partidas de práctica.
 

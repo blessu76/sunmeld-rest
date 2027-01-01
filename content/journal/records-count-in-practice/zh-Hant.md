@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 紀錄, 練習, 聯賽, 日誌
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld 仍在 iOS 與 Android 開發中。這篇講的是紀錄能在哪裡變動，以及為什麼只在練習對局裡。
 

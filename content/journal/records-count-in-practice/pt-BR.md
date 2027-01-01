@@ -6,6 +6,7 @@ lang: pt-BR
 category: devlog
 keywords: Sunmeld, registro, treino, liga, diário
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 O Sunmeld ainda está em desenvolvimento para iOS e Android. Esta nota é sobre onde seu registro pode se mover — e por que apenas nas partidas de treino.
 

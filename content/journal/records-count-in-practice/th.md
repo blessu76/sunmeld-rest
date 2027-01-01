@@ -6,6 +6,7 @@ lang: th
 category: devlog
 keywords: Sunmeld, บันทึก, ซ้อม, ลีก, บันทึกทีม
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld ยังอยู่ในระหว่างพัฒนาสำหรับ iOS และ Android บันทึกนี้ว่าด้วยว่าบันทึกของคุณขยับได้ที่ไหน และทำไมจึงเฉพาะในตาซ้อม
 

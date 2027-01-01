@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, rekor, latihan, liga, jurnal
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini membahas di mana rekormu boleh bergerak, dan kenapa hanya di pertandingan latihan.
 

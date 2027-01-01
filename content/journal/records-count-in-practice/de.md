@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Rekord, Übung, Liga, Journal
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld ist noch für iOS und Android in Entwicklung. In dieser Notiz geht es darum, wo dein Rekord sich bewegen darf — und warum nur im Übungsspiel.
 

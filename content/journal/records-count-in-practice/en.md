@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Sunmeld, records, practice, league, journal
 translation_of: en
+published: 2027-01-01T16:55+09:00
 ---
 Sunmeld is still in development for iOS and Android. This note is about where your record is allowed to move, and why it is only in practice matches.
 
