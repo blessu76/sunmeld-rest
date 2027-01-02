@@ -6,6 +6,7 @@ lang: id
 category: devlog
 keywords: Sunmeld, jeda, latar belakang, pengembangan, jurnal
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld masih dalam pengembangan untuk iOS dan Android. Catatan ini membahas apa yang terjadi saat kamu meninggalkan aplikasi di tengah ronde.
 

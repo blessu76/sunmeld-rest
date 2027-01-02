@@ -29,6 +29,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (English)
 
+- [Why the game pauses itself](https://sunmeld.ipe.rest/journal/why-the-game-pauses-itself/) — 2027-01-02 — What happens in Sunmeld when you leave the app mid-round, and why it pauses rather than keeps running in the background.
 - [Records count in practice](https://sunmeld.ipe.rest/journal/records-count-in-practice/) — 2027-01-01 — Why Sunmeld counts your record in practice matches only, and what that keeps honest about the numbers on your record sheet.
 - [Three numbers in your record](https://sunmeld.ipe.rest/journal/three-numbers-in-your-record/) — 2026-12-31 — How Sunmeld's record sheet shows three scores — league points, best hard win, and longest streak — and why not more.
 - [A tip jar in Settings](https://sunmeld.ipe.rest/journal/a-tip-jar-in-settings/) — 2026-12-30 — Sunmeld's supporter tips come in four sizes and change nothing in the game; they are a way to say thanks.
@@ -78,6 +79,7 @@ Sunmeld is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/). I
 
 ## Journal posts (한국어)
 
+- [게임이 스스로 멈추는 이유](https://sunmeld.ipe.rest/ko/journal/why-the-game-pauses-itself/) — 2027-01-02 — 판 도중에 앱을 벗어나면 썬멜드에서 무슨 일이 일어나는지, 그리고 왜 배경에서 계속 도는 대신 멈추는지 살펴봅니다.
 - [기록은 연습 판에서만 쌓인다](https://sunmeld.ipe.rest/ko/journal/records-count-in-practice/) — 2027-01-01 — 썬멜드가 기록을 연습 판에서만 세는 이유와, 그래서 기록 화면의 숫자가 무엇을 정직하게 지키는지 살펴봅니다.
 - [기록에 남는 세 가지 숫자](https://sunmeld.ipe.rest/ko/journal/three-numbers-in-your-record/) — 2026-12-31 — 썬멜드의 기록 화면이 리그 점수, 어려움 최고 점수, 최고 연승 세 가지를 보여 주는 이유와, 왜 더 많지 않은지 소개해요.
 - [설정 속의 팁 항아리](https://sunmeld.ipe.rest/ko/journal/a-tip-jar-in-settings/) — 2026-12-30 — 썬멜드의 서포터 팁은 네 칸이고 게임 안의 무엇도 바꾸지 않아요. 고맙다는 인사를 전하는 방법이에요.

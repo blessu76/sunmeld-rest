@@ -6,6 +6,7 @@ lang: th
 category: devlog
 keywords: Sunmeld, หยุดชั่วคราว, เบื้องหลัง, การพัฒนา, บันทึกทีม
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld ยังอยู่ในระหว่างพัฒนาสำหรับ iOS และ Android บันทึกนี้ว่าด้วยสิ่งที่เกิดขึ้นเมื่อคุณออกจากแอปกลางตา
 

@@ -6,6 +6,7 @@ lang: ja
 category: devlog
 keywords: サンメルド, Sunmeld, 一時停止, バックグラウンド, 開発, ジャーナル
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 サンメルドはまだ iOS と Android 向けに開発中です。この記事は、一局の途中でアプリを離れたときに何が起きるかについてです。
 

@@ -6,6 +6,7 @@ lang: fr
 category: devlog
 keywords: Sunmeld, pause, arrière-plan, développement, journal
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld est encore en développement pour iOS et Android. Cette note porte sur ce qui se passe quand tu quittes l'application au milieu d'une manche.
 

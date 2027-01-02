@@ -6,6 +6,7 @@ lang: vi
 category: devlog
 keywords: Sunmeld, tạm dừng, chạy nền, phát triển, nhật ký
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld vẫn đang được phát triển cho iOS và Android. Bài này nói về điều gì xảy ra khi bạn rời ứng dụng giữa một ván.
 

@@ -6,6 +6,7 @@ lang: tr
 category: devlog
 keywords: Sunmeld, duraklatma, arka plan, geliştirme, günlük
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld hâlâ iOS ve Android için geliştiriliyor. Bu not, bir elin ortasında uygulamadan çıktığında ne olduğuyla ilgili.
 

@@ -6,6 +6,7 @@ lang: de
 category: devlog
 keywords: Sunmeld, Pause, Hintergrund, Entwicklung, Journal
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld ist noch für iOS und Android in Entwicklung. In dieser Notiz geht es darum, was passiert, wenn du die App mitten in einer Runde verlässt.
 

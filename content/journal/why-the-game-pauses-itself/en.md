@@ -6,6 +6,7 @@ lang: en
 category: devlog
 keywords: Sunmeld, pause, background, development, journal
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld is still in development for iOS and Android. This note is about what happens when you leave the app in the middle of a round.
 

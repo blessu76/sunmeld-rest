@@ -5,6 +5,7 @@ slug: why-the-game-pauses-itself
 lang: ko
 category: devlog
 keywords: 썬멜드, Sunmeld, 일시정지, 배경, 개발, 저널
+published: 2027-01-02T17:30+09:00
 ---
 썬멜드는 아직 iOS·Android 개발 중입니다. 이 글은 판 도중에 앱을 벗어났을 때 무슨 일이 일어나는지에 대한 이야기입니다.
 

@@ -6,6 +6,7 @@ lang: es
 category: devlog
 keywords: Sunmeld, pausa, segundo plano, desarrollo, diario
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld sigue en desarrollo para iOS y Android. Esta nota trata de qué ocurre cuando sales de la aplicación a mitad de una partida.
 

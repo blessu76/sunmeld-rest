@@ -6,6 +6,7 @@ lang: zh-Hant
 category: devlog
 keywords: Sunmeld, 暫停, 背景, 開發, 日誌
 translation_of: en
+published: 2027-01-02T17:30+09:00
 ---
 Sunmeld 仍在 iOS 與 Android 開發中。這篇講的是在一局途中離開 App 時會發生什麼。
 
